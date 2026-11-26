@@ -1,12 +1,8 @@
 {
-  "version": "0.9.0",
+  "version": "0.10.0",
   "notes": [
-    "0.9.0 brings the new weekly report, Athletic Atlas, Aperture identity and organized mobile Settings.",
-    "Drag charts to inspect exact saved values and dates. Vertical page scrolling stays available.",
-    "Completing sets keeps the workout stable. Update controls wait for your explicit choice and preserve active work.",
-    "Weekly summaries group recorded work and six-week trends, respecting your week-start and unit preferences.",
-    "The selectable front/back anatomy keeps your existing muscle classifications and history.",
-    "Aperture appears in the header and themed icons. Home Screen icon refresh timing depends on your browser or operating system.",
-    "All Settings controls remain available by category. Coach is in development; saved Coach records and other personal data are retained."
+    "Development preview for interactive anatomy and workout refinement. Production remains on 0.9.0.",
+    "The 3D anatomy, one-screen Focus, motion, workout menu and rest-alert designs are interactive review concepts awaiting your selection.",
+    "Independent fixes cover duplicate Weekly content, graph display precision and dismissal, rest audio lifecycle and weighted muscle distribution. Your records and app update choices are preserved."
   ]
 }
