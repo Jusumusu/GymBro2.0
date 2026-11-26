@@ -4,8 +4,9 @@ import {today} from './model.js';
 import {library,MUSCLES} from './exercises.js';
 import {contributions,muscleIntensity,muscleLabel} from './muscle-contributions.js';
 import {esc,button,chart} from './ui.js';
+import {formatChartNumber} from './chart-format.js';
 import {ANATOMY,ANATOMY_BOUNDS,BODY_OUTLINE,HEAD_OUTLINE,ATLAS_LANDMARKS} from './anatomy.js';
-const format=n=>new Intl.NumberFormat(undefined,{maximumFractionDigits:2}).format(n||0);
+const format=n=>formatChartNumber(n||0);
 const cached=new WeakMap();
 function facts(state,date){
  const old=cached.get(state);if(old?.date===date)return old;

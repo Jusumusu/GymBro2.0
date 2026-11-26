@@ -48,3 +48,21 @@ export function muscleIntensity(count,max){
  if(!training)return count.stabilizing?'low':'none';
  const normalized=Math.sqrt(training/Math.max(1,max));return normalized>=.8?'high':normalized>=.4?'moderate':'low';
 }
+// One presentation model for the distribution panel and both anatomy renderers.
+// Keep the three roles separate: stabilizing units are never direct working sets.
+export function contributionSummary(counts={}){
+ const amount=value=>Number.isFinite(value)&&value>0?value:0;
+ const rows=CONTRIBUTION_MUSCLES.map(muscle=>{
+  const count=counts[muscle],direct=amount(count?.direct),indirect=amount(count?.indirect),stabilizing=amount(count?.stabilizing);
+  return {muscle,label:muscleLabel(muscle),direct,indirect,stabilizing,training:direct+indirect,weighted:direct+indirect+stabilizing,role:direct?'primary':indirect?'secondary':stabilizing?'stabilizer':'none'};
+ });
+ const maximumTraining=Math.max(1,...rows.map(row=>row.training)),maximumWeighted=Math.max(1,...rows.map(row=>row.weighted));
+ for(const row of rows)row.intensity=muscleIntensity(row,maximumTraining);
+ return {rows,trained:rows.filter(row=>row.weighted>0),maximumTraining,maximumWeighted};
+}
+// A small positive estimate must not be presented as no recorded contribution.
+export function formatContribution(value,locale){
+ const number=Number.isFinite(value)&&value>0?value:0;
+ const format=new Intl.NumberFormat(locale,{maximumFractionDigits:1});
+ return number>0&&number<.1?'<'+format.format(.1):format.format(number);
+}

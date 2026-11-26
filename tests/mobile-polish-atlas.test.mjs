@@ -7,6 +7,7 @@ import {muscleMapView} from '../src/muscle-map.js';
 import {muscleSets} from '../src/analytics.js';
 import {today} from '../src/model.js';
 import {refinementFixture} from './fixtures/refinement.mjs';
+import {formatChartNumber} from '../src/chart-format.js';
 
 test('integrated atlas uses the approved C paths and retains all canonical muscle identities',()=>{
  assert.deepEqual(ANATOMY_BOUNDS,{width:320,height:680,mirror:320});assert.ok(BODY_OUTLINE.startsWith('M145 101'));assert.ok(HEAD_OUTLINE.startsWith('M133 54'));
@@ -19,7 +20,7 @@ test('empty atlas keeps neutral fill levels distinct from the selected outline a
  assert.equal((neutral.match(/class="muscle-region selected"/g)||[]).length,0);assert.equal((selected.match(/class="muscle-region selected"/g)||[]).length,2);assert.equal((selected.match(/data-level="none"/g)||[]).length,ANATOMY.front.length+1);assert.ok(selected.includes('No relevant working sets recorded yet.'));assert.deepEqual(s,before);
 });
 test('atlas renders actual direct, secondary and stabilizing totals for Back rather than regional trap estimates',()=>{
- const s=refinementFixture(today()),counts=muscleSets(s,today()).Back,html=muscleMapView(s,'Back','back'),n=value=>new Intl.NumberFormat(undefined,{maximumFractionDigits:2}).format(value||0);
+ const s=refinementFixture(today()),counts=muscleSets(s,today()).Back,html=muscleMapView(s,'Back','back'),n=value=>formatChartNumber(value||0);
  for(const [label,key]of [['Direct working sets','direct'],['Estimated secondary','indirect'],['Estimated stabilizing','stabilizing']])assert.ok(html.includes(`<dt>${label}</dt><dd>${n(counts[key])}</dd>`));
  assert.ok(html.includes('Upper, middle and lower trapezius'));assert.ok(html.includes('Separate historical totals are not inferred'));assert.ok(html.includes('Barbell row'));assert.ok(html.includes('Weekly trend & contribution details'));
  assert.ok(!html.includes('data-muscle="Traps"'));assert.ok(html.includes('transform="translate(320 0) scale(-1 1)"'));
