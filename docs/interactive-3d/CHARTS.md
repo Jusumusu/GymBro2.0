@@ -1,0 +1,13 @@
+# Chart formatting and tooltip lifecycle
+
+The released inspector displayed `String(value)`, exposing binary conversion tails for pounds/inches and unrestricted fractional precision. The observed range used two decimals; SVG axis labels used nonlocalized rounding. The shared `formatChartNumber` now applies locale-aware display rounding with at most one decimal, no forced `.0`, normalized negative zero, and `<0.1` / `>-0.1` indicators for nonzero values too small to round to one decimal. Models, source payloads, geometry, storage, calculations and exports retain their original precision. Both chart renderers use the utility for axes, observed ranges, native SVG titles, tooltips, accessible slider text and chart data tables. All actual app line graphs use these shared renderers.
+
+Route-based inspector disposal already existed, and horizontal touch dragging had been repaired in 0.9. The remaining problem was the lack of an outside-interaction lifecycle. One passive coordinator per document now keeps one chart selected and dismisses on outside pointer/touch/focus, page scrolling, Escape, route/history changes, page hiding and loss of visibility. Captured horizontal drags remain active; vertical panning still scrolls normally. A clicked or keyboard-selected point stays pinned until dismissal; ordinary mouse hover leaves naturally. Dismissal cancels pending animation frames. Destroying the last inspector aborts the document/window listeners; each instance also releases its pointer capture and ResizeObserver.
+
+Executed verification:
+
+- 13 focused pure checks pass (the 10 retained inspector/application tests and 3 new formatting/source-precision checks).
+- `node tests/browser-interactive-3d-charts.mjs`: 11 actual-browser checks pass, including native touch dragging and outside taps that still activate their control; one active chart; caption, scroll, Escape and focus dismissal; mouse hover/pin behavior; route cleanup; 30 mount/queued-frame/destroy cycles; both themes; exact unchanged source records.
+- `GYMBRO_CHART_ROOT=work/interactive-3d/charts-site GYMBRO_CHART_ARTIFACTS=artifacts/interactive-3d/charts/regression node tests/browser-mobile-polish-charts.mjs`: all 10 retained browser checks pass across 16 light/dark layouts at widths 320, 360, 375, 390, 414, 430, 768 and 1024. Includes native vertical panning, pounds/inches, lazily inserted Gains charts, muscle history and same-date multiseries selection.
+
+Evidence lives in `artifacts/interactive-3d/charts/`. Browser checks run the actual source application with a fresh isolated preview journal and synthetic fixtures in Chromium. They do not certify physical iPhone/WebKit or Android behavior. No production data or storage migration was touched.

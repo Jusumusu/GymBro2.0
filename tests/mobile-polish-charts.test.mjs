@@ -13,7 +13,7 @@ test('actual chart output handles sparse and missing records without NaN paths o
 });
 test('multiple same-date series retain labels and exact independent values in the app chart',()=>{
  const input=[{label:'Left arm',unit:'cm',points:[{date:'2026-11-25',value:31.125}]},{label:'Right arm',unit:'cm',points:[{date:'2026-11-25',value:32.875}]}],html=chart(input,{label:'Measurements'}),model=inspectionModel(input);
- assert.match(html,/<th scope="col">Series<\/th>/);assert.match(html,/Left arm/);assert.match(html,/Right arm/);assert.equal(nearestPoint(model,331,model.records[1].y),1);assert.match(html,/32\.875 cm/);
+ assert.match(html,/<th scope="col">Series<\/th>/);assert.match(html,/Left arm/);assert.match(html,/Right arm/);assert.equal(nearestPoint(model,331,model.records[1].y),1);assert.match(html,/32\.9 cm/);assert.equal(model.records[1].value,32.875);
 });
 test('chart source payloads and accessible labels safely encode untrusted stored text',()=>{
  const html=chart([{date:'2026-11-25',value:5}],{label:'<img src=x onerror=alert(1)> & notes',unit:'<kg>'});assert.ok(!html.includes('<img'));assert.match(html,/\\u003cimg/);assert.match(html,/&lt;kg&gt;/);assert.ok(!html.includes('</template><script>'));

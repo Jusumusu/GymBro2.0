@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {inspectionModel,nearestPoint,inspectionFigure,drawPoints,pointValue} from '../src/chart-inspection.js';
 test('point inspection preserves exact source values, dates and units without interpolation',()=>{
  const points=[{date:'2026-01-01',value:71.25},{date:'2026-01-04',value:72.125},{date:'2026-02-01',value:70}],snapshot=structuredClone(points),m=inspectionModel(points,{label:'Body weight',unit:'kg'});
- assert.deepEqual(points,snapshot);assert.equal(m.records[1].value,72.125);assert.equal(pointValue(m.records[1].value,'kg'),'72.125 kg');
+ assert.deepEqual(points,snapshot);assert.equal(m.records[1].value,72.125);assert.equal(pointValue(m.records[1].value,'kg'),'72.1 kg');
  assert.equal(nearestPoint(m,0),0);assert.equal(nearestPoint(m,1000),2);assert.equal(nearestPoint(m,m.records[1].x+1),1);assert.ok(m.records[1].x<150,'dates are spaced by elapsed time');
 });
 test('empty, missing and single-point series are safe; missing measurements stay gaps',()=>{
