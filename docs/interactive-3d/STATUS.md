@@ -16,7 +16,7 @@ The distribution keeps the existing row layout with theme-readable text. No app 
 
 ## Verification and reproduction
 
-Current evidence is stored under `artifacts/interactive-3d/`; the final build identities and test totals will be recorded in verification.json. All fixtures use synthetic records and fresh browser profiles.
+Current evidence is stored under `artifacts/interactive-3d/`; the final build identities, performance observations and test totals are recorded in verification.json. All fixtures use synthetic records and fresh browser profiles.
 
 ```sh
 npm test
@@ -36,4 +36,4 @@ node tests/browser-interactive-3d-offline.mjs
 
 Executed checks distinguish actual Chromium pointer/audio/worker behavior from viewport or lifecycle-event simulation. Physical iPhone/WebKit, Android, device music interruption and installed Home Screen behavior remain unverified. CPU submission times do not establish real-device GPU frame rates.
 
-Production remains `gymbro-local`; the application preview remains `gymbro-preview-v1`, with separate writer locks, workers and caches. The gallery does not open either journal and uses a narrowly scoped dependency cache. Actual archived 0.9 preview upgrades retain complete synthetic journals, active workouts and private photo bytes. The composed branch site keeps released production byte-identical. Exact native publication receipts and the draft pull request will be recorded after deployment.
+Production remains `gymbro-local`; the application preview remains `gymbro-preview-v1`, with separate writer locks, workers and caches. The gallery does not open either journal and uses a narrowly scoped dependency cache. Actual archived 0.9 preview upgrades retain complete synthetic journals, active workouts and private photo bytes. The composed branch site keeps released production byte-identical. Exact native publication receipts and the draft pull request link are maintained in the pull request after deployment.
