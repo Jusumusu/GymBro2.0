@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-28",
+  "selection": {
+    "anatomy": "B",
+    "focus": "C",
+    "motion": "C",
+    "menu": "A",
+    "timer": "B"
+  },
+  "userQuote": "Anatomy B \u00b7 Focus C \u00b7 Motion C \u00b7 Menu A \u00b7 Timer B",
+  "material": "Calm neutral non-flesh colors, clear individual-muscle borders, blue contribution fills and a separate cyan selection contour.",
+  "branch": "feature/interactive-3d-muscle-map-focus-refinement",
+  "pullRequest": "https://github.com/Jusumusu/GymBro2.0/pull/8",
+  "mainMergeAuthorized": false
+}
