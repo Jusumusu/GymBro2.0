@@ -1,9 +1,10 @@
-import {buildAnatomyModel} from './model.js';
+import * as anatomyModels from './model.js';
 import {CONTRIBUTION_MUSCLES,muscleLabel} from '../../src/muscle-contributions.js';
 import {anatomyScenario} from './scenarios.js';
+import {exampleRegionFilter} from './scenario-regions.js';
 
 // The review is a real indexed-triangle WebGL scene. No DOM/image rotations,
-// remote asset requests, persistent state or continuously running render loop.
+// third-party asset requests, persistent state or continuously running render loop.
 export const MUSCLE_NAMES=Object.freeze([...CONTRIBUTION_MUSCLES]);
 const clamp=(n,lo,hi)=>Math.max(lo,Math.min(hi,n));
 const add=(a,b)=>a.map((v,i)=>v+b[i]);
@@ -67,10 +68,19 @@ const VERTEX=`
  attribute vec3 aNormal;
  attribute vec2 aUV;
  uniform mat4 uViewProjection;
+ uniform mediump float uOutline;
+ uniform float uOutlineWidth;
+ uniform vec2 uViewport;
  varying vec3 vPosition;
  varying vec3 vNormal;
  varying vec2 vUV;
- void main(){vPosition=aPosition;vNormal=aNormal;vUV=aUV;gl_Position=uViewProjection*vec4(aPosition,1.0);}
+ void main(){
+  vPosition=aPosition;vNormal=aNormal;vUV=aUV;
+  vec4 p=uViewProjection*vec4(aPosition,1.0);
+  vec2 normalScreen=(uViewProjection*vec4(aNormal,0.0)).xy;
+  p.xy+=normalize(normalScreen+vec2(0.00001))*(2.0*uOutlineWidth/uViewport)*p.w*uOutline;
+  p.z+=0.00015*p.w*uOutline;gl_Position=p;
+ }
 `;
 const FRAGMENT=`
  precision mediump float;
@@ -80,11 +90,15 @@ const FRAGMENT=`
  uniform vec3 uColor;
  uniform vec3 uEye;
  uniform vec3 uRim;
+ uniform vec3 uSelection;
  uniform float uFiber;
  uniform float uSelected;
  uniform float uGloss;
  uniform float uTheme;
+ uniform mediump float uOutline;
+ uniform vec3 uBorder;
  void main(){
+  if(uOutline>0.5){gl_FragColor=vec4(uBorder,1.0);return;}
   vec3 n=normalize(vNormal);if(!gl_FrontFacing)n=-n;
   vec3 view=normalize(uEye-vPosition);
   vec3 key=normalize(vec3(-0.65,1.1,1.3));
@@ -97,18 +111,19 @@ const FRAGMENT=`
   float grain=sin(vUV.x*160.0+sin(vUV.y*19.0)*1.6)*0.035+sin(vUV.x*56.0)*0.023;
   float fiber=1.0+grain*uFiber;
   vec3 color=uColor*fiber*(0.53+diffuse*0.52+back*0.13);
-  color+=vec3(0.75,0.84,0.92)*spec*0.2;
+  color+=vec3(0.75,0.84,0.92)*spec*0.055;
   color+=uRim*rim*(0.09+uTheme*0.06);
-  color=mix(color,uRim,clamp((rim*0.86+0.07)*uSelected,0.0,0.92));
+  color=mix(color,uBorder,rim*0.46);
+  color=mix(color,uSelection,clamp(rim*0.86*uSelected,0.0,0.86));
   gl_FragColor=vec4(color,1.0);
  }
 `;
 const palettes={
- a:{light:[0.72,0.25,0.26],dark:[0.74,0.28,0.28],bone:[0.86,0.83,0.73],fiber:1,gloss:24},
- b:{light:[0.52,0.62,0.69],dark:[0.49,0.59,0.65],bone:[0.73,0.80,0.83],fiber:.33,gloss:56},
- c:{light:[0.75,0.78,0.80],dark:[0.62,0.68,0.73],bone:[0.78,0.80,0.82],fiber:0,gloss:12}
+ a:{light:[0.68,0.73,0.75],dark:[0.57,0.64,0.68],bone:[0.84,0.86,0.85],fiber:.7,gloss:24},
+ b:{light:[0.79,0.82,0.82],dark:[0.66,0.72,0.75],bone:[0.85,0.88,0.89],fiber:.1,gloss:36},
+ c:{light:[0.72,0.77,0.80],dark:[0.51,0.59,0.65],bone:[0.78,0.82,0.84],fiber:0,gloss:12}
 };
-const colors={primary:[0.12,0.48,0.92],secondary:[0.31,0.64,0.78],stabilizer:[0.50,0.64,0.69],selected:[0.16,0.57,1]};
+const colors={primary:[0.12,0.48,0.92],secondary:[0.31,0.64,0.78],stabilizer:[0.50,0.64,0.69],selected:[0.16,0.57,1],selection:[0.13,0.70,0.76]};
 export function scenarioContributions(key){
  return anatomyScenario(key==='rdl'?'hinge':key).counts;
 }
@@ -125,14 +140,17 @@ export function contributionStyle(count){
 export function createAnatomyViewer(container,options={}){
  if(!container||!container.ownerDocument)throw new TypeError('An anatomy viewer needs a DOM container.');
  const doc=container.ownerDocument,win=doc.defaultView,abort=new AbortController(),listeners={signal:abort.signal};
+ const reducedMotion=win.matchMedia('(prefers-reduced-motion: reduce)');
  let concept=String(options.concept||'a').toLowerCase(),theme=options.theme==='dark'?'dark':'light';
  if(!palettes[concept])concept='a';
  let counts=options.contributions||(typeof options.scenario==='object'?options.scenario:scenarioContributions(options.scenario||'squat')),filter='all',selected=null,selectedId=null;
+ let exampleScenario=!options.contributions&&(options.scenario===undefined||typeof options.scenario==='string')?(options.scenario||'squat'):null;
+ let regionFilter=typeof options.regionFilter==='function'?options.regionFilter:exampleScenario?exampleRegionFilter(exampleScenario):null;
  const maximumContribution=()=>Math.max(1,...Object.values(counts).map(c=>typeof c==='number'?c:(c.direct||0)+(c.indirect||0)+(c.stabilizing||0)));
  let contributionMaximum=maximumContribution();
  let yaw=0,pitch=0,distance=3.8,target=[0,1.02,0],eye=[0,1.02,3.8],viewProjection=identity(),inverseProjection=identity();
- let frame=0,destroyed=false,visible=doc.visibilityState!=='hidden',intersecting=true,hasSize=true,contextLost=false,program=null,gl=null,meshes=[],model=null;
- let velocity=[0,0],lastFrame=0,drag=null,pinch=null,tapSerial=0,draws=0,totalFrames=0,renderMs=0,lastDraw=0;
+ let frame=0,destroyed=false,visible=doc.visibilityState!=='hidden',intersecting=true,hasSize=true,contextLost=false,program=null,gl=null,meshes=[],model=null,modelFallback=false,modelLoadMs=0,loading=true,loadError=null,loadGeneration=0;
+ let velocity=[0,0],lastFrame=0,drag=null,pinch=null,tapSerial=0,draws=0,totalFrames=0,renderMs=0,lastDraw=0,lastFrameDrawCalls=0;
  const pointers=new Map(),buffers=new Set(),shaders=new Set(),performanceSamples=[],started=performance.now();
  const originalChildren=[...container.childNodes],canvas=doc.createElement('canvas'),status=doc.createElement('p');
  canvas.className='anatomy-3d-canvas';canvas.tabIndex=0;canvas.setAttribute('role','img');canvas.setAttribute('aria-roledescription','interactive 3D anatomy');
@@ -142,19 +160,20 @@ export function createAnatomyViewer(container,options={}){
  Object.assign(status.style,{position:'absolute',left:'16px',right:'16px',bottom:'8px',margin:'0',pointerEvents:'none',fontSize:'11px',lineHeight:'1.4',textAlign:'center',color:'inherit',opacity:'.7'});
  if(options.showHint===false)status.style.display='none';
  if(win.getComputedStyle(container).position==='static')container.style.position='relative';
- container.replaceChildren(canvas,status);container.dataset.renderer='initializing';
- function announce(text){status.textContent=text;}
+ container.replaceChildren(canvas,status);container.dataset.renderer='initializing';container.setAttribute('aria-busy','true');
+ function announce(text){status.textContent=(modelFallback?'Anatomical asset unavailable; showing the original geometry study. ':'')+text;}
  function selection(){
-  const mesh=meshes.find(m=>m.source.id===selectedId)||meshes.find(m=>m.source.muscle===selected);
+  const mesh=selectedId?meshes.find(m=>m.source.id===selectedId):null;
   return selected?{id:mesh?.source.id||selected,label:mesh?.source.label||mesh?.source.name||muscleLabel(selected),muscle:selected,contribution:counts[selected]||{direct:0,indirect:0,stabilizing:0},role:contributionStyle(counts[selected]).role}:null;
  }
  function updateSelection(muscle,id=null,notify=true){
   selected=MUSCLE_NAMES.includes(muscle)?muscle:null;selectedId=selected?id:null;
-  const s=selection();announce(s?`${s.label} · ${muscleLabel(s.muscle)}${s.role==='none'?' · no contribution in this example':' · '+s.role+' contribution'}`:'Drag to rotate · Pinch to zoom · Tap a muscle');
+  const s=selection(),label=s?(s.id===s.muscle?s.label:`${s.label} · ${muscleLabel(s.muscle)} group`):'';announce(s?`${label}${s.role==='none'?' · no recorded group contribution':' · '+s.role+' group contribution'}`:'Drag to rotate · Pinch to zoom · Tap a muscle');
   if(notify)options.onSelect?.(s);requestDraw();return s;
  }
  function fallback(reason){
-  container.dataset.renderer='fallback';canvas.hidden=true;announce(reason||'3D is unavailable on this device. Muscle training information remains available below.');
+  container.querySelector('.anatomy-3d-fallback')?.remove();
+  container.dataset.renderer='fallback';canvas.hidden=true;canvas.style.display='none';announce(reason||'3D is unavailable on this device. Muscle training information remains available below.');
   status.style.display='block';status.style.position='static';status.style.padding='24px 16px';status.style.fontSize='14px';status.style.opacity='1';
   const fallback=doc.createElement('div');fallback.className='anatomy-3d-fallback';
   Object.assign(fallback.style,{display:'grid',gridTemplateColumns:'repeat(2,minmax(0,1fr))',gap:'8px',padding:'0 16px 24px'});
@@ -171,15 +190,26 @@ export function createAnatomyViewer(container,options={}){
   buffers.clear();shaders.clear();program=null;meshes=[];
  }
  let attributes,uniforms;
- function initialize(){
-  if(destroyed)return;contextLost=false;
+ async function initialize(){
+  if(destroyed)return api;const generation=++loadGeneration;contextLost=false;loading=true;loadError=null;modelFallback=false;container.setAttribute('aria-busy','true');
   try{
    gl=canvas.getContext('webgl',{alpha:true,antialias:true,depth:true,stencil:false,premultipliedAlpha:false,preserveDrawingBuffer:true,powerPreference:'low-power'});
-   if(!gl){fallback();return;}
-   model=buildAnatomyModel({concept});program=gl.createProgram();gl.attachShader(program,compile(gl.VERTEX_SHADER,VERTEX));gl.attachShader(program,compile(gl.FRAGMENT_SHADER,FRAGMENT));gl.linkProgram(program);
+   if(!gl){loadError=Error('WebGL is unavailable on this device.');fallback();options.onError?.(loadError);return api;}
+   container.dataset.renderer='loading';status.style.display='block';announce('Loading the local anatomical model…');const loadStart=performance.now();
+   let loaded;
+   try{loaded=await (options.loadModel||anatomyModels.buildAnatomyModel)({concept});}
+   catch(error){
+    if(destroyed||generation!==loadGeneration||contextLost)return api;
+    loadError=error;
+    if(options.proceduralFallback===false||!anatomyModels.buildOriginalAnatomyModel)throw error;
+    loaded=anatomyModels.buildOriginalAnatomyModel({concept});modelFallback=true;options.onModelFallback?.(error);
+   }
+   if(destroyed||generation!==loadGeneration||contextLost)return api;
+   model=loaded;modelLoadMs=performance.now()-loadStart;
+   program=gl.createProgram();gl.attachShader(program,compile(gl.VERTEX_SHADER,VERTEX));gl.attachShader(program,compile(gl.FRAGMENT_SHADER,FRAGMENT));gl.linkProgram(program);
    if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program)||'Shader linking failed.');
    attributes=Object.fromEntries(['Position','Normal','UV'].map(name=>[name,gl.getAttribLocation(program,'a'+name)]));
-   uniforms=Object.fromEntries(['ViewProjection','Color','Eye','Rim','Fiber','Selected','Gloss','Theme'].map(name=>[name,gl.getUniformLocation(program,'u'+name)]));
+   uniforms=Object.fromEntries(['ViewProjection','Color','Eye','Rim','Selection','Fiber','Selected','Gloss','Theme','Outline','OutlineWidth','Viewport','Border'].map(name=>[name,gl.getUniformLocation(program,'u'+name)]));
    meshes=model.meshes.map(source=>{
     const positions=source.positions instanceof Float32Array?source.positions:new Float32Array(source.positions),normals=source.normals instanceof Float32Array?source.normals:new Float32Array(source.normals);
     const uvs=source.uvs||new Float32Array(positions.length/3*2),indices=source.indices instanceof Uint16Array?source.indices:new Uint16Array(source.indices);
@@ -187,9 +217,11 @@ export function createAnatomyViewer(container,options={}){
     return {source:{...source,positions,normals,indices},bounds:boundsOf(positions),position:upload(positions,gl.ARRAY_BUFFER),normal:upload(normals,gl.ARRAY_BUFFER),uv:upload(uvs,gl.ARRAY_BUFFER),index:upload(indices,gl.ELEMENT_ARRAY_BUFFER),count:indices.length};
    });
    gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);gl.disable(gl.CULL_FACE);gl.clearColor(0,0,0,0);
-   canvas.hidden=false;container.dataset.renderer='webgl';announce('Drag to rotate · Pinch to zoom · Tap a muscle');resize();
-   options.onReady?.(api);
-  }catch(error){releaseGPU();fallback('The 3D view could not start. Muscle training information remains available below.');options.onError?.(error);}
+   canvas.hidden=false;canvas.style.display='block';container.dataset.renderer=modelFallback?'webgl-fallback':'webgl';if(options.showHint===false&&!modelFallback)status.style.display='none';if(selected)updateSelection(selected,selectedId,false);else announce('Drag to rotate · Pinch to zoom · Tap a muscle');resize();
+   loading=false;container.setAttribute('aria-busy','false');options.onReady?.(api);
+  }catch(error){if(destroyed||generation!==loadGeneration)return api;loadError=error;releaseGPU();fallback('The 3D view could not start. Muscle training information remains available below.');options.onError?.(error);}
+  finally{if(generation===loadGeneration&&!destroyed){loading=false;container.setAttribute('aria-busy','false');}}
+  return api;
  }
  function camera(){
   const horizontal=Math.cos(pitch)*distance;eye=[target[0]+Math.sin(yaw)*horizontal,target[1]+Math.sin(pitch)*distance,target[2]+Math.cos(yaw)*horizontal];
@@ -200,27 +232,38 @@ export function createAnatomyViewer(container,options={}){
   if(mesh.source.kind!=='muscle'&&!muscle)color=p.bone;
   if(mesh.source.tint==='deep')color=p[theme].map(v=>v*.72);
   if(mesh.source.tint==='eye')color=[.17,.20,.23];
-  if(mesh.source.tint==='lip')color=concept==='a'?[.46,.19,.21]:p[theme].map(v=>v*.75);
-  if(muscle&&role.role!=='none'&&(filter!=='primary'||role.role==='primary')){
+  if(mesh.source.tint==='lip')color=p[theme].map(v=>v*.75);
+  const colored=!!muscle&&role.role!=='none'&&(filter!=='primary'||role.role==='primary')&&(!regionFilter||regionFilter(mesh.source));
+  if(colored){
    const relative=Math.sqrt(clamp(role.weight/contributionMaximum,0,1));
    const strength=role.role==='primary'?1:role.role==='secondary'?.35+.5*relative:.12+.18*relative;color=mix(color,colors[role.role]||colors.secondary,strength);
   }
-  return {color,fiber:mesh.source.kind==='muscle'?p.fiber:0,selected:muscle&&muscle===selected?1:0,gloss:p.gloss};
+  return {color,role:colored?role.role:'none',canonicalRole:role.role,fiber:mesh.source.kind==='muscle'?p.fiber:0,selected:selectedId?Number(mesh.source.id===selectedId):Number(!!muscle&&muscle===selected),gloss:p.gloss};
  }
  function render(now=performance.now()){
   frame=0;if(destroyed||!gl||!program||contextLost||!visible||!intersecting||!hasSize)return;
   const start=performance.now(),dt=lastFrame?Math.min(32,now-lastFrame):16;lastFrame=now;
-  if(!pointers.size&&!win.matchMedia('(prefers-reduced-motion: reduce)').matches&&Math.hypot(...velocity)>.0001){yaw+=velocity[0]*dt;pitch=clamp(pitch+velocity[1]*dt,-.62,.62);const damping=Math.pow(.82,dt/16);velocity=velocity.map(v=>v*damping);}
+  if(!pointers.size&&!reducedMotion.matches&&Math.hypot(...velocity)>.0001){yaw+=velocity[0]*dt;pitch=clamp(pitch+velocity[1]*dt,-.62,.62);const damping=Math.pow(.82,dt/16);velocity=velocity.map(v=>v*damping);}
   camera();gl.viewport(0,0,canvas.width,canvas.height);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.useProgram(program);
-  gl.uniformMatrix4fv(uniforms.ViewProjection,false,viewProjection);gl.uniform3fv(uniforms.Eye,eye);gl.uniform3fv(uniforms.Rim,colors.selected);gl.uniform1f(uniforms.Theme,theme==='dark'?1:0);
-  for(const mesh of meshes){
-   const mat=material(mesh);gl.uniform3fv(uniforms.Color,mat.color);gl.uniform1f(uniforms.Fiber,mat.fiber);gl.uniform1f(uniforms.Selected,mat.selected);gl.uniform1f(uniforms.Gloss,mat.gloss);
+  gl.uniformMatrix4fv(uniforms.ViewProjection,false,viewProjection);gl.uniform3fv(uniforms.Eye,eye);gl.uniform3fv(uniforms.Rim,colors.selected);gl.uniform3fv(uniforms.Selection,colors.selection);gl.uniform1f(uniforms.Theme,theme==='dark'?1:0);
+  const borderColor=theme==='dark'?[.12,.18,.22]:[.23,.30,.34];
+  gl.uniform2f(uniforms.Viewport,canvas.width,canvas.height);gl.uniform1f(uniforms.OutlineWidth,.9*Math.min(1.65,win.devicePixelRatio||1));
+  let frameDraws=0;
+  function drawMesh(mesh){
    for(const [name,buffer,size]of [['Position',mesh.position,3],['Normal',mesh.normal,3],['UV',mesh.uv,2]]){gl.bindBuffer(gl.ARRAY_BUFFER,buffer);gl.enableVertexAttribArray(attributes[name]);gl.vertexAttribPointer(attributes[name],size,gl.FLOAT,false,0,0);}
-   gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,mesh.index);gl.drawElements(gl.TRIANGLES,mesh.count,gl.UNSIGNED_SHORT,0);
+   gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,mesh.index);gl.drawElements(gl.TRIANGLES,mesh.count,gl.UNSIGNED_SHORT,0);frameDraws++;
   }
-  totalFrames++;draws+=meshes.length;renderMs=performance.now()-start;lastDraw=now;
+  // Expand each actual muscle's back faces by a bounded screen-space amount.
+  // The normal surface pass covers their interiors, retaining individual seams.
+  gl.uniform1f(uniforms.Outline,1);gl.enable(gl.CULL_FACE);gl.cullFace(gl.FRONT);
+  for(const mesh of meshes)if(mesh.source.kind==='muscle'){gl.uniform3fv(uniforms.Border,material(mesh).selected?colors.selection:borderColor);drawMesh(mesh);}
+  gl.disable(gl.CULL_FACE);gl.uniform1f(uniforms.Outline,0);gl.uniform3fv(uniforms.Border,borderColor);
+  for(const mesh of meshes){
+   const mat=material(mesh);gl.uniform3fv(uniforms.Color,mat.color);gl.uniform1f(uniforms.Fiber,mat.fiber);gl.uniform1f(uniforms.Selected,mat.selected);gl.uniform1f(uniforms.Gloss,mat.gloss);drawMesh(mesh);
+  }
+  totalFrames++;draws+=frameDraws;lastFrameDrawCalls=frameDraws;renderMs=performance.now()-start;lastDraw=now;
   performanceSamples.push({at:now,cpuMs:renderMs,dragging:pointers.size>0});if(performanceSamples.length>180)performanceSamples.shift();
-  if(!pointers.size&&Math.hypot(...velocity)>.0001&&!win.matchMedia('(prefers-reduced-motion: reduce)').matches)requestDraw();else velocity=[0,0];
+  if(!pointers.size&&Math.hypot(...velocity)>.0001&&!reducedMotion.matches)requestDraw();else velocity=[0,0];
  }
  function requestDraw(){if(!frame&&!destroyed&&visible&&intersecting&&hasSize&&!contextLost)frame=win.requestAnimationFrame(render);}
  function resize(){
@@ -230,7 +273,7 @@ export function createAnatomyViewer(container,options={}){
   requestDraw();
  }
  function pick(clientX,clientY){
-  if(!gl||contextLost)return null;camera();const r=canvas.getBoundingClientRect(),x=(clientX-r.left)/r.width*2-1,y=1-(clientY-r.top)/r.height*2,near=transform(inverseProjection,[x,y,-1]),far=transform(inverseProjection,[x,y,1]),direction=normalize(sub(far,near));
+  if(!gl||!program||contextLost||destroyed)return null;camera();const r=canvas.getBoundingClientRect();if(!r.width||!r.height)return null;const x=(clientX-r.left)/r.width*2-1,y=1-(clientY-r.top)/r.height*2,near=transform(inverseProjection,[x,y,-1]),far=transform(inverseProjection,[x,y,1]),direction=normalize(sub(far,near));
   let nearest=Infinity,winner=null;
   for(const mesh of meshes){
    if(!rayBox(near,direction,mesh.bounds))continue;
@@ -266,7 +309,7 @@ export function createAnatomyViewer(container,options={}){
   if(pointers.size>1&&pinch){distance=clamp(pinch.camera*pinch.distance/Math.max(15,distanceBetween()),1.35,5.2);requestDraw();return;}
   if(!drag||drag.id!==event.pointerId)return;
   const dx=event.clientX-drag.x,dy=event.clientY-drag.y;if(!drag.moved&&Math.hypot(dx,dy)<7)return;drag.moved=true;
-  const mx=event.clientX-drag.lastX,my=event.clientY-drag.lastY,dt=Math.max(8,event.timeStamp-drag.lastAt);yaw-=mx*.009;pitch=clamp(pitch+my*.006,-.62,.62);velocity=[-mx*.009/dt,my*.006/dt];
+  const mx=event.clientX-drag.lastX,my=event.clientY-drag.lastY,dt=Math.max(8,event.timeStamp-drag.lastAt);yaw-=mx*.009;pitch=clamp(pitch+my*.006,-.62,.62);velocity=[clamp(-mx*.009/dt,-.0035,.0035),clamp(my*.006/dt,-.0018,.0018)];
   drag.lastX=event.clientX;drag.lastY=event.clientY;drag.lastAt=event.timeStamp;requestDraw();
  },listeners);
  function endPointer(event){
@@ -284,25 +327,29 @@ export function createAnatomyViewer(container,options={}){
   velocity=[0,0];if(event.key==='ArrowLeft')yaw-=.16;if(event.key==='ArrowRight')yaw+=.16;if(event.key==='ArrowUp')pitch=clamp(pitch+.10,-.62,.62);if(event.key==='ArrowDown')pitch=clamp(pitch-.10,-.62,.62);
   if(event.key==='+'||event.key==='=')distance=clamp(distance*.88,1.35,5.2);if(event.key==='-'||event.key==='_')distance=clamp(distance/ .88,1.35,5.2);if(event.key==='Home')reset();if(event.key==='Escape')updateSelection(null);requestDraw();
  },listeners);
- canvas.addEventListener('webglcontextlost',event=>{event.preventDefault();contextLost=true;velocity=[0,0];if(frame)win.cancelAnimationFrame(frame);frame=0;announce('The 3D view is paused while graphics recover. Muscle information remains available.');container.dataset.renderer='recovering';},listeners);
- canvas.addEventListener('webglcontextrestored',()=>{releaseGPU();initialize();},listeners);
+ canvas.addEventListener('webglcontextlost',event=>{event.preventDefault();contextLost=true;loadGeneration++;loading=false;container.setAttribute('aria-busy','false');velocity=[0,0];if(frame)win.cancelAnimationFrame(frame);frame=0;announce('The 3D view is paused while graphics recover. Muscle information remains available.');container.dataset.renderer='recovering';},listeners);
+ canvas.addEventListener('webglcontextrestored',()=>{releaseGPU();api.ready=initialize();},listeners);
  const resizeObserver=new ResizeObserver(resize);resizeObserver.observe(container);
+ win.addEventListener('resize',resize,listeners);
  const intersectionObserver=typeof IntersectionObserver==='function'?new IntersectionObserver(entries=>{intersecting=entries[0].isIntersecting;if(!intersecting){velocity=[0,0];if(frame)win.cancelAnimationFrame(frame);frame=0;}else requestDraw();},{rootMargin:'40px'}):null;
  intersectionObserver?.observe(container);
  doc.addEventListener('visibilitychange',()=>{visible=doc.visibilityState!=='hidden';velocity=[0,0];if(!visible&&frame){win.cancelAnimationFrame(frame);frame=0;}if(visible)requestDraw();},listeners);
  function reset(){yaw=0;pitch=0;distance=3.8;target=[0,1.02,0];velocity=[0,0];requestDraw();}
  const api={canvas,
+  get loading(){return loading;},get loadError(){return loadError;},get destroyed(){return destroyed;},
   setTheme(value){theme=value==='dark'?'dark':'light';requestDraw();},
-  setScenario(value){counts=typeof value==='string'?scenarioContributions(value):value||{};contributionMaximum=maximumContribution();if(selected)updateSelection(selected,selectedId,false);requestDraw();},
+  setScenario(value){exampleScenario=typeof value==='string'?value:null;regionFilter=exampleScenario?exampleRegionFilter(exampleScenario):null;counts=exampleScenario?scenarioContributions(value):value||{};contributionMaximum=maximumContribution();if(selected)updateSelection(selected,selectedId,false);requestDraw();},
   setContributions(value){this.setScenario(value);},
+  setRegionFilter(value){regionFilter=typeof value==='function'?value:null;requestDraw();},
   setFilter(value){filter=value==='primary'?'primary':'all';requestDraw();},
   setView(view){yaw=({front:0,back:Math.PI,side:Math.PI/2,left:-Math.PI/2,right:Math.PI/2,'three-quarter':Math.PI/4}[view]??Number(view))||0;pitch=0;velocity=[0,0];requestDraw();},
   zoomBy(factor){distance=clamp(distance*factor,1.35,5.2);velocity=[0,0];requestDraw();},
   rotateBy(horizontal,vertical=0){yaw+=Number(horizontal)||0;pitch=clamp(pitch+(Number(vertical)||0),-.62,.62);velocity=[0,0];requestDraw();},
   selectMuscle(muscle){return updateSelection(muscle);},
   reset,projectRegion,pick,
-  getDiagnostics(){return {renderer:container.dataset.renderer,concept,theme,camera:{yaw,pitch,distance,target:[...target]},selected:selection(),filter,counts:structuredClone(counts),modelStats:model?.stats,meshCount:meshes.length,triangles:meshes.reduce((n,m)=>n+m.count/3,0),vertices:meshes.reduce((n,m)=>n+m.source.positions.length/3,0),frames:totalFrames,drawCalls:draws,lastFrameMs:renderMs,lastDraw,framePending:!!frame,gpuBuffers:buffers.size,visible,intersecting,destroyed,contextLost,pointers:pointers.size,performanceSamples:performanceSamples.map(s=>({...s})),elapsedMs:performance.now()-started};},
-  destroy(){if(destroyed)return;destroyed=true;abort.abort();resizeObserver.disconnect();intersectionObserver?.disconnect();if(frame)win.cancelAnimationFrame(frame);frame=0;pointers.clear();velocity=[0,0];releaseGPU();try{gl?.getExtension('WEBGL_lose_context')?.loseContext();}catch{}gl=null;container.dataset.renderer='destroyed';if(options.restoreContent)container.replaceChildren(...originalChildren);}
+  getRegionStyle(id){const mesh=meshes.find(m=>m.source.id===id);if(!mesh)return null;const style=material(mesh);return {id,muscle:mesh.source.muscle,role:style.role,canonicalRole:style.canonicalRole,color:[...style.color],selected:!!style.selected};},
+  getDiagnostics(){return {renderer:container.dataset.renderer,concept,theme,camera:{yaw,pitch,distance,target:[...target]},selected:selection(),selectionOutlineIds:meshes.filter(m=>material(m).selected).map(m=>m.source.id),exampleScenario,filter,counts:structuredClone(counts),modelStats:model?.stats,modelFallback,modelLoadMs,loading,loadError:loadError?.message||null,meshCount:meshes.length,triangles:meshes.reduce((n,m)=>n+m.count/3,0),vertices:meshes.reduce((n,m)=>n+m.source.positions.length/3,0),frames:totalFrames,drawCalls:draws,drawCallsPerFrame:lastFrameDrawCalls,lastFrameMs:renderMs,lastDraw,framePending:!!frame,gpuBuffers:buffers.size,visible,intersecting,destroyed,contextLost,pointers:pointers.size,performanceSamples:performanceSamples.map(s=>({...s})),elapsedMs:performance.now()-started};},
+  destroy(){if(destroyed)return;destroyed=true;loadGeneration++;loading=false;container.setAttribute('aria-busy','false');abort.abort();resizeObserver.disconnect();intersectionObserver?.disconnect();if(frame)win.cancelAnimationFrame(frame);frame=0;pointers.clear();drag=null;pinch=null;velocity=[0,0];releaseGPU();model=null;try{gl?.getExtension('WEBGL_lose_context')?.loseContext();}catch{}gl=null;container.dataset.renderer='destroyed';if(options.restoreContent)container.replaceChildren(...originalChildren);}
  };
- initialize();return api;
+ api.ready=initialize();return api;
 }
