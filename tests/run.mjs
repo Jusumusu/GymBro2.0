@@ -37,3 +37,5 @@ import './interactive-3d-audio.test.mjs';
 import './interactive-muscle-distribution.test.mjs';
 
 import './interactive-3d-model.test.mjs';
+
+import './interactive-3d-scenario-regions.test.mjs';

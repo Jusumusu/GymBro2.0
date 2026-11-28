@@ -2,7 +2,7 @@
 
 The active branch is `feature/interactive-3d-muscle-map-focus-refinement`, based on released main `beaa51fd0eb73a2e82e7f7bed968318df4451d87` / 0.9.0. The working application preview is 0.10.0. New aesthetics await the user's selections; nothing is merged into main.
 
-The review groups five areas, each with three interactive alternatives: genuine 3D anatomy, one-screen Focus layouts, Focus motion, the secondary workout menu, and rest completion. Both themes and short-phone, keyboard and large-text states are included. The actual app retains its approved Athletic Atlas, Focus design and toolbar until selection. The new model is a separately attributed, locally loaded anatomical GLB, with independently selectable muscle geometry; see MODEL_LICENSE.md and RENDERING.md for the source, license, mapping and rendering limits.
+The review groups five areas, each with three interactive alternatives: genuine 3D anatomy, one-screen Focus layouts, Focus motion, the secondary workout menu, and rest completion. Both themes and short-phone, keyboard and large-text states are included. The November 28 refinement applies calm non-flesh colors and clear individual-muscle borders to all three anatomy concepts; see USER_REFINEMENTS.md. The actual app retains its approved Athletic Atlas, Focus design and toolbar until selection. The new model is a separately attributed, locally loaded anatomical GLB, with independently selectable muscle geometry; see MODEL_LICENSE.md and RENDERING.md for the source, license, mapping and rendering limits.
 
 Independent functional changes are implemented:
 
@@ -10,7 +10,7 @@ Independent functional changes are implemented:
 - Charts display locale-aware values with at most one decimal. Raw source records, calculation inputs and exports retain their precision; tiny nonzero values use an explicit inequality.
 - Chart tooltips dismiss on outside interaction, another chart, scrolling, navigation and Escape, while native horizontal dragging and vertical page panning remain.
 - Rest audio now recovers from interrupted contexts through trusted workout gestures, retries a still-current cue after resume, and preserves the full completion chime across autosave ticks. Opt-out preferences and one authoritative timer remain. A feature-detected transient audio-session hint is scoped to each cue; external-player ducking, physical speakers and iPhone background behavior are not certified.
-- Gains uses the same weighted direct, secondary and stabilizing contributions as the anatomy data model. Existing squat metadata includes glutes and adductors; no unsupported hamstring stimulus is invented. RDLs demonstrate direct hamstring work. No historical records or exercise identities are rewritten.
+- Gains uses the same weighted direct, secondary and stabilizing contributions as the anatomy data model. Existing squat metadata includes glutes and adductors; no unsupported hamstring stimulus is invented. RDLs demonstrate direct hamstring work. No historical records or exercise identities are rewritten. Known exercise illustrations restrict highlights to supported named regions, while readouts retain the existing shared-group totals.
 
 The distribution keeps the existing row layout with theme-readable text. No app identity change, database migration, storage reset, paid dependency or external account integration is introduced. Original and licensed model assets have separate documented rights.
 
