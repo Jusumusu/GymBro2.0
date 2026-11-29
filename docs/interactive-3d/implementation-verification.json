@@ -1,0 +1,87 @@
+{
+  "branch": "feature/interactive-3d-muscle-map-focus-refinement",
+  "pullRequest": "https://github.com/Jusumusu/GymBro2.0/pull/8",
+  "implementedOn": "2026-11-29",
+  "approval": "approval.json",
+  "selections": {
+    "anatomy": "B",
+    "focus": "C",
+    "motion": "C",
+    "menu": "A",
+    "timer": "B"
+  },
+  "mainMergeAuthorized": false,
+  "stableMain": "beaa51fd0eb73a2e82e7f7bed968318df4451d87",
+  "production": {
+    "version": "0.9.0",
+    "build": "2be4050f23d5",
+    "environment": "production"
+  },
+  "candidate": {
+    "version": "0.10.0",
+    "build": "2c72c2524bc3",
+    "environment": "preview"
+  },
+  "verifiedOfflineAssets": {
+    "production": 90,
+    "preview": 105
+  },
+  "unit": 386,
+  "backend": 9,
+  "browserSuites": {
+    "anatomy": {
+      "checks": 8,
+      "evidence": "artifacts/interactive-3d/implementation/anatomy/results.json",
+      "layouts": 8
+    },
+    "focusAndTimer": {
+      "checks": 12,
+      "evidence": "artifacts/interactive-3d/applied-focus/results.json",
+      "layouts": 14
+    },
+    "motion": {
+      "checks": 13,
+      "evidence": "artifacts/interactive-3d/motion/results.json"
+    },
+    "menu": {
+      "checks": 9,
+      "evidence": "artifacts/interactive-3d/menu-implementation/results.json"
+    },
+    "integrated": {
+      "checks": 6,
+      "evidence": "artifacts/interactive-3d/implementation/applied/results.json"
+    },
+    "publishedPreviewUpgrade": {
+      "checks": 8,
+      "evidence": "artifacts/interactive-3d/implementation/upgrade/results.json"
+    },
+    "historicalGalleryOffline": {
+      "checks": 4,
+      "evidence": "artifacts/interactive-3d/offline/results.json"
+    }
+  },
+  "upgradeFrom": {
+    "version": "0.10.0",
+    "build": "fe90a003599d"
+  },
+  "implementationCaptures": [
+    "focus-light",
+    "menu-light",
+    "timer-light",
+    "anatomy-light",
+    "focus-dark",
+    "menu-dark",
+    "timer-dark",
+    "anatomy-dark"
+  ],
+  "sourceAndLicense": "MODEL_LICENSE.md; cached public anatomy license/attribution files accompany the pinned 2545068-byte GLB. Original asset hash remains d80bebc4045069b660ca8e7afe599d76d15ccc7d96410b3727c600ef01d24e54.",
+  "preservation": "Exact published 0.10 technical preview updates through explicit consent to this build; full synthetic journals, active workout, preferences and private photo bytes survive unchanged. First-use offline Anatomy B loads the exact GLB from the app cache without visiting the gallery. Production 0.9 shell/journal remain separate.",
+  "additionalReliability": "A real aborted IndexedDB write uncovered a null error event. Storage now always rejects with an error, the commit queue reports it safely, the gesture unwinds and a subsequent save can succeed. Focus navigation retains keyboard focus without removing its duplicate-click guard.",
+  "publication": "The exact pushed application source, native Site source/version/deployment receipts and GitHub protection outcome are maintained in PR #8.",
+  "limits": [
+    "Chromium source/browser QA with native touch, keyboard and real workers; physical iPhone/WebKit/Android, OS keyboards and assistive technology remain unverified.",
+    "Audio-session hints do not establish verified external music ducking, lock-screen audio or physical speaker output.",
+    "Canonical training-group counts remain estimates. Known exercise illustration extents do not create separate anatomical-head histories.",
+    "Subsystem development suites use isolated source snapshots; final composed-app and published-upgrade checks above verify the integrated candidate."
+  ]
+}

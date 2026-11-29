@@ -39,3 +39,7 @@ import './interactive-muscle-distribution.test.mjs';
 import './interactive-3d-model.test.mjs';
 
 import './interactive-3d-scenario-regions.test.mjs';
+
+import './anatomy-3d-integration.test.mjs';
+
+import './workout-menu.test.mjs';

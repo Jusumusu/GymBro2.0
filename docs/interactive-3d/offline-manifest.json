@@ -1,7 +1,8 @@
 {
-  "build": "67487911c52e",
+  "build": "d0e5f450caa2",
   "scope": "./review/",
   "files": [
+    "../../../anatomy-male.glb",
     "../../../aperture-dark.svg",
     "../../../aperture-light.svg",
     "../../../dm-sans.woff",
@@ -21,6 +22,9 @@
     "../../../src/active-workout.js",
     "../../../src/advanced-data.js",
     "../../../src/analytics.js",
+    "../../../src/anatomy-3d-model.js",
+    "../../../src/anatomy-3d-regions.js",
+    "../../../src/anatomy-3d-renderer.js",
     "../../../src/calendar.js",
     "../../../src/engine.js",
     "../../../src/exercise-catalog-weekly.js",
@@ -33,6 +37,6 @@
     "../../../src/muscle-contributions.js",
     "../../../src/recurrence.js"
   ],
-  "bytes": 2968363,
+  "bytes": 5517369,
   "excludes": "Application documents, database data, photos and updater state are not cached or changed."
 }

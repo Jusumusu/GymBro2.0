@@ -1,8 +1,11 @@
 {
   "version": "0.10.0",
   "notes": [
-    "Development preview for interactive anatomy and workout refinement. Production remains on 0.9.0.",
-    "The 3D anatomy, one-screen Focus, motion, workout menu and rest-alert designs are interactive review concepts awaiting your selection.",
-    "Independent fixes cover duplicate Weekly content, graph display precision and dismissal, rest audio lifecycle and weighted muscle distribution. Your records and app update choices are preserved."
+    "Development preview: your selected Anatomy B, Focus C, Motion C, Menu A and Timer B are integrated. Production remains on 0.9.0.",
+    "Rotate and zoom the real 3D anatomy, select individual muscles and review your saved training. Neutral colors, clear muscle borders and cyan selection keep the map easy to read.",
+    "The Balanced Training Panel keeps current-set logging, previous performance, progress and navigation within the mobile Focus view. Large text and the keyboard retain an accessible scrolling fallback.",
+    "Focus swipes follow your finger and settle with the selected expressive motion. Reduced Motion keeps transitions immediate.",
+    "Focus stays visible beside a compact workout menu. Existing workout tools remain available, and completed rest alerts have a large Dismiss Alert action.",
+    "Chart precision, outside-touch dismissal, weighted muscle distribution and rest-audio repairs remain included. Your history, photos, preferences and active workout are preserved."
   ]
 }

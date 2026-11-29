@@ -14,7 +14,10 @@ while(pending.length){
  if(!/\.(?:html|css|js|mjs)$/.test(file))continue;
  const text=bytes.toString(),matches=[...text.matchAll(/(?:\bfrom\s*|\bimport\s*)['"]([^'"]+)['"]/g),...text.matchAll(/\bimport\(\s*['"]([^'"]+)['"]\s*\)/g),...text.matchAll(/new URL\(\s*['"]([^'"]+)['"]/g),...text.matchAll(/(?:src|href)=["']([^"']+)["']/g),...text.matchAll(/url\(\s*['"]?([^)'"\s]+)['"]?\s*\)/g)];
  for(const match of matches){const href=match[1].split(/[?#]/)[0];if(!href||href.includes('${')||/^(?:[a-z]+:|\/)/i.test(href)||!path.posix.extname(href)||href==='sw.js')continue;
-  const dependency=path.posix.normalize(path.posix.join(path.posix.dirname(file),href));
+  let dependency=path.posix.normalize(path.posix.join(path.posix.dirname(file),href));
+  // Node-only model loaders address source public/; the static builder emits
+  // those same immutable assets at the app root, beside index.html.
+  if(dependency.startsWith('public/'))dependency=dependency.slice('public/'.length);
   if(dependency===base+'/sw.js')continue;
   try{if((await stat(sourcePath(dependency))).isFile())pending.push(dependency);}catch(error){throw Error(`Missing review dependency ${href} from ${file}: ${error.message}`);}
  }

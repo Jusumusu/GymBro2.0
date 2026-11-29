@@ -1,5 +1,7 @@
 # Anatomy & Focus design studies
 
+The user approved **Anatomy B · Focus C · Motion C · Menu A · Timer B** on November 28, 2026. These are now integrated in the actual development preview. See [the implemented selection](../implementation/) and [approval.json](../approval.json). The comparisons and recommendations below record the earlier review.
+
 These prototypes use fictional data held only in page memory. They do not open IndexedDB, register the application worker, read a journal, or apply design selections. The review has its own narrow offline scope. Main stays on the approved 0.9 release; the separate application preview contains independent technical fixes.
 
 ## Recommended combination
