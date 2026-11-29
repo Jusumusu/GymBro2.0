@@ -66,7 +66,7 @@
         "presentation": "All named anatomical layers with illustrative fiber material"
       },
       "modelFallback": false,
-      "modelLoadMs": 0.2999999998137355,
+      "modelLoadMs": 0.10000000149011612,
       "loading": false,
       "loadError": null,
       "meshCount": 221,
@@ -75,8 +75,8 @@
       "frames": 3,
       "drawCalls": 1320,
       "drawCallsPerFrame": 440,
-      "lastFrameMs": 1.900000000372529,
-      "lastDraw": 2723.5,
+      "lastFrameMs": 0.6000000014901161,
+      "lastDraw": 945.7,
       "framePending": false,
       "gpuBuffers": 884,
       "visible": true,
@@ -86,22 +86,22 @@
       "pointers": 0,
       "performanceSamples": [
         {
-          "at": 1606.9,
-          "cpuMs": 0.7000000001862645,
+          "at": 612.4,
+          "cpuMs": 0.9000000022351742,
           "dragging": false
         },
         {
-          "at": 2406.8,
-          "cpuMs": 1.7999999998137355,
+          "at": 779,
+          "cpuMs": 0.5,
           "dragging": false
         },
         {
-          "at": 2723.5,
-          "cpuMs": 1.900000000372529,
+          "at": 945.7,
+          "cpuMs": 0.6000000014901161,
           "dragging": false
         }
       ],
-      "elapsedMs": 1429.0999999996275
+      "elapsedMs": 486.9000000022352
     },
     {
       "renderer": "webgl",
@@ -153,7 +153,7 @@
         "presentation": "Supported muscle layers and refined satin boundaries"
       },
       "modelFallback": false,
-      "modelLoadMs": 0.599999999627471,
+      "modelLoadMs": 0.30000000074505806,
       "loading": false,
       "loadError": null,
       "meshCount": 189,
@@ -162,8 +162,8 @@
       "frames": 2,
       "drawCalls": 752,
       "drawCallsPerFrame": 376,
-      "lastFrameMs": 1.7000000001862645,
-      "lastDraw": 10373.2,
+      "lastFrameMs": 1.300000000745058,
+      "lastDraw": 3828.9,
       "framePending": false,
       "gpuBuffers": 756,
       "visible": true,
@@ -173,17 +173,17 @@
       "pointers": 0,
       "performanceSamples": [
         {
-          "at": 9739.93,
-          "cpuMs": 0.7000000001862645,
+          "at": 3628.9,
+          "cpuMs": 0.3999999985098839,
           "dragging": false
         },
         {
-          "at": 10373.2,
-          "cpuMs": 1.7000000001862645,
+          "at": 3828.9,
+          "cpuMs": 1.300000000745058,
           "dragging": false
         }
       ],
-      "elapsedMs": 1069.7000000001863
+      "elapsedMs": 354
     },
     {
       "renderer": "webgl",
@@ -235,17 +235,17 @@
         "presentation": "Superficial muscle surfaces, retained erectors and restrained shading"
       },
       "modelFallback": false,
-      "modelLoadMs": 0.20000000018626451,
+      "modelLoadMs": 0,
       "loading": false,
       "loadError": null,
       "meshCount": 165,
       "triangles": 113413,
       "vertices": 60427,
-      "frames": 3,
-      "drawCalls": 984,
+      "frames": 2,
+      "drawCalls": 656,
       "drawCallsPerFrame": 328,
-      "lastFrameMs": 1.3999999994412065,
-      "lastDraw": 17156.2,
+      "lastFrameMs": 0.5,
+      "lastDraw": 6445.5,
       "framePending": false,
       "gpuBuffers": 660,
       "visible": true,
@@ -255,22 +255,17 @@
       "pointers": 0,
       "performanceSamples": [
         {
-          "at": 16539.63,
-          "cpuMs": 1.199999999254942,
+          "at": 6295.464,
+          "cpuMs": 0.6000000014901161,
           "dragging": false
         },
         {
-          "at": 16872.9,
-          "cpuMs": 0.6999999992549419,
-          "dragging": false
-        },
-        {
-          "at": 17156.2,
-          "cpuMs": 1.3999999994412065,
+          "at": 6445.5,
+          "cpuMs": 0.5,
           "dragging": false
         }
       ],
-      "elapsedMs": 872.0999999996275
+      "elapsedMs": 287.1000000014901
     }
   ],
   "performance": [
@@ -279,8 +274,8 @@
       "triangles": 126922,
       "drawCallsPerFrame": 440,
       "nativeDragFrames": 60,
-      "cpuSubmissionP50": 0.40000000037252903,
-      "cpuSubmissionP95": 0.6000000005587935,
+      "cpuSubmissionP50": 0.4000000022351742,
+      "cpuSubmissionP95": 0.8000000007450581,
       "devicePixelRatio": 3,
       "renderPixelRatio": 1.648876404494382,
       "gpuRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
@@ -291,8 +286,8 @@
       "triangles": 121328,
       "drawCallsPerFrame": 376,
       "nativeDragFrames": 60,
-      "cpuSubmissionP50": 0.39999999944120646,
-      "cpuSubmissionP95": 0.900000000372529,
+      "cpuSubmissionP50": 0.4000000022351742,
+      "cpuSubmissionP95": 0.6000000014901161,
       "devicePixelRatio": 3,
       "renderPixelRatio": 1.648876404494382,
       "gpuRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
@@ -303,8 +298,8 @@
       "triangles": 113413,
       "drawCallsPerFrame": 328,
       "nativeDragFrames": 60,
-      "cpuSubmissionP50": 0.2999999998137355,
-      "cpuSubmissionP95": 0.900000000372529,
+      "cpuSubmissionP50": 0.30000000074505806,
+      "cpuSubmissionP95": 0.6000000014901161,
       "devicePixelRatio": 3,
       "renderPixelRatio": 1.648876404494382,
       "gpuRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
@@ -317,168 +312,168 @@
       "theme": "light",
       "view": "front",
       "file": "artifacts/interactive-3d/renderer/a-light-front.png",
-      "hash": "bfc45a16457c9ee0c3a2de3e365c3fc5ad22306b44e7da1e2c00233677c6eeb4"
+      "hash": "b08e1efe180e1423583a2c99b0e976e650edbe035a3d7e7005e8887908696a04"
     },
     {
       "concept": "a",
       "theme": "light",
       "view": "back",
       "file": "artifacts/interactive-3d/renderer/a-light-back.png",
-      "hash": "511acbbbb48a52e4fdb44d9f686f7ff184fac62717cdeb29af1ea83dd5a26324"
+      "hash": "02db645031a53568542e044746cf68b22ad3585a564b13549fb806efebe361a1"
     },
     {
       "concept": "a",
       "theme": "light",
       "view": "side",
       "file": "artifacts/interactive-3d/renderer/a-light-side.png",
-      "hash": "9726aebe7da91ebcf8adc797356add1cdb8dc9e09196beb2bf1f7293b1db082e"
+      "hash": "df5a8892c3086be706443857288e3858dc40a027f07393ac5c12a7f60fc75469"
     },
     {
       "concept": "a",
       "theme": "light",
       "view": "three-quarter",
       "file": "artifacts/interactive-3d/renderer/a-light-three-quarter.png",
-      "hash": "be640d8b6685357a0401af9279fe9f0f21a69ac1943a786d59ee962987166ce6"
+      "hash": "8c8e68095a7d04750f13eec767dcc9e55bca401b4508cec29bf6f1cb97234d77"
     },
     {
       "concept": "a",
       "theme": "dark",
       "view": "front",
       "file": "artifacts/interactive-3d/renderer/a-dark-front.png",
-      "hash": "7bdeeb4cc61474ee5dca551985b8a4dd173f3991e4327829851d575ed5464587"
+      "hash": "ced45d6d31f2c28e6f33f5f3e6a4f43a886ef6815074df3527dadf9aa009a94b"
     },
     {
       "concept": "a",
       "theme": "dark",
       "view": "back",
       "file": "artifacts/interactive-3d/renderer/a-dark-back.png",
-      "hash": "b0653c6ebf9cd9e1a9ab225d21d4db84c9ad354f13a1a031798a1d98c2addc92"
+      "hash": "45a133b9d3af1f0126b8673cd4c0852f05107254292cf36b1f43d8b2f2a21332"
     },
     {
       "concept": "a",
       "theme": "dark",
       "view": "side",
       "file": "artifacts/interactive-3d/renderer/a-dark-side.png",
-      "hash": "da5c5470d4ddc96e129a23a417cb09a6b7e10bc16959b0106276a25c5339eae4"
+      "hash": "d7c56d300c3c804a0d89f7aeafa0403940bb2535cc844216d243fbad37f66219"
     },
     {
       "concept": "a",
       "theme": "dark",
       "view": "three-quarter",
       "file": "artifacts/interactive-3d/renderer/a-dark-three-quarter.png",
-      "hash": "43da5c6812f33f31b3d0dec6e93a7a2e0b0b5843d986924a540246501cc5e50b"
+      "hash": "ccd5b43d7f7efa4b3f38db97de81b2b3554821471785d6882941755f6d29d935"
     },
     {
       "concept": "b",
       "theme": "light",
       "view": "front",
       "file": "artifacts/interactive-3d/renderer/b-light-front.png",
-      "hash": "57cc494055f444b86233a2f8c38121fbaf0e488e5136c3c05f72e96d5782eb16"
+      "hash": "b8897196660c5fd4beb501a32710366f06191ecc7bf782941cd5e5f41f5236e2"
     },
     {
       "concept": "b",
       "theme": "light",
       "view": "back",
       "file": "artifacts/interactive-3d/renderer/b-light-back.png",
-      "hash": "385df54299dee5fe59aa2c76f00a01cb5e40426e7259aeb6c9c3bbe6f2bbbf94"
+      "hash": "8a1ea5403038847d2a2166ab14a35d9af3304bfdf53c386b1bfebc93313cce25"
     },
     {
       "concept": "b",
       "theme": "light",
       "view": "side",
       "file": "artifacts/interactive-3d/renderer/b-light-side.png",
-      "hash": "4f0f137acf15a3a3c3b59a23b8c08ab4b060042112a646941bcabee593d90b1f"
+      "hash": "41837ea519c8e223d333b3af438a7760d1c243d5b679ecb51ed76388bcd26077"
     },
     {
       "concept": "b",
       "theme": "light",
       "view": "three-quarter",
       "file": "artifacts/interactive-3d/renderer/b-light-three-quarter.png",
-      "hash": "19a86c337ed38fc75e355a1a79cfd39ff2caec209c3ace502c3a42a4f6e4e4d4"
+      "hash": "cc9b6c73df1cc25c3b5c786488e4750137d5266627bb855472ac1cc7e8430723"
     },
     {
       "concept": "b",
       "theme": "dark",
       "view": "front",
       "file": "artifacts/interactive-3d/renderer/b-dark-front.png",
-      "hash": "b09485495699d25a4c2fac19af9b9e3c427be7f945cb8e39ec877647c013a3e5"
+      "hash": "b637bb368ffba820a11dca5e226f2f3474e6420defb3288c8a6d028e9f74b5bb"
     },
     {
       "concept": "b",
       "theme": "dark",
       "view": "back",
       "file": "artifacts/interactive-3d/renderer/b-dark-back.png",
-      "hash": "42e6570282b43eda3906331998aa8ff1e265c129bba2a20175f3fe98c168806b"
+      "hash": "b4cb62a207f3349bdc1856f48bcb9cfeea3e249748619cccebb02c61bf1ac04c"
     },
     {
       "concept": "b",
       "theme": "dark",
       "view": "side",
       "file": "artifacts/interactive-3d/renderer/b-dark-side.png",
-      "hash": "b82406b50fa30cff0ddda1a49095ee7590caf53919253124fca372f333b4af9a"
+      "hash": "64bc2488ffa6f67476d6deb91025d297bbbb29705e0994a7889cb9034ca3d5ed"
     },
     {
       "concept": "b",
       "theme": "dark",
       "view": "three-quarter",
       "file": "artifacts/interactive-3d/renderer/b-dark-three-quarter.png",
-      "hash": "d47457f5fad9570d43b70d3da915831919ff289eb86c57f9cdfcade6aa83e2bd"
+      "hash": "4fd468f5d1bdd568e8a084d769096d84f196ae373021bbcadd9ca22e7c659f14"
     },
     {
       "concept": "c",
       "theme": "light",
       "view": "front",
       "file": "artifacts/interactive-3d/renderer/c-light-front.png",
-      "hash": "70d834fa62c8edf182aa1b71b0bab96e0dd3844f53e81c84eb4eb2fabd24650e"
+      "hash": "f1677afc9fcb88384936795a77757fbc5635d8c19fbc2e3a04ab051618f7ba4d"
     },
     {
       "concept": "c",
       "theme": "light",
       "view": "back",
       "file": "artifacts/interactive-3d/renderer/c-light-back.png",
-      "hash": "1a8276ba1ee441627e118c2a09215c2aecbbff6143e0c83064bde1f5a4e69441"
+      "hash": "de58985de6928b43f8d985897e8faeaf3fad9e13723c3e340092d263e9b35d69"
     },
     {
       "concept": "c",
       "theme": "light",
       "view": "side",
       "file": "artifacts/interactive-3d/renderer/c-light-side.png",
-      "hash": "43734f58d0f391808c3317c2b3663c2da1d170527bd1d3dbc30b2a780feb53df"
+      "hash": "1b05cd9538fba90d0f8b18bf10d74e74d65ebfd29b07adea81d6f028afdfb69d"
     },
     {
       "concept": "c",
       "theme": "light",
       "view": "three-quarter",
       "file": "artifacts/interactive-3d/renderer/c-light-three-quarter.png",
-      "hash": "3faac2f20a02e0ac0d464e55629f71b86f060caabdb88e8d5a81c41b4f99dbe2"
+      "hash": "695c27eda5b0f70419dd503ff01548f07ba402aa7cd0a791b209ac5355552d32"
     },
     {
       "concept": "c",
       "theme": "dark",
       "view": "front",
       "file": "artifacts/interactive-3d/renderer/c-dark-front.png",
-      "hash": "d996b4b49dbf1a164945d756677e6621c29b1743ebf5295e6fdbeb6f9eab42eb"
+      "hash": "bacbd987a3830152e5e679548599f5eb790dbb5e44acd8034be769bfa82d8694"
     },
     {
       "concept": "c",
       "theme": "dark",
       "view": "back",
       "file": "artifacts/interactive-3d/renderer/c-dark-back.png",
-      "hash": "2ee51ccc42bb65249f9ef224897672e6bfa51e9aa26b02df82c2985d238dfa45"
+      "hash": "9ce2b3d32c4dc976f5455ab5e51dbceb511bea89119eb7bca55654ce740871ac"
     },
     {
       "concept": "c",
       "theme": "dark",
       "view": "side",
       "file": "artifacts/interactive-3d/renderer/c-dark-side.png",
-      "hash": "94c26f12f5dd00d2091283905cfd673d47e21f3b043708369b6950d6d0e18f1b"
+      "hash": "1d7ed512f061f70ad5c3157f9b16c84ca8fdf63ed02df7058fb277626da98f29"
     },
     {
       "concept": "c",
       "theme": "dark",
       "view": "three-quarter",
       "file": "artifacts/interactive-3d/renderer/c-dark-three-quarter.png",
-      "hash": "283a0c7a618dbe75bc8b10c36b215b155d6dbbb7c58a3285acdb644536cf5039"
+      "hash": "07dd7e1f1e44437848dc37fa4742a0a8b99f4a9ed9c250b06d179d5a40ce1315"
     }
   ],
   "neutralCaptures": [

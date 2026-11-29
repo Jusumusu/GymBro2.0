@@ -25,7 +25,7 @@ async function finalAnatomySelection(){
    const selected=await b.js(`(()=>{const api=window.reviewAnatomyViewers.get('${key}');return{diagnostic:api.getDiagnostics(),styles:${JSON.stringify(result.ids)}.map(id=>api.getRegionStyle(id))}})()`);
    assert.equal(selected.diagnostic.selected.muscle,'Chest');assert.equal(JSON.stringify(selected.diagnostic.counts),result.counts);
    assert.deepEqual(selected.styles.map(x=>x.color),result.before.map(x=>x.color));assert.deepEqual(selected.styles.map(x=>x.role),result.before.map(x=>x.role));assert.ok(selected.styles.every(x=>x.selected));
-   selections.push({key,outlineMeshes:result.ids,fillUnchanged:true,countsUnchanged:true});
+   selections.push({key,outlineMeshes:result.ids,trainingMaterialsUnchanged:true,countsUnchanged:true});
   }
   await b.js('document.querySelector("#concepts").scrollIntoView({block:"start",behavior:"instant"})');await b.until('[...window.reviewAnatomyViewers.values()].every(v=>v.getDiagnostics().frames>0)');await sleep(100);
   await b.shot(`${out}/anatomy-selection-${appearance}.png`);
@@ -33,8 +33,8 @@ async function finalAnatomySelection(){
   await sleep(100);await b.shot(`${out}/anatomy-${appearance}.png`);
  }
  assert.deepEqual(b.errors,[]);
- await writeFile(out+'/anatomy-selection-results.json',JSON.stringify({checks:['All six neutral anatomy views compile and select with unchanged contribution colors and counts; cyan contours identify selection separately.'],selections,errors:b.errors,scope:'Fresh Chromium source-gallery verification after final selection shader change; existing responsive matrix remains valid.'},null,2)+'\n');
- pass('All six final anatomy views preserve training fills/counts during selection and render updated default/selected light-dark evidence');
+ await writeFile(out+'/anatomy-selection-results.json',JSON.stringify({checks:['All six neutral anatomy views compile and select with unchanged base contribution materials and counts; a teal overlay and bold contours identify selection separately.'],selections,errors:b.errors,scope:'Fresh Chromium source-gallery verification after final selection shader change; existing responsive matrix remains valid.'},null,2)+'\n');
+ pass('All six final anatomy views preserve base training materials/counts during group selection and render updated default/selected light-dark evidence');
 }
 try{
  if(process.env.GYMBRO_GALLERY_ANATOMY_ONLY)await finalAnatomySelection();else{

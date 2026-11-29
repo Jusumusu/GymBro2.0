@@ -6,6 +6,7 @@ import {muscleSets} from '../src/analytics.js';
 import {EXERCISES,MUSCLES} from '../src/exercises.js';
 import {today} from '../src/model.js';
 import {weekStartFor,addDays} from '../src/calendar.js';
+import {ANATOMY_GROUPS} from '../src/anatomy-3d-groups.js';
 const date=today();
 const entries=()=>Array.from({length:3},(_,i)=>({id:'set-'+i,type:'working',kg:60,reps:8,done:true,skipped:false}));
 const fixture=(...ids)=>({customExercises:[],upgrade:{weekStartsOn:1},sessions:[{id:'session',date,exercises:ids.map(exerciseId=>({id:exerciseId,exerciseId,entries:entries()}))}]});
@@ -51,6 +52,17 @@ test('Sunday preference and missing metadata preserve canonical data and no inve
  const before=structuredClone(state),facts=muscleFacts(state,date),filter=recordedRegionFilter(state,date);
  assert.equal(filter(mesh('biceps_femoris_long','Hamstrings')),true);assert.equal(filter(mesh('biceps_femoris_short','Hamstrings')),false);
  assert.deepEqual(facts.counts,muscleSets(state,date));assert.equal(facts.weeks.length,6);assert.deepEqual(state,before);
- assert.match(muscleInformationView(state,'Hamstrings',{id:'biceps_femoris_long_left',label:'Long head of biceps femoris'}),/Separate muscle-head totals are not inferred/);
+ assert.match(muscleInformationView(state,'Hamstrings'),/One training total for the whole group, including both sides/);
  const view=muscleMapView(state);assert.match(view,/data-anatomy-model="B"/);for(const muscle of MUSCLES)assert(view.includes('value="'+muscle+'"'));assert(!view.includes('<svg'),'Atlas is created only if 3D fails');
+});
+
+test('familiar anatomy groups preserve all canonical categories and do not expose tiny mesh selections',()=>{
+ const state=fixture('bench');assert.deepEqual(Object.keys(ANATOMY_GROUPS),MUSCLES);
+ for(const [muscle,group] of Object.entries(ANATOMY_GROUPS)){
+  const view=muscleInformationView(state,muscle,{id:'small-left-mesh',label:'Unnecessary subdivision name'});
+  assert(view.includes('<h2>'+group.label+'</h2>'));assert(view.includes(group.description));assert(!view.includes('Unnecessary subdivision name'));
+  assert.match(view,/Selected · Both sides/);
+ }
+ const view=muscleMapView(state);assert.match(view,/value="Adductors"[^>]*>Inner thighs/);assert.match(view,/value="Obliques"[^>]*>Side abs/);
+ assert.equal((view.match(/<option value="/g)||[]).length,MUSCLES.length+3,'only existing groups, empty choice and the two training filters');
 });

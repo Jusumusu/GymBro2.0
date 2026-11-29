@@ -5,3 +5,11 @@
 > the anatomy shouldnt look realistic in its colors so its not disturbing and there should be clear borders between the muscles
 
 All three 3D studies use illustrative cool-neutral surfaces and clearly separated individual muscles. Training remains blue with softer secondary/supporting tones, and selection is independent. Detailed Anatomy A, Premium Athletic B and Minimal Sculpted C keep different surface/layer presentations. The supplied reference continues to guide proportions and anatomical clarity. The new studies remain in review; no final visual selection or main merge is implied.
+
+## November 29, 2026 — clear, familiar muscle groups
+
+The user requests a stronger selection, both sides highlighted when selecting paired muscles (such as calves), and accurate grouping of less relevant small muscles so the average person can understand the map.
+
+The actual Anatomy B app now selects one of the existing 14 training categories, rather than a single anatomical head or side. Calf heads and soleus form Calves; shoulder heads form Shoulders; the small wrist/finger muscles form Forearms. Familiar labels include Abs, Side abs and Inner thighs, with short accurate explanations. Back and Lower back, and Abs and Side abs, stay distinct. Original mesh shapes, individual borders, canonical IDs, exercise classifications and numeric history remain intact.
+
+A teal surface highlight plus a bolder contrasting outline makes selection visible even with no recorded work. A compact group label confirms that both sides are selected. Tapping the other side or another head keeps the group selected; Clear selection, Escape and a background tap can clear it. Selection does not assign training activity or duplicate either side's sets. This directly refines the approved Anatomy B; no main merge is implied.

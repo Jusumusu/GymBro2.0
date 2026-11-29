@@ -2,7 +2,7 @@
 
 The user selected **Anatomy B · Focus C · Motion C · Menu A · Timer B** on November 28, 2026. All five are integrated in the actual application on `feature/interactive-3d-muscle-map-focus-refinement` / PR #8. Approval is recorded in approval.json. No main merge is authorized; application main remains released 0.9.0 (`beaa51f`, build `2be4050f23d5`).
 
-- Anatomy B uses the neutral, clearly bordered licensed 3D model with real saved training data, orbit/pinch/raycast selection, independent cyan contours, named controls, trends and recent exercises. Selection and theme changes retain the model/camera. The approved Atlas remains a WebGL/load-error fallback. The GLB and full required notices enter the verified app cache, including first use offline.
+- Anatomy B uses the neutral, clearly bordered licensed 3D model with real saved training data, orbit/pinch/raycast selection, a strong teal selection fill/outline across both sides of familiar muscle groups, named controls, trends and recent exercises. Selection and theme changes retain the model/camera. The approved Atlas remains a WebGL/load-error fallback. The GLB and full required notices enter the verified app cache, including first use offline.
 - Focus C uses the Balanced Training Panel for current logging, prior performance, the set queue, timer and navigation. The Focus shell/stage stay mounted through saved set completion and exercise changes. Short screens reserve timer space; large text and keyboard-height views keep controls reachable through contained scrolling.
 - Motion C follows a native finger gesture and settles over 360 ms with a restrained opacity handoff. One gesture produces one navigation/write; pointer capture, rapid reversals, pending writes, canceled saves, supersets and Reduced Motion are covered.
 - Menu A keeps Focus visible beside an anchored dropdown containing the existing workout tools. Outside interaction, keyboard navigation and dialog focus return work without saving or replacing edited fields.
@@ -14,11 +14,13 @@ The earlier graph precision/dismissal, duplicate Weekly removal, weighted contri
 
 `implementation-verification.json` records the final integrated build, exact published-preview upgrade, test totals, source captures and limitations. `verification.json` retains the earlier pre-integration review evidence. The implementation landing page is `implementation/`; the original fifteen comparisons remain at `review/`.
 
-386 unit and 9 backend tests pass. Final actual-app checks cover native swipe, stable completion, both themes, every selected interface, original journal records, independent Weekly Review and offline model loading. The exact previously published 0.10 preview upgrades without interrupting its workout or changing journal/photo bytes; the 2.55MB GLB is available on first offline visit. The composed site verifies byte-identical 0.9 production and all 105 preview offline-asset digests.
+387 unit and 9 backend tests pass. Final actual-app checks cover native swipe, stable completion, both themes, every selected interface, original journal records, independent Weekly Review and offline model loading. The exact previously published 0.10 preview upgrades without interrupting its workout or changing journal/photo bytes; the 2.55MB GLB is available on first offline visit. The composed site verifies byte-identical 0.9 production and all 106 preview offline-asset digests.
 
 All fixtures are synthetic in fresh browser profiles. Chromium checks distinguish native touch/keyboard/IDB/Web Audio/worker behavior from viewport and keyboard-height simulation. Physical iPhone/WebKit/Android, OS keyboard/assistive-technology behavior and external music interruption remain unverified.
 
-The exact publication receipts and working URLs are maintained in PR #8. GitHub Pages rejected the earlier new-branch deployment under existing environment protection; no rule is changed or bypassed. The existing owner-private review Site supplies the working preview.
+The exact publication receipts and working URLs are maintained in PR #8. GitHub Pages now deploys this branch successfully to `/preview/`; the earlier protection rejection was superseded by run 46256032629 attempt 2. No rule was changed or bypassed by this implementation. The existing owner-private review Site retains the preceding selected-design mirror.
+
+The November 29 refinement keeps all 14 training groups but removes individual-head selections and technical names from the actual map. Both sides select together, with a visible teal surface and bold border, including when untrained or using the direct-only filter. See USER_REFINEMENTS.md and `artifacts/interactive-3d/implementation/anatomy/results.json`.
 
 Reproduce the main applied checks with:
 

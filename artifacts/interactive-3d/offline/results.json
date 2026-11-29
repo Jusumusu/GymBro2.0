@@ -5,9 +5,9 @@
     "All fifteen interactive studies remain navigable offline with no uncaught browser error",
     "Returning offline to production retains its released 0.9 shell and unchanged journal"
   ],
-  "reviewBuild": "d0e5f450caa2",
-  "assets": 34,
-  "bytes": 5517369,
+  "reviewBuild": "d42e94579a15",
+  "assets": 35,
+  "bytes": 5519529,
   "errors": [],
   "scope": "Actual Chromium verified gallery-worker install, offline reload and separate production worker/journal. Synthetic fresh browser profile; not physical-device certification."
 }

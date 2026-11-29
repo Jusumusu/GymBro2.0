@@ -1,7 +1,7 @@
 {
   "release": {
     "version": "0.10.0",
-    "build": "2c72c2524bc3"
+    "build": "6037bff68faf"
   },
   "checks": [
     "Actual Focus C exposes logging, previous context and navigation within the mobile viewport",

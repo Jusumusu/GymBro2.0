@@ -4,15 +4,16 @@ import {muscleFacts,muscleInformationView,atlasFigureView} from './muscle-map.js
 import {MUSCLES} from './exercises.js';
 import {ANATOMY} from './anatomy.js';
 import {today} from './model.js';
+import {anatomyGroupLabel} from './anatomy-3d-groups.js';
 
 /** Own one canvas while its route is mounted. UI selections never save state. */
 export function createAnatomyMap({getState,getSelection,onSelection,onContentUpdate,document:doc=globalThis.document,viewerFactory=createAnatomyViewer}={}){
  const win=doc.defaultView;
- let root=null,host=null,viewer=null,events=null,themeObserver=null,lastState=null,lastDate=null,lastSelection=null,contentKey=null,picked=null,fallback=false,fallbackSide='front',fallbackError=null;
+ let root=null,host=null,viewer=null,events=null,themeObserver=null,lastState=null,lastDate=null,lastSelection=null,contentKey=null,fallback=false,fallbackSide='front',fallbackError=null;
  const selection=()=>MUSCLES.includes(getSelection())?getSelection():null;
  const theme=()=>doc.documentElement.dataset.theme==='dark'?'dark':'light';
  function cleanup(){
-  events?.abort();events=null;themeObserver?.disconnect();themeObserver=null;viewer?.destroy();viewer=null;root=null;host=null;lastState=null;lastDate=null;lastSelection=null;contentKey=null;picked=null;fallback=false;fallbackError=null;
+  events?.abort();events=null;themeObserver?.disconnect();themeObserver=null;viewer?.destroy();viewer=null;root=null;host=null;lastState=null;lastDate=null;lastSelection=null;contentKey=null;fallback=false;fallbackError=null;
  }
  function paintAtlas(){
   if(!root||!host)return;
@@ -31,8 +32,8 @@ export function createAnatomyMap({getState,getSelection,onSelection,onContentUpd
   if(root!==mountedRoot||!root?.isConnected)return;
   fallbackError=error?.message||String(error);viewer?.destroy();viewer=null;fallback=true;const selected=selection();if(selected&&!ANATOMY[fallbackSide].some(region=>region.muscle===selected))fallbackSide=ANATOMY.front.some(region=>region.muscle===selected)?'front':'back';paintAtlas();
  }
- function choose(value,region=null){
-  picked=region;onSelection?.(MUSCLES.includes(value)?value:null);sync();
+ function choose(value){
+  onSelection?.(MUSCLES.includes(value)?value:null);sync();
  }
  function mount(next){
   root=next;host=root.querySelector('[data-anatomy-viewer]');events=new AbortController();const options={signal:events.signal},mountedRoot=root;
@@ -54,8 +55,9 @@ export function createAnatomyMap({getState,getSelection,onSelection,onContentUpd
   themeObserver=new win.MutationObserver(()=>viewer?.setTheme(theme()));themeObserver.observe(doc.documentElement,{attributes:true,attributeFilter:['data-theme']});
   const state=getState(),date=today();
   viewer=viewerFactory(host,{concept:'b',theme:theme(),showHint:false,proceduralFallback:false,contributions:muscleFacts(state,date).counts,regionFilter:recordedRegionFilter(state,date),onSelect:region=>{
-   const value=region?.muscle||null,toggleOff=!!region&&region.id===picked?.id&&value===selection();
-   choose(toggleOff?null:value,toggleOff?null:region);
+   // A tap on either side or another head keeps the whole group selected.
+   // The explicit Clear selection control avoids toggling paired muscles off.
+   choose(region?.muscle||null);
   },onError:error=>queueMicrotask(()=>useAtlas(error,mountedRoot))});
  }
  function sync(){
@@ -63,17 +65,17 @@ export function createAnatomyMap({getState,getSelection,onSelection,onContentUpd
   if(next!==root){cleanup();if(next)mount(next);}
   if(!root)return;
   const state=getState(),date=today(),selected=selection(),factsChanged=state!==lastState||date!==lastDate;
-  if(selected!==lastSelection&&picked?.muscle!==selected)picked=null;
   if(viewer){
    if(factsChanged){viewer.setContributions(muscleFacts(state,date).counts);viewer.setRegionFilter(recordedRegionFilter(state,date));}
-   viewer.setTheme(theme());viewer.selectMuscle(selected,{notify:false,preserveRegion:!!picked&&picked.muscle===selected});
+   viewer.setTheme(theme());viewer.selectMuscle(selected,{notify:false});
   }
   if(fallback&&(factsChanged||selected!==lastSelection)){if(selected!==lastSelection&&selected&&!ANATOMY[fallbackSide].some(region=>region.muscle===selected))fallbackSide=ANATOMY.front.some(region=>region.muscle===selected)?'front':'back';paintAtlas();}
   const picker=root.querySelector('[data-anatomy-muscle]');if(picker.value!==(selected||''))picker.value=selected||'';
-  const key=selected+'|'+(picked?.id||'');
+  const badge=root.querySelector('[data-anatomy-selection]');badge.hidden=!selected;badge.querySelector('strong').textContent=selected?'✓ '+anatomyGroupLabel(selected):'';
+  const key=selected;
   if(factsChanged||key!==contentKey){
    const information=root.querySelector('[data-muscle-information]'),trendOpen=information.querySelector('[data-muscle-trend]')?.open,hadFocus=information.contains(doc.activeElement);
-   information.innerHTML=muscleInformationView(state,selected,picked);
+   information.innerHTML=muscleInformationView(state,selected);
    if(trendOpen&&information.querySelector('[data-muscle-trend]'))information.querySelector('[data-muscle-trend]').open=true;
    if(hadFocus)(information.querySelector('[data-action="clear-muscle"]')||picker).focus({preventScroll:true});
    contentKey=key;onContentUpdate?.();

@@ -1,5 +1,5 @@
 /* Approved B — Premium Athletic: neutral satin anatomy, clear mesh borders,
-   blue recorded contributions and independent cyan selection. */
+   blue recorded contributions and independent teal group selection. */
 .anatomy-3d-layout{align-items:start;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
 .anatomy-3d-layout .anatomy-panel{min-width:0;padding:20px;overflow:hidden}
 .anatomy-3d-heading{display:flex;align-items:start;justify-content:space-between;gap:12px;text-align:left}
@@ -25,7 +25,7 @@
 .anatomy-3d-legend i{display:inline-block;width:9px;height:9px;border-radius:3px;background:#297cdc}
 .anatomy-3d-legend [data-role=secondary]{background:#6ba9c2}
 .anatomy-3d-legend [data-role=stabilizer]{background:#9aafb7}
-.anatomy-3d-legend [data-role=selection]{background:transparent;border:2px solid #21b3c2}
+.anatomy-3d-legend [data-role=selection]{background:#1fc2b0;border:2px solid #07594f}
 .anatomy-3d-layout .map-note{font-size:11px;text-align:center;line-height:1.65;margin:0}
 .anatomy-3d-credits{text-align:left;margin-top:16px;border-top:1px solid var(--line);padding-top:4px}
 .anatomy-3d-credits summary{min-height:44px;font-size:11px;padding:12px 0;cursor:pointer}
@@ -33,7 +33,10 @@
 .anatomy-3d-credits a{text-decoration:underline;text-underline-offset:3px}
 .anatomy-3d-layout .muscle-information{min-width:0}
 .anatomy-3d-layout .muscle-information>.badge{display:inline-block;margin:4px 0 14px}
-.anatomy-region-label{font-size:12px;color:var(--accent);margin:0 0 12px}
+.anatomy-3d-selection{position:absolute;top:10px;right:0;max-width:calc(100% - 58px);margin:0;padding:9px 12px;border:1px solid #138677;border-radius:11px;background:var(--surface);color:var(--ink);pointer-events:none;text-align:right}
+.anatomy-3d-selection[hidden]{display:none}
+.anatomy-3d-selection strong{display:block;font-size:12px;line-height:1.4}
+.anatomy-3d-selection span{display:block;font-size:10px;color:var(--muted);margin-top:2px}
 .anatomy-group-note{font-size:12px;line-height:1.7}
 .anatomy-3d-layout [data-muscle-trend]{margin-top:16px}
 .anatomy-3d-layout [data-muscle-trend]>summary{min-height:44px;font-size:12px;cursor:pointer}

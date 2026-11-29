@@ -1,5 +1,5 @@
 {
-  "build": "d0e5f450caa2",
+  "build": "d42e94579a15",
   "scope": "./review/",
   "files": [
     "../../../anatomy-male.glb",
@@ -22,6 +22,7 @@
     "../../../src/active-workout.js",
     "../../../src/advanced-data.js",
     "../../../src/analytics.js",
+    "../../../src/anatomy-3d-groups.js",
     "../../../src/anatomy-3d-model.js",
     "../../../src/anatomy-3d-regions.js",
     "../../../src/anatomy-3d-renderer.js",
@@ -37,6 +38,6 @@
     "../../../src/muscle-contributions.js",
     "../../../src/recurrence.js"
   ],
-  "bytes": 5517369,
+  "bytes": 5519529,
   "excludes": "Application documents, database data, photos and updater state are not cached or changed."
 }

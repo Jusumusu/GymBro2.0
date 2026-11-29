@@ -1,5 +1,6 @@
 import * as anatomyModels from './anatomy-3d-model.js';
-import {CONTRIBUTION_MUSCLES,muscleLabel} from './muscle-contributions.js';
+import {CONTRIBUTION_MUSCLES} from './muscle-contributions.js';
+import {anatomyGroupLabel as muscleLabel} from './anatomy-3d-groups.js';
 
 // A real indexed-triangle WebGL scene. No DOM/image rotations,
 // third-party asset requests, persistent state or continuously running render loop.
@@ -112,7 +113,11 @@ const FRAGMENT=`
   color+=vec3(0.75,0.84,0.92)*spec*0.055;
   color+=uRim*rim*(0.09+uTheme*0.06);
   color=mix(color,uBorder,rim*0.46);
-  color=mix(color,uSelection,clamp(rim*0.86*uSelected,0.0,0.86));
+  // Selection covers the whole group visibly, independently of training work.
+  // Preserve the surface lighting and individual seams instead of a flat mask.
+  vec3 selectionColor=uSelection*fiber*(0.67+diffuse*0.32+back*0.10);
+  color=mix(color,selectionColor,0.78*uSelected);
+  color=mix(color,mix(uSelection,vec3(0.8,1.0,0.95),0.45),rim*0.40*uSelected);
   gl_FragColor=vec4(color,1.0);
  }
 `;
@@ -121,7 +126,7 @@ const palettes={
  b:{light:[0.79,0.82,0.82],dark:[0.66,0.72,0.75],bone:[0.85,0.88,0.89],fiber:.1,gloss:36},
  c:{light:[0.72,0.77,0.80],dark:[0.51,0.59,0.65],bone:[0.78,0.82,0.84],fiber:0,gloss:12}
 };
-const colors={primary:[0.12,0.48,0.92],secondary:[0.31,0.64,0.78],stabilizer:[0.50,0.64,0.69],selected:[0.16,0.57,1],selection:[0.13,0.70,0.76]};
+const colors={primary:[0.12,0.48,0.92],secondary:[0.31,0.64,0.78],stabilizer:[0.50,0.64,0.69],selected:[0.16,0.57,1],selection:[0.12,0.76,0.69]};
 export function contributionStyle(count){
  if(!count)return {role:'none',weight:0};
  if(typeof count==='number')return {role:count>0?'primary':'none',weight:count};
@@ -138,7 +143,7 @@ export function createAnatomyViewer(container,options={}){
  const reducedMotion=win.matchMedia('(prefers-reduced-motion: reduce)');
  let concept=String(options.concept||'a').toLowerCase(),theme=options.theme==='dark'?'dark':'light';
  if(!palettes[concept])concept='a';
- let counts=options.contributions||(typeof options.scenario==='object'?options.scenario:options.resolveScenario?.(options.scenario))||{},filter='all',selected=null,selectedId=null;
+ let counts=options.contributions||(typeof options.scenario==='object'?options.scenario:options.resolveScenario?.(options.scenario))||{},filter='all',selected=null;
  let exampleScenario=!options.contributions&&typeof options.scenario==='string'?options.scenario:null;
  let regionFilter=typeof options.regionFilter==='function'?options.regionFilter:exampleScenario?options.resolveRegionFilter?.(exampleScenario):null;
  const maximumContribution=()=>Math.max(1,...Object.values(counts).map(c=>typeof c==='number'?c:(c.direct||0)+(c.indirect||0)+(c.stabilizing||0)));
@@ -158,12 +163,11 @@ export function createAnatomyViewer(container,options={}){
  container.replaceChildren(canvas,status);container.dataset.renderer='initializing';container.setAttribute('aria-busy','true');
  function announce(text){status.textContent=(modelFallback?'Anatomical asset unavailable; showing the original geometry study. ':'')+text;}
  function selection(){
-  const mesh=selectedId?meshes.find(m=>m.source.id===selectedId):null;
-  return selected?{id:mesh?.source.id||selected,label:mesh?.source.label||mesh?.source.name||muscleLabel(selected),muscle:selected,contribution:counts[selected]||{direct:0,indirect:0,stabilizing:0},role:contributionStyle(counts[selected]).role}:null;
+  return selected?{id:selected,label:muscleLabel(selected),muscle:selected,contribution:counts[selected]||{direct:0,indirect:0,stabilizing:0},role:contributionStyle(counts[selected]).role}:null;
  }
- function updateSelection(muscle,id=null,notify=true){
-  selected=MUSCLE_NAMES.includes(muscle)?muscle:null;selectedId=selected?id:null;
-  const s=selection(),label=s?(s.id===s.muscle?s.label:`${s.label} · ${muscleLabel(s.muscle)} group`):'';announce(s?`${label}${s.role==='none'?' · no recorded group contribution':' · '+s.role+' group contribution'}`:'Drag to rotate · Pinch to zoom · Tap a muscle');
+ function updateSelection(muscle,notify=true){
+  selected=MUSCLE_NAMES.includes(muscle)?muscle:null;
+  const s=selection();announce(s?`${s.label} · both sides selected${s.role==='none'?' · no recorded group contribution':' · '+s.role+' group contribution'}`:'Drag to rotate · Pinch to zoom · Tap a muscle group');
   if(notify)options.onSelect?.(s);requestDraw();return s;
  }
  function fallback(reason){
@@ -212,7 +216,7 @@ export function createAnatomyViewer(container,options={}){
     return {source:{...source,positions,normals,indices},bounds:boundsOf(positions),position:upload(positions,gl.ARRAY_BUFFER),normal:upload(normals,gl.ARRAY_BUFFER),uv:upload(uvs,gl.ARRAY_BUFFER),index:upload(indices,gl.ELEMENT_ARRAY_BUFFER),count:indices.length};
    });
    gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);gl.disable(gl.CULL_FACE);gl.clearColor(0,0,0,0);
-   canvas.hidden=false;canvas.style.display='block';container.dataset.renderer=modelFallback?'webgl-fallback':'webgl';if(options.showHint===false&&!modelFallback)status.style.display='none';if(selected)updateSelection(selected,selectedId,false);else announce('Drag to rotate · Pinch to zoom · Tap a muscle');resize();
+   canvas.hidden=false;canvas.style.display='block';container.dataset.renderer=modelFallback?'webgl-fallback':'webgl';if(options.showHint===false&&!modelFallback)status.style.display='none';if(selected)updateSelection(selected,false);else announce('Drag to rotate · Pinch to zoom · Tap a muscle group');resize();
    loading=false;container.setAttribute('aria-busy','false');options.onReady?.(api);
   }catch(error){if(destroyed||generation!==loadGeneration)return api;loadError=error;releaseGPU();fallback('The 3D view could not start. Muscle training information remains available below.');options.onError?.(error);}
   finally{if(generation===loadGeneration&&!destroyed){loading=false;container.setAttribute('aria-busy','false');}}
@@ -233,7 +237,7 @@ export function createAnatomyViewer(container,options={}){
    const relative=Math.sqrt(clamp(role.weight/contributionMaximum,0,1));
    const strength=role.role==='primary'?1:role.role==='secondary'?.35+.5*relative:.12+.18*relative;color=mix(color,colors[role.role]||colors.secondary,strength);
   }
-  return {color,role:colored?role.role:'none',canonicalRole:role.role,fiber:mesh.source.kind==='muscle'?p.fiber:0,selected:selectedId?Number(mesh.source.id===selectedId):Number(!!muscle&&muscle===selected),gloss:p.gloss};
+  return {color,role:colored?role.role:'none',canonicalRole:role.role,fiber:mesh.source.kind==='muscle'?p.fiber:0,selected:Number(!!muscle&&muscle===selected),gloss:p.gloss};
  }
  function render(now=performance.now()){
   frame=0;if(destroyed||!gl||!program||contextLost||!visible||!intersecting||!hasSize)return;
@@ -242,7 +246,8 @@ export function createAnatomyViewer(container,options={}){
   camera();gl.viewport(0,0,canvas.width,canvas.height);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.useProgram(program);
   gl.uniformMatrix4fv(uniforms.ViewProjection,false,viewProjection);gl.uniform3fv(uniforms.Eye,eye);gl.uniform3fv(uniforms.Rim,colors.selected);gl.uniform3fv(uniforms.Selection,colors.selection);gl.uniform1f(uniforms.Theme,theme==='dark'?1:0);
   const borderColor=theme==='dark'?[.12,.18,.22]:[.23,.30,.34];
-  gl.uniform2f(uniforms.Viewport,canvas.width,canvas.height);gl.uniform1f(uniforms.OutlineWidth,.9*Math.min(1.65,win.devicePixelRatio||1));
+  const dpr=Math.min(1.65,win.devicePixelRatio||1),selectionBorder=theme==='dark'?[.42,1,.88]:[.01,.35,.32];
+  gl.uniform2f(uniforms.Viewport,canvas.width,canvas.height);
   let frameDraws=0;
   function drawMesh(mesh){
    for(const [name,buffer,size]of [['Position',mesh.position,3],['Normal',mesh.normal,3],['UV',mesh.uv,2]]){gl.bindBuffer(gl.ARRAY_BUFFER,buffer);gl.enableVertexAttribArray(attributes[name]);gl.vertexAttribPointer(attributes[name],size,gl.FLOAT,false,0,0);}
@@ -251,7 +256,7 @@ export function createAnatomyViewer(container,options={}){
   // Expand each actual muscle's back faces by a bounded screen-space amount.
   // The normal surface pass covers their interiors, retaining individual seams.
   gl.uniform1f(uniforms.Outline,1);gl.enable(gl.CULL_FACE);gl.cullFace(gl.FRONT);
-  for(const mesh of meshes)if(mesh.source.kind==='muscle'){gl.uniform3fv(uniforms.Border,material(mesh).selected?colors.selection:borderColor);drawMesh(mesh);}
+  for(const mesh of meshes)if(mesh.source.kind==='muscle'){const active=material(mesh).selected;gl.uniform1f(uniforms.OutlineWidth,(active?2:.9)*dpr);gl.uniform3fv(uniforms.Border,active?selectionBorder:borderColor);drawMesh(mesh);}
   gl.disable(gl.CULL_FACE);gl.uniform1f(uniforms.Outline,0);gl.uniform3fv(uniforms.Border,borderColor);
   for(const mesh of meshes){
    const mat=material(mesh);gl.uniform3fv(uniforms.Color,mat.color);gl.uniform1f(uniforms.Fiber,mat.fiber);gl.uniform1f(uniforms.Selected,mat.selected);gl.uniform1f(uniforms.Gloss,mat.gloss);drawMesh(mesh);
@@ -309,7 +314,7 @@ export function createAnatomyViewer(container,options={}){
  },listeners);
  function endPointer(event){
   if(!pointers.has(event.pointerId))return;const old=drag;pointers.delete(event.pointerId);
-  if(event.type==='pointerup'&&old?.id===event.pointerId&&!old.moved&&pointers.size===0){const mesh=pick(event.clientX,event.clientY);updateSelection(mesh?.muscle||null,mesh?.id);}
+  if(event.type==='pointerup'&&old?.id===event.pointerId&&!old.moved&&pointers.size===0){const mesh=pick(event.clientX,event.clientY);updateSelection(mesh?.muscle||null);}
   if(event.type!=='pointerup')velocity=[0,0];
   try{if(canvas.hasPointerCapture(event.pointerId))canvas.releasePointerCapture(event.pointerId);}catch{}
   if(pointers.size===1){const [id,p]=[...pointers][0];drag={id,x:p.x,y:p.y,lastX:p.x,lastY:p.y,lastAt:event.timeStamp,moved:true,serial:++tapSerial};}else drag=null;
@@ -333,14 +338,14 @@ export function createAnatomyViewer(container,options={}){
  const api={canvas,
   get loading(){return loading;},get loadError(){return loadError;},get destroyed(){return destroyed;},
   setTheme(value){theme=value==='dark'?'dark':'light';requestDraw();},
-  setScenario(value){exampleScenario=typeof value==='string'?value:null;regionFilter=exampleScenario?options.resolveRegionFilter?.(exampleScenario):null;counts=exampleScenario?options.resolveScenario?.(value)||{}:value||{};contributionMaximum=maximumContribution();if(selected)updateSelection(selected,selectedId,false);requestDraw();},
+  setScenario(value){exampleScenario=typeof value==='string'?value:null;regionFilter=exampleScenario?options.resolveRegionFilter?.(exampleScenario):null;counts=exampleScenario?options.resolveScenario?.(value)||{}:value||{};contributionMaximum=maximumContribution();if(selected)updateSelection(selected,false);requestDraw();},
   setContributions(value){this.setScenario(value);},
   setRegionFilter(value){regionFilter=typeof value==='function'?value:null;requestDraw();},
   setFilter(value){filter=value==='primary'?'primary':'all';requestDraw();},
   setView(view){yaw=({front:0,back:Math.PI,side:Math.PI/2,left:-Math.PI/2,right:Math.PI/2,'three-quarter':Math.PI/4}[view]??Number(view))||0;pitch=0;velocity=[0,0];requestDraw();},
   zoomBy(factor){distance=clamp(distance*factor,1.35,5.2);velocity=[0,0];requestDraw();},
   rotateBy(horizontal,vertical=0){yaw+=Number(horizontal)||0;pitch=clamp(pitch+(Number(vertical)||0),-.62,.62);velocity=[0,0];requestDraw();},
-  selectMuscle(muscle,{notify=true,preserveRegion=false}={}){return updateSelection(muscle,preserveRegion&&muscle===selected?selectedId:null,notify);},
+  selectMuscle(muscle,{notify=true}={}){return updateSelection(muscle,notify);},
   reset,projectRegion,pick,
   getRegionStyle(id){const mesh=meshes.find(m=>m.source.id===id);if(!mesh)return null;const style=material(mesh);return {id,muscle:mesh.source.muscle,role:style.role,canonicalRole:style.canonicalRole,color:[...style.color],selected:!!style.selected};},
   getDiagnostics(){return {renderer:container.dataset.renderer,concept,theme,camera:{yaw,pitch,distance,target:[...target]},selected:selection(),selectionOutlineIds:meshes.filter(m=>material(m).selected).map(m=>m.source.id),exampleScenario,filter,counts:structuredClone(counts),modelStats:model?.stats,modelFallback,modelLoadMs,loading,loadError:loadError?.message||null,meshCount:meshes.length,triangles:meshes.reduce((n,m)=>n+m.count/3,0),vertices:meshes.reduce((n,m)=>n+m.source.positions.length/3,0),frames:totalFrames,drawCalls:draws,drawCallsPerFrame:lastFrameDrawCalls,lastFrameMs:renderMs,lastDraw,framePending:!!frame,gpuBuffers:buffers.size,visible,intersecting,destroyed,contextLost,pointers:pointers.size,performanceSamples:performanceSamples.map(s=>({...s})),elapsedMs:performance.now()-started};},
