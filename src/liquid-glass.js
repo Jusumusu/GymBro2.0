@@ -1,5 +1,5 @@
 // Clear optical rim. No page capture, duplicate content, journal access or animation loop.
-const SELECTOR='.mobile-nav,.exercise-glass-frame,.exercise-jump-nav,.advanced-rest,.sidebar nav,.optical-demo-lens';
+const SELECTOR='.mobile-nav,.tracking-subnav,.exercise-glass-frame,.exercise-jump-nav,.advanced-rest,.sidebar nav,.optical-demo-lens';
 const NS='http://www.w3.org/2000/svg';
 let nextId=0;
 export function lensMap(width,height,radius){
@@ -34,9 +34,15 @@ export function createLiquidGlass(root=document){
  function select(entry,animate=true){
   const node=entry.rail;if(!entry.indicator)return;const selected=node.querySelector('a[aria-current],button[aria-current]');if(!selected)return;
   const bounds=node.getBoundingClientRect(),rect=selected.getBoundingClientRect();if(!bounds.width||!rect.width)return;
-  const key=node.matches('.mobile-nav')?'main':'exercise',id=selected.hash||selected.dataset.id||selected.textContent,next={id,x:rect.left-bounds.left-1+node.scrollLeft,y:rect.top-bounds.top-1+node.scrollTop,width:rect.width,height:rect.height,barWidth:bounds.width},prior=selections.get(key),indicator=entry.indicator;
-  indicator.style.left='0';indicator.style.top=next.y+'px';indicator.style.width=next.width+'px';indicator.style.height=next.height+'px';indicator.style.transform=`translateX(${next.x}px)`;entry.selectionAnimation?.cancel();
-  if(animate&&prior&&prior.id!==next.id&&Math.abs(prior.barWidth-next.barWidth)<2){const dx=next.x-prior.x;entry.selectionAnimation=play(indicator,[{transform:`translateX(${prior.x}px) scaleX(${prior.width/next.width})`},{transform:`translateX(${prior.x+dx*.65}px) scale(1.18,.94)`,offset:.42},{transform:`translateX(${next.x+dx*.025}px) scale(.97,1.025)`,offset:.77},{transform:`translateX(${next.x}px) scale(1)`}],{duration:520,easing:'cubic-bezier(.2,.75,.25,1)'});}
+  const tracking=node.matches('.tracking-subnav'),key=tracking?'tracking':node.matches('.mobile-nav')?'main':'exercise',id=selected.hash||selected.dataset.id||selected.textContent,next={id,x:rect.left-bounds.left-1+node.scrollLeft,y:rect.top-bounds.top-1+node.scrollTop,width:rect.width,height:rect.height,barWidth:bounds.width},prior=selections.get(key),indicator=entry.indicator;
+  indicator.style.left='0';indicator.style.top=tracking?'0':next.y+'px';indicator.style.width=next.width+'px';indicator.style.height=next.height+'px';indicator.style.transform=tracking?`translate(${next.x}px,${next.y}px)`:`translateX(${next.x}px)`;entry.selectionAnimation?.cancel();
+  if(animate&&prior&&prior.id!==next.id&&Math.abs(prior.barWidth-next.barWidth)<2){
+   const dx=next.x-prior.x;
+   // Tracking has two rows on phones. Keep its position and selection history
+   // independent from the main/exercise rails, and move through both axes.
+   if(tracking){const dy=next.y-prior.y;entry.selectionAnimation=play(indicator,[{transform:`translate(${prior.x}px,${prior.y}px) scale(${prior.width/next.width},${prior.height/next.height})`},{transform:`translate(${prior.x+dx*.82}px,${prior.y+dy*.82}px) scale(1.018,.985)`,offset:.62},{transform:`translate(${next.x}px,${next.y}px) scale(1)`}],{duration:360,easing:'cubic-bezier(.2,.75,.25,1)'});}
+   else entry.selectionAnimation=play(indicator,[{transform:`translateX(${prior.x}px) scaleX(${prior.width/next.width})`},{transform:`translateX(${prior.x+dx*.65}px) scale(1.18,.94)`,offset:.42},{transform:`translateX(${next.x+dx*.025}px) scale(.97,1.025)`,offset:.77},{transform:`translateX(${next.x}px) scale(1)`}],{duration:520,easing:'cubic-bezier(.2,.75,.25,1)'});
+  }
   selections.set(key,next);entry.lastSize={width:bounds.width,height:bounds.height};
  }
  function lighting(entry,event){
@@ -55,10 +61,10 @@ export function createLiquidGlass(root=document){
  }
  function attach(node){
   const surface=document.createElement('span');surface.className='liquid-surface';surface.setAttribute('aria-hidden','true');node.prepend(surface);node.dataset.liquidMotion=motion.matches?'reduced':'enabled';
-  const kind=node.matches('.mobile-nav')?'nav':node.matches('.advanced-rest')?'rest':node.matches('.exercise-glass-frame,.exercise-jump-nav')?'jump':node.matches('.sidebar nav')?'sidebar':'demo';
+  const kind=node.matches('.mobile-nav')?'nav':node.matches('.tracking-subnav')?'tracking':node.matches('.advanced-rest')?'rest':node.matches('.exercise-glass-frame,.exercise-jump-nav')?'jump':node.matches('.sidebar nav')?'sidebar':'demo';
   const rail=node.querySelector(':scope>.exercise-jump-nav')||node;
   const entry={node,rail,surface,kind,light:null,lastSize:null,listeners:[],pressed:false,animation:null,selectionAnimation:null,indicator:null,selectionObserver:null};
-  if(node.matches('.mobile-nav,.exercise-glass-frame,.exercise-jump-nav')){entry.indicator=document.createElement('span');entry.indicator.className='liquid-selection';entry.indicator.setAttribute('aria-hidden','true');rail.insertBefore(entry.indicator,rail===node?surface.nextSibling:rail.firstChild);entry.selectionObserver=new MutationObserver(()=>select(entry));entry.selectionObserver.observe(rail,{subtree:true,attributes:true,attributeFilter:['aria-current']});}
+  if(node.matches('.mobile-nav,.tracking-subnav,.exercise-glass-frame,.exercise-jump-nav')){entry.indicator=document.createElement('span');entry.indicator.className='liquid-selection';entry.indicator.setAttribute('aria-hidden','true');rail.insertBefore(entry.indicator,rail===node?surface.nextSibling:rail.firstChild);entry.selectionObserver=new MutationObserver(()=>select(entry));entry.selectionObserver.observe(rail,{subtree:true,attributes:true,attributeFilter:['aria-current']});}
   const on=(type,fn,target=node)=>{target.addEventListener(type,fn,{passive:true});entry.listeners.push([target,type,fn]);};
   if(kind==='jump')on('scroll',()=>{entry.selectionAnimation?.cancel();entry.selectionAnimation=null;release(entry);},rail);
   on('pointerdown',event=>press(entry,event));on('pointermove',event=>{if(entry.pressed||event.pointerType==='mouse')lighting(entry,event);});for(const type of ['pointerup','pointercancel','pointerleave'])on(type,()=>release(entry));

@@ -19,3 +19,7 @@ The user further requests a minimal map without plus/minus/reset buttons or the 
 ## November 29, 2026 — organized Gains navigation
 
 The user asks for a more professional top Gains navigation that fits the page without scrolling. The existing seven destinations keep their labels and routes. A full-width segmented navigation uses four equally sized links above three on phones, and one aligned row on wider screens. All sections remain visible, with a clear selected state, 44-pixel minimum touch height and natural text wrapping. The old horizontal overflow and automatic tab scrolling are removed. Existing Aero colors, journal data and the minimal Anatomy B camera remain intact.
+
+### Liquid-glass revision
+
+The user says the boxed navigation still does not look clean and modern and asks to try liquid glass. The revised rail uses the existing lightly frosted Aero surface, reflective rims and touch-following light with a quieter floating selection pill. Selection moves in both axes between the two mobile rows, with state separate from the main and exercise navigation. The seven routes, no-scroll layout and touch sizes remain. Reduced Motion suppresses movement; Reduced Transparency retains an opaque surface. This supersedes the solid outlined card treatment above.
