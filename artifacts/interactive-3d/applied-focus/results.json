@@ -1,0 +1,1169 @@
+{
+  "checks": [
+    "light: current exercise, previous performance, kg/reps/RIR, action, set queue and navigation fit six actual mobile viewports",
+    "light: the shared live timer expires into a reserved floating panel, fields remain reachable at keyboard height, and native-touch dismissal preserves the editor and every set",
+    "light: actual current-set edits autosave optional RIR and completion, stable exercise navigation preserves all journal records",
+    "light: 150% root text and a reduced 320×360 keyboard-height simulation keep numeric fields accessible through contained scrolling",
+    "light: Normal workout reserves enough scroll space to reach first and final logging fields above the same floating completion alert",
+    "light: actual warm-up, skipped drop, failure and superset navigation retain set types/values while warm-up completion leaves required-work progress unchanged",
+    "dark: current exercise, previous performance, kg/reps/RIR, action, set queue and navigation fit six actual mobile viewports",
+    "dark: the shared live timer expires into a reserved floating panel, fields remain reachable at keyboard height, and native-touch dismissal preserves the editor and every set",
+    "dark: actual current-set edits autosave optional RIR and completion, stable exercise navigation preserves all journal records",
+    "dark: 150% root text and a reduced 320×360 keyboard-height simulation keep numeric fields accessible through contained scrolling",
+    "dark: Normal workout reserves enough scroll space to reach first and final logging fields above the same floating completion alert",
+    "dark: actual warm-up, skipped drop, failure and superset navigation retain set types/values while warm-up completion leaves required-work progress unchanged"
+  ],
+  "layouts": [
+    {
+      "theme": "light",
+      "phase": "idle",
+      "width": 320,
+      "height": 568,
+      "pageY": 0,
+      "pageHeight": 568,
+      "pageWidth": 320,
+      "pane": {
+        "top": 40,
+        "bottom": 558,
+        "left": 10,
+        "right": 310,
+        "height": 518,
+        "scrollHeight": 518,
+        "clientHeight": 518
+      },
+      "scroll": {
+        "top": 114,
+        "bottom": 458,
+        "left": 10,
+        "right": 310,
+        "height": 344,
+        "scrollHeight": 372,
+        "clientHeight": 344
+      },
+      "fields": [
+        {
+          "top": 258.28125,
+          "bottom": 308.28125,
+          "height": 50
+        },
+        {
+          "top": 258.28125,
+          "bottom": 308.28125,
+          "height": 50
+        },
+        {
+          "top": 258.28125,
+          "bottom": 308.28125,
+          "height": 50
+        }
+      ],
+      "complete": {
+        "top": 316.28125,
+        "bottom": 360.28125,
+        "left": 21,
+        "right": 289,
+        "height": 44,
+        "scrollHeight": 44,
+        "clientHeight": 44
+      },
+      "queue": {
+        "top": 378.28125,
+        "bottom": 427.28125,
+        "left": 10,
+        "right": 300,
+        "height": 49,
+        "scrollHeight": 48,
+        "clientHeight": 48
+      },
+      "rest": {
+        "top": 463,
+        "bottom": 509,
+        "left": 10,
+        "right": 310,
+        "height": 46,
+        "scrollHeight": 46,
+        "clientHeight": 46
+      },
+      "nav": {
+        "top": 514,
+        "bottom": 558,
+        "left": 10,
+        "right": 310,
+        "height": 44,
+        "scrollHeight": 44,
+        "clientHeight": 44
+      },
+      "timer": null
+    },
+    {
+      "theme": "light",
+      "phase": "idle",
+      "width": 360,
+      "height": 640,
+      "pageY": 0,
+      "pageHeight": 640,
+      "pageWidth": 360,
+      "pane": {
+        "top": 40,
+        "bottom": 630,
+        "left": 16,
+        "right": 344,
+        "height": 590,
+        "scrollHeight": 590,
+        "clientHeight": 590
+      },
+      "scroll": {
+        "top": 114,
+        "bottom": 530,
+        "left": 16,
+        "right": 344,
+        "height": 416,
+        "scrollHeight": 416,
+        "clientHeight": 416
+      },
+      "fields": [
+        {
+          "top": 261.0625,
+          "bottom": 311.0625,
+          "height": 50
+        },
+        {
+          "top": 261.0625,
+          "bottom": 311.0625,
+          "height": 50
+        },
+        {
+          "top": 261.0625,
+          "bottom": 311.0625,
+          "height": 50
+        }
+      ],
+      "complete": {
+        "top": 319.0625,
+        "bottom": 363.0625,
+        "left": 27,
+        "right": 323,
+        "height": 44,
+        "scrollHeight": 44,
+        "clientHeight": 44
+      },
+      "queue": {
+        "top": 381.0625,
+        "bottom": 430.0625,
+        "left": 16,
+        "right": 334,
+        "height": 49,
+        "scrollHeight": 48,
+        "clientHeight": 48
+      },
+      "rest": {
+        "top": 535,
+        "bottom": 581,
+        "left": 16,
+        "right": 344,
+        "height": 46,
+        "scrollHeight": 46,
+        "clientHeight": 46
+      },
+      "nav": {
+        "top": 586,
+        "bottom": 630,
+        "left": 16,
+        "right": 344,
+        "height": 44,
+        "scrollHeight": 44,
+        "clientHeight": 44
+      },
+      "timer": null
+    },
+    {
+      "theme": "light",
+      "phase": "idle",
+      "width": 375,
+      "height": 667,
+      "pageY": 0,
+      "pageHeight": 667,
+      "pageWidth": 375,
+      "pane": {
+        "top": 40,
+        "bottom": 657,
+        "left": 16,
+        "right": 359,
+        "height": 617,
+        "scrollHeight": 617,
+        "clientHeight": 617
+      },
+      "scroll": {
+        "top": 114,
+        "bottom": 557,
+        "left": 16,
+        "right": 359,
+        "height": 443,
+        "scrollHeight": 443,
+        "clientHeight": 443
+      },
+      "fields": [
+        {
+          "top": 261.0625,
+          "bottom": 311.0625,
+          "height": 50
+        },
+        {
+          "top": 261.0625,
+          "bottom": 311.0625,
+          "height": 50
+        },
+        {
+          "top": 261.0625,
+          "bottom": 311.0625,
+          "height": 50
+        }
+      ],
+      "complete": {
+        "top": 319.0625,
+        "bottom": 363.0625,
+        "left": 27,
+        "right": 338,
+        "height": 44,
+        "scrollHeight": 44,
+        "clientHeight": 44
+      },
+      "queue": {
+        "top": 381.0625,
+        "bottom": 430.0625,
+        "left": 16,
+        "right": 349,
+        "height": 49,
+        "scrollHeight": 48,
+        "clientHeight": 48
+      },
+      "rest": {
+        "top": 562,
+        "bottom": 608,
+        "left": 16,
+        "right": 359,
+        "height": 46,
+        "scrollHeight": 46,
+        "clientHeight": 46
+      },
+      "nav": {
+        "top": 613,
+        "bottom": 657,
+        "left": 16,
+        "right": 359,
+        "height": 44,
+        "scrollHeight": 44,
+        "clientHeight": 44
+      },
+      "timer": null
+    },
+    {
+      "theme": "light",
+      "phase": "idle",
+      "width": 390,
+      "height": 844,
+      "pageY": 0,
+      "pageHeight": 844,
+      "pageWidth": 390,
+      "pane": {
+        "top": 40,
+        "bottom": 834,
+        "left": 16,
+        "right": 374,
+        "height": 794,
+        "scrollHeight": 794,
+        "clientHeight": 794
+      },
+      "scroll": {
+        "top": 183,
+        "bottom": 724,
+        "left": 16,
+        "right": 374,
+        "height": 541,
+        "scrollHeight": 541,
+        "clientHeight": 541
+      },
+      "fields": [
+        {
+          "top": 381.15625,
+          "bottom": 439.15625,
+          "height": 58
+        },
+        {
+          "top": 381.15625,
+          "bottom": 439.15625,
+          "height": 58
+        },
+        {
+          "top": 381.15625,
+          "bottom": 439.15625,
+          "height": 58
+        }
+      ],
+      "complete": {
+        "top": 451.15625,
+        "bottom": 499.15625,
+        "left": 31,
+        "right": 349,
+        "height": 48,
+        "scrollHeight": 48,
+        "clientHeight": 48
+      },
+      "queue": {
+        "top": 526.15625,
+        "bottom": 663.15625,
+        "left": 16,
+        "right": 364,
+        "height": 137,
+        "scrollHeight": 136,
+        "clientHeight": 136
+      },
+      "rest": {
+        "top": 734,
+        "bottom": 780,
+        "left": 16,
+        "right": 374,
+        "height": 46,
+        "scrollHeight": 46,
+        "clientHeight": 46
+      },
+      "nav": {
+        "top": 790,
+        "bottom": 834,
+        "left": 16,
+        "right": 374,
+        "height": 44,
+        "scrollHeight": 44,
+        "clientHeight": 44
+      },
+      "timer": null
+    },
+    {
+      "theme": "light",
+      "phase": "idle",
+      "width": 414,
+      "height": 896,
+      "pageY": 0,
+      "pageHeight": 896,
+      "pageWidth": 414,
+      "pane": {
+        "top": 40,
+        "bottom": 886,
+        "left": 16,
+        "right": 398,
+        "height": 846,
+        "scrollHeight": 846,
+        "clientHeight": 846
+      },
+      "scroll": {
+        "top": 183,
+        "bottom": 776,
+        "left": 16,
+        "right": 398,
+        "height": 593,
+        "scrollHeight": 593,
+        "clientHeight": 593
+      },
+      "fields": [
+        {
+          "top": 381.15625,
+          "bottom": 439.15625,
+          "height": 58
+        },
+        {
+          "top": 381.15625,
+          "bottom": 439.15625,
+          "height": 58
+        },
+        {
+          "top": 381.15625,
+          "bottom": 439.15625,
+          "height": 58
+        }
+      ],
+      "complete": {
+        "top": 451.15625,
+        "bottom": 499.15625,
+        "left": 31,
+        "right": 373,
+        "height": 48,
+        "scrollHeight": 48,
+        "clientHeight": 48
+      },
+      "queue": {
+        "top": 526.15625,
+        "bottom": 663.15625,
+        "left": 16,
+        "right": 388,
+        "height": 137,
+        "scrollHeight": 136,
+        "clientHeight": 136
+      },
+      "rest": {
+        "top": 786,
+        "bottom": 832,
+        "left": 16,
+        "right": 398,
+        "height": 46,
+        "scrollHeight": 46,
+        "clientHeight": 46
+      },
+      "nav": {
+        "top": 842,
+        "bottom": 886,
+        "left": 16,
+        "right": 398,
+        "height": 44,
+        "scrollHeight": 44,
+        "clientHeight": 44
+      },
+      "timer": null
+    },
+    {
+      "theme": "light",
+      "phase": "idle",
+      "width": 430,
+      "height": 932,
+      "pageY": 0,
+      "pageHeight": 932,
+      "pageWidth": 430,
+      "pane": {
+        "top": 40,
+        "bottom": 922,
+        "left": 16,
+        "right": 414,
+        "height": 882,
+        "scrollHeight": 882,
+        "clientHeight": 882
+      },
+      "scroll": {
+        "top": 183,
+        "bottom": 812,
+        "left": 16,
+        "right": 414,
+        "height": 629,
+        "scrollHeight": 629,
+        "clientHeight": 629
+      },
+      "fields": [
+        {
+          "top": 381.15625,
+          "bottom": 439.15625,
+          "height": 58
+        },
+        {
+          "top": 381.15625,
+          "bottom": 439.15625,
+          "height": 58
+        },
+        {
+          "top": 381.15625,
+          "bottom": 439.15625,
+          "height": 58
+        }
+      ],
+      "complete": {
+        "top": 451.15625,
+        "bottom": 499.15625,
+        "left": 31,
+        "right": 389,
+        "height": 48,
+        "scrollHeight": 48,
+        "clientHeight": 48
+      },
+      "queue": {
+        "top": 526.15625,
+        "bottom": 663.15625,
+        "left": 16,
+        "right": 404,
+        "height": 137,
+        "scrollHeight": 136,
+        "clientHeight": 136
+      },
+      "rest": {
+        "top": 822,
+        "bottom": 868,
+        "left": 16,
+        "right": 414,
+        "height": 46,
+        "scrollHeight": 46,
+        "clientHeight": 46
+      },
+      "nav": {
+        "top": 878,
+        "bottom": 922,
+        "left": 16,
+        "right": 414,
+        "height": 44,
+        "scrollHeight": 44,
+        "clientHeight": 44
+      },
+      "timer": null
+    },
+    {
+      "theme": "light",
+      "phase": "expired",
+      "width": 320,
+      "height": 568,
+      "pageY": 0,
+      "pageHeight": 568,
+      "pageWidth": 320,
+      "pane": {
+        "top": 40,
+        "bottom": 558,
+        "left": 10,
+        "right": 310,
+        "height": 518,
+        "scrollHeight": 518,
+        "clientHeight": 518
+      },
+      "scroll": {
+        "top": 109,
+        "bottom": 400,
+        "left": 10,
+        "right": 310,
+        "height": 291,
+        "scrollHeight": 349,
+        "clientHeight": 291
+      },
+      "fields": [
+        {
+          "top": 245.28125,
+          "bottom": 289.28125,
+          "height": 44
+        },
+        {
+          "top": 245.28125,
+          "bottom": 289.28125,
+          "height": 44
+        },
+        {
+          "top": 245.28125,
+          "bottom": 289.28125,
+          "height": 44
+        }
+      ],
+      "complete": {
+        "top": 295.28125,
+        "bottom": 339.28125,
+        "left": 21,
+        "right": 289,
+        "height": 44,
+        "scrollHeight": 44,
+        "clientHeight": 44
+      },
+      "queue": {
+        "top": 355.28125,
+        "bottom": 399.28125,
+        "left": 10,
+        "right": 300,
+        "height": 44,
+        "scrollHeight": 44,
+        "clientHeight": 44
+      },
+      "rest": {
+        "top": 405,
+        "bottom": 509,
+        "left": 10,
+        "right": 310,
+        "height": 104,
+        "scrollHeight": 104,
+        "clientHeight": 104
+      },
+      "nav": {
+        "top": 514,
+        "bottom": 558,
+        "left": 10,
+        "right": 310,
+        "height": 44,
+        "scrollHeight": 44,
+        "clientHeight": 44
+      },
+      "timer": {
+        "top": 404.40625,
+        "bottom": 508,
+        "left": 14,
+        "right": 306,
+        "height": 103.59375,
+        "scrollHeight": 102,
+        "clientHeight": 102
+      }
+    },
+    {
+      "theme": "dark",
+      "phase": "idle",
+      "width": 320,
+      "height": 568,
+      "pageY": 0,
+      "pageHeight": 568,
+      "pageWidth": 320,
+      "pane": {
+        "top": 40,
+        "bottom": 558,
+        "left": 10,
+        "right": 310,
+        "height": 518,
+        "scrollHeight": 518,
+        "clientHeight": 518
+      },
+      "scroll": {
+        "top": 114,
+        "bottom": 458,
+        "left": 10,
+        "right": 310,
+        "height": 344,
+        "scrollHeight": 372,
+        "clientHeight": 344
+      },
+      "fields": [
+        {
+          "top": 258.28125,
+          "bottom": 308.28125,
+          "height": 50
+        },
+        {
+          "top": 258.28125,
+          "bottom": 308.28125,
+          "height": 50
+        },
+        {
+          "top": 258.28125,
+          "bottom": 308.28125,
+          "height": 50
+        }
+      ],
+      "complete": {
+        "top": 316.28125,
+        "bottom": 360.28125,
+        "left": 21,
+        "right": 289,
+        "height": 44,
+        "scrollHeight": 44,
+        "clientHeight": 44
+      },
+      "queue": {
+        "top": 378.28125,
+        "bottom": 427.28125,
+        "left": 10,
+        "right": 300,
+        "height": 49,
+        "scrollHeight": 48,
+        "clientHeight": 48
+      },
+      "rest": {
+        "top": 463,
+        "bottom": 509,
+        "left": 10,
+        "right": 310,
+        "height": 46,
+        "scrollHeight": 46,
+        "clientHeight": 46
+      },
+      "nav": {
+        "top": 514,
+        "bottom": 558,
+        "left": 10,
+        "right": 310,
+        "height": 44,
+        "scrollHeight": 44,
+        "clientHeight": 44
+      },
+      "timer": null
+    },
+    {
+      "theme": "dark",
+      "phase": "idle",
+      "width": 360,
+      "height": 640,
+      "pageY": 0,
+      "pageHeight": 640,
+      "pageWidth": 360,
+      "pane": {
+        "top": 40,
+        "bottom": 630,
+        "left": 16,
+        "right": 344,
+        "height": 590,
+        "scrollHeight": 590,
+        "clientHeight": 590
+      },
+      "scroll": {
+        "top": 114,
+        "bottom": 530,
+        "left": 16,
+        "right": 344,
+        "height": 416,
+        "scrollHeight": 416,
+        "clientHeight": 416
+      },
+      "fields": [
+        {
+          "top": 261.0625,
+          "bottom": 311.0625,
+          "height": 50
+        },
+        {
+          "top": 261.0625,
+          "bottom": 311.0625,
+          "height": 50
+        },
+        {
+          "top": 261.0625,
+          "bottom": 311.0625,
+          "height": 50
+        }
+      ],
+      "complete": {
+        "top": 319.0625,
+        "bottom": 363.0625,
+        "left": 27,
+        "right": 323,
+        "height": 44,
+        "scrollHeight": 44,
+        "clientHeight": 44
+      },
+      "queue": {
+        "top": 381.0625,
+        "bottom": 430.0625,
+        "left": 16,
+        "right": 334,
+        "height": 49,
+        "scrollHeight": 48,
+        "clientHeight": 48
+      },
+      "rest": {
+        "top": 535,
+        "bottom": 581,
+        "left": 16,
+        "right": 344,
+        "height": 46,
+        "scrollHeight": 46,
+        "clientHeight": 46
+      },
+      "nav": {
+        "top": 586,
+        "bottom": 630,
+        "left": 16,
+        "right": 344,
+        "height": 44,
+        "scrollHeight": 44,
+        "clientHeight": 44
+      },
+      "timer": null
+    },
+    {
+      "theme": "dark",
+      "phase": "idle",
+      "width": 375,
+      "height": 667,
+      "pageY": 0,
+      "pageHeight": 667,
+      "pageWidth": 375,
+      "pane": {
+        "top": 40,
+        "bottom": 657,
+        "left": 16,
+        "right": 359,
+        "height": 617,
+        "scrollHeight": 617,
+        "clientHeight": 617
+      },
+      "scroll": {
+        "top": 114,
+        "bottom": 557,
+        "left": 16,
+        "right": 359,
+        "height": 443,
+        "scrollHeight": 443,
+        "clientHeight": 443
+      },
+      "fields": [
+        {
+          "top": 261.0625,
+          "bottom": 311.0625,
+          "height": 50
+        },
+        {
+          "top": 261.0625,
+          "bottom": 311.0625,
+          "height": 50
+        },
+        {
+          "top": 261.0625,
+          "bottom": 311.0625,
+          "height": 50
+        }
+      ],
+      "complete": {
+        "top": 319.0625,
+        "bottom": 363.0625,
+        "left": 27,
+        "right": 338,
+        "height": 44,
+        "scrollHeight": 44,
+        "clientHeight": 44
+      },
+      "queue": {
+        "top": 381.0625,
+        "bottom": 430.0625,
+        "left": 16,
+        "right": 349,
+        "height": 49,
+        "scrollHeight": 48,
+        "clientHeight": 48
+      },
+      "rest": {
+        "top": 562,
+        "bottom": 608,
+        "left": 16,
+        "right": 359,
+        "height": 46,
+        "scrollHeight": 46,
+        "clientHeight": 46
+      },
+      "nav": {
+        "top": 613,
+        "bottom": 657,
+        "left": 16,
+        "right": 359,
+        "height": 44,
+        "scrollHeight": 44,
+        "clientHeight": 44
+      },
+      "timer": null
+    },
+    {
+      "theme": "dark",
+      "phase": "idle",
+      "width": 390,
+      "height": 844,
+      "pageY": 0,
+      "pageHeight": 844,
+      "pageWidth": 390,
+      "pane": {
+        "top": 40,
+        "bottom": 834,
+        "left": 16,
+        "right": 374,
+        "height": 794,
+        "scrollHeight": 794,
+        "clientHeight": 794
+      },
+      "scroll": {
+        "top": 183,
+        "bottom": 724,
+        "left": 16,
+        "right": 374,
+        "height": 541,
+        "scrollHeight": 541,
+        "clientHeight": 541
+      },
+      "fields": [
+        {
+          "top": 381.15625,
+          "bottom": 439.15625,
+          "height": 58
+        },
+        {
+          "top": 381.15625,
+          "bottom": 439.15625,
+          "height": 58
+        },
+        {
+          "top": 381.15625,
+          "bottom": 439.15625,
+          "height": 58
+        }
+      ],
+      "complete": {
+        "top": 451.15625,
+        "bottom": 499.15625,
+        "left": 31,
+        "right": 349,
+        "height": 48,
+        "scrollHeight": 48,
+        "clientHeight": 48
+      },
+      "queue": {
+        "top": 526.15625,
+        "bottom": 663.15625,
+        "left": 16,
+        "right": 364,
+        "height": 137,
+        "scrollHeight": 136,
+        "clientHeight": 136
+      },
+      "rest": {
+        "top": 734,
+        "bottom": 780,
+        "left": 16,
+        "right": 374,
+        "height": 46,
+        "scrollHeight": 46,
+        "clientHeight": 46
+      },
+      "nav": {
+        "top": 790,
+        "bottom": 834,
+        "left": 16,
+        "right": 374,
+        "height": 44,
+        "scrollHeight": 44,
+        "clientHeight": 44
+      },
+      "timer": null
+    },
+    {
+      "theme": "dark",
+      "phase": "idle",
+      "width": 414,
+      "height": 896,
+      "pageY": 0,
+      "pageHeight": 896,
+      "pageWidth": 414,
+      "pane": {
+        "top": 40,
+        "bottom": 886,
+        "left": 16,
+        "right": 398,
+        "height": 846,
+        "scrollHeight": 846,
+        "clientHeight": 846
+      },
+      "scroll": {
+        "top": 183,
+        "bottom": 776,
+        "left": 16,
+        "right": 398,
+        "height": 593,
+        "scrollHeight": 593,
+        "clientHeight": 593
+      },
+      "fields": [
+        {
+          "top": 381.15625,
+          "bottom": 439.15625,
+          "height": 58
+        },
+        {
+          "top": 381.15625,
+          "bottom": 439.15625,
+          "height": 58
+        },
+        {
+          "top": 381.15625,
+          "bottom": 439.15625,
+          "height": 58
+        }
+      ],
+      "complete": {
+        "top": 451.15625,
+        "bottom": 499.15625,
+        "left": 31,
+        "right": 373,
+        "height": 48,
+        "scrollHeight": 48,
+        "clientHeight": 48
+      },
+      "queue": {
+        "top": 526.15625,
+        "bottom": 663.15625,
+        "left": 16,
+        "right": 388,
+        "height": 137,
+        "scrollHeight": 136,
+        "clientHeight": 136
+      },
+      "rest": {
+        "top": 786,
+        "bottom": 832,
+        "left": 16,
+        "right": 398,
+        "height": 46,
+        "scrollHeight": 46,
+        "clientHeight": 46
+      },
+      "nav": {
+        "top": 842,
+        "bottom": 886,
+        "left": 16,
+        "right": 398,
+        "height": 44,
+        "scrollHeight": 44,
+        "clientHeight": 44
+      },
+      "timer": null
+    },
+    {
+      "theme": "dark",
+      "phase": "idle",
+      "width": 430,
+      "height": 932,
+      "pageY": 0,
+      "pageHeight": 932,
+      "pageWidth": 430,
+      "pane": {
+        "top": 40,
+        "bottom": 922,
+        "left": 16,
+        "right": 414,
+        "height": 882,
+        "scrollHeight": 882,
+        "clientHeight": 882
+      },
+      "scroll": {
+        "top": 183,
+        "bottom": 812,
+        "left": 16,
+        "right": 414,
+        "height": 629,
+        "scrollHeight": 629,
+        "clientHeight": 629
+      },
+      "fields": [
+        {
+          "top": 381.15625,
+          "bottom": 439.15625,
+          "height": 58
+        },
+        {
+          "top": 381.15625,
+          "bottom": 439.15625,
+          "height": 58
+        },
+        {
+          "top": 381.15625,
+          "bottom": 439.15625,
+          "height": 58
+        }
+      ],
+      "complete": {
+        "top": 451.15625,
+        "bottom": 499.15625,
+        "left": 31,
+        "right": 389,
+        "height": 48,
+        "scrollHeight": 48,
+        "clientHeight": 48
+      },
+      "queue": {
+        "top": 526.15625,
+        "bottom": 663.15625,
+        "left": 16,
+        "right": 404,
+        "height": 137,
+        "scrollHeight": 136,
+        "clientHeight": 136
+      },
+      "rest": {
+        "top": 822,
+        "bottom": 868,
+        "left": 16,
+        "right": 414,
+        "height": 46,
+        "scrollHeight": 46,
+        "clientHeight": 46
+      },
+      "nav": {
+        "top": 878,
+        "bottom": 922,
+        "left": 16,
+        "right": 414,
+        "height": 44,
+        "scrollHeight": 44,
+        "clientHeight": 44
+      },
+      "timer": null
+    },
+    {
+      "theme": "dark",
+      "phase": "expired",
+      "width": 320,
+      "height": 568,
+      "pageY": 0,
+      "pageHeight": 568,
+      "pageWidth": 320,
+      "pane": {
+        "top": 40,
+        "bottom": 558,
+        "left": 10,
+        "right": 310,
+        "height": 518,
+        "scrollHeight": 518,
+        "clientHeight": 518
+      },
+      "scroll": {
+        "top": 109,
+        "bottom": 400,
+        "left": 10,
+        "right": 310,
+        "height": 291,
+        "scrollHeight": 349,
+        "clientHeight": 291
+      },
+      "fields": [
+        {
+          "top": 245.28125,
+          "bottom": 289.28125,
+          "height": 44
+        },
+        {
+          "top": 245.28125,
+          "bottom": 289.28125,
+          "height": 44
+        },
+        {
+          "top": 245.28125,
+          "bottom": 289.28125,
+          "height": 44
+        }
+      ],
+      "complete": {
+        "top": 295.28125,
+        "bottom": 339.28125,
+        "left": 21,
+        "right": 289,
+        "height": 44,
+        "scrollHeight": 44,
+        "clientHeight": 44
+      },
+      "queue": {
+        "top": 355.28125,
+        "bottom": 399.28125,
+        "left": 10,
+        "right": 300,
+        "height": 44,
+        "scrollHeight": 44,
+        "clientHeight": 44
+      },
+      "rest": {
+        "top": 405,
+        "bottom": 509,
+        "left": 10,
+        "right": 310,
+        "height": 104,
+        "scrollHeight": 104,
+        "clientHeight": 104
+      },
+      "nav": {
+        "top": 514,
+        "bottom": 558,
+        "left": 10,
+        "right": 310,
+        "height": 44,
+        "scrollHeight": 44,
+        "clientHeight": 44
+      },
+      "timer": {
+        "top": 404.40625,
+        "bottom": 508,
+        "left": 14,
+        "right": 306,
+        "height": 103.59375,
+        "scrollHeight": 102,
+        "clientHeight": 102
+      }
+    }
+  ],
+  "scope": "Actual repository app in two fresh synthetic Chromium profiles under isolated /preview source roots. Touch, layout, live deadline expiry, data commits, 150% root text and reduced keyboard-height simulation. Physical mobile keyboards and VoiceOver/TalkBack are not certified."
+}
