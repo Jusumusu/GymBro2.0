@@ -1,0 +1,46 @@
+/* Approved B — Premium Athletic: neutral satin anatomy, clear mesh borders,
+   blue recorded contributions and independent cyan selection. */
+.anatomy-3d-layout{align-items:start;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.anatomy-3d-layout .anatomy-panel{min-width:0;padding:20px;overflow:hidden}
+.anatomy-3d-heading{display:flex;align-items:start;justify-content:space-between;gap:12px;text-align:left}
+.anatomy-3d-heading .eyebrow{font-size:9px;margin:0 0 6px}
+.anatomy-3d-heading h2{font-size:21px;letter-spacing:-.6px}
+.anatomy-3d-heading .badge{white-space:nowrap;font-size:8px;margin-top:4px}
+.anatomy-3d-stage{position:relative;height:530px;max-height:76vh;min-height:340px;margin-top:10px;isolation:isolate}
+.anatomy-3d-viewer{height:100%;min-width:0;position:relative;overflow:hidden;touch-action:none;background:radial-gradient(ellipse at 50% 40%,color-mix(in srgb,var(--surface) 65%,transparent),transparent 72%)}
+.anatomy-3d-viewer>p{padding:30px 15px;text-align:center;color:var(--muted);font-size:12px}
+.anatomy-3d-canvas{max-width:100%;outline-offset:-4px!important}
+.anatomy-3d-tools{position:absolute;top:10px;left:0;display:flex;flex-direction:column;gap:7px;z-index:2}
+.anatomy-3d-tools[hidden]{display:none}
+.anatomy-3d-tools button{width:44px;min-height:44px;padding:6px;font-size:21px;border:1px solid var(--line);border-radius:11px;background:color-mix(in srgb,var(--surface) 78%,transparent);color:var(--ink)}
+.anatomy-3d-hint{color:var(--muted);font-size:11px;text-align:center;margin:0 0 14px;min-height:17px}
+.anatomy-3d-views{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin-bottom:12px}
+.anatomy-3d-views button{border:1px solid var(--line);border-radius:9px;min-height:44px;padding:8px 3px;font-size:11px;background:var(--surface);color:var(--muted)}
+.anatomy-3d-views button[aria-pressed=true]{color:var(--accent);border-color:var(--accent);background:var(--soft)}
+.anatomy-3d-controls{display:grid;grid-template-columns:1.1fr 1fr;gap:10px;text-align:left}
+.anatomy-3d-controls label{display:flex;flex-direction:column;gap:5px;min-width:0;font-size:10px;color:var(--muted)}
+.anatomy-3d-controls select{font-size:11px;min-height:44px;padding:9px 22px 9px 10px;background:var(--surface);color:var(--ink)}
+.anatomy-3d-legend{display:flex;flex-wrap:wrap;justify-content:center;gap:9px 15px;margin:17px 0 10px;font-size:10px;color:var(--muted)}
+.anatomy-3d-legend span{display:flex;align-items:center;gap:5px}
+.anatomy-3d-legend i{display:inline-block;width:9px;height:9px;border-radius:3px;background:#297cdc}
+.anatomy-3d-legend [data-role=secondary]{background:#6ba9c2}
+.anatomy-3d-legend [data-role=stabilizer]{background:#9aafb7}
+.anatomy-3d-legend [data-role=selection]{background:transparent;border:2px solid #21b3c2}
+.anatomy-3d-layout .map-note{font-size:11px;text-align:center;line-height:1.65;margin:0}
+.anatomy-3d-credits{text-align:left;margin-top:16px;border-top:1px solid var(--line);padding-top:4px}
+.anatomy-3d-credits summary{min-height:44px;font-size:11px;padding:12px 0;cursor:pointer}
+.anatomy-3d-credits p{font-size:11px;color:var(--muted);line-height:1.7;margin-bottom:10px}
+.anatomy-3d-credits a{text-decoration:underline;text-underline-offset:3px}
+.anatomy-3d-layout .muscle-information{min-width:0}
+.anatomy-3d-layout .muscle-information>.badge{display:inline-block;margin:4px 0 14px}
+.anatomy-region-label{font-size:12px;color:var(--accent);margin:0 0 12px}
+.anatomy-group-note{font-size:12px;line-height:1.7}
+.anatomy-3d-layout [data-muscle-trend]{margin-top:16px}
+.anatomy-3d-layout [data-muscle-trend]>summary{min-height:44px;font-size:12px;cursor:pointer}
+.anatomy-3d-layout[data-anatomy-fallback=true] .anatomy-3d-stage{height:auto;max-height:none}
+.anatomy-3d-layout[data-anatomy-fallback=true] .anatomy-3d-viewer{touch-action:manipulation}
+.anatomy-3d-layout .atlas-map{display:block;width:min(100%,270px);height:auto;margin:0 auto}
+@media(max-width:899px){.anatomy-3d-layout{grid-template-columns:1fr}.anatomy-3d-stage{height:510px}.anatomy-3d-layout .anatomy-panel{padding:18px}.anatomy-3d-heading h2{font-size:20px}}
+@media(max-width:430px){.anatomy-3d-stage{height:470px;min-height:320px}.anatomy-3d-heading h2{font-size:18px}.anatomy-3d-layout .anatomy-panel{padding:16px}.anatomy-3d-controls{gap:8px}.anatomy-3d-legend{gap:8px 10px;font-size:9px}}
+@media(max-width:360px){.anatomy-3d-stage{height:430px}.anatomy-3d-heading .badge{font-size:7px;padding-inline:6px}.anatomy-3d-controls select{font-size:10px}.anatomy-3d-legend{gap:7px}.anatomy-3d-hint{font-size:10px}}
+@media(forced-colors:active){.anatomy-3d-legend i{border:1px solid CanvasText}.anatomy-3d-tools button,.anatomy-3d-views button{background:Canvas;color:CanvasText}}

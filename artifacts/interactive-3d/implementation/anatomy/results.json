@@ -1,0 +1,271 @@
+{
+  "checks": [
+    "Actual app renders verified 189-mesh Anatomy B from saved weekly work with exact canonical counts and conservative bench/shrug regional extents",
+    "Native raycast taps select one actual mesh; another head in the same group updates its label, repeated tap clears, and name selection retains camera/canvas and precise history",
+    "Actual native mobile gestures orbit indexed 3D geometry and pinch the camera without accidental selection",
+    "Front/back/left/right presets, reset, zoom controls and direct-only contribution filtering operate on the live viewer",
+    "Theme changes retain the live camera; eight responsive widths preserve full-size controls and render density remains capped at 1.65",
+    "Loaded anatomy remains interactive offline; selection, camera, filters and theme produce zero journal writes and preserve the active draft",
+    "Leaving the route disposes all GPU buffers and pending frames; returning creates a fresh working viewer",
+    "Denied WebGL and first-load asset failure expose the original selectable Atlas and accurate shared history without data changes or runtime errors"
+  ],
+  "layouts": [
+    {
+      "width": 320,
+      "overflow": false,
+      "canvasWidth": 242,
+      "canvasHeight": 430,
+      "controls": [
+        47.59375,
+        47.59375,
+        47.59375,
+        44,
+        44,
+        44,
+        44,
+        46,
+        46
+      ]
+    },
+    {
+      "width": 360,
+      "overflow": false,
+      "canvasWidth": 270,
+      "canvasHeight": 430,
+      "controls": [
+        47.59375,
+        47.59375,
+        47.59375,
+        44,
+        44,
+        44,
+        44,
+        46,
+        46
+      ]
+    },
+    {
+      "width": 375,
+      "overflow": false,
+      "canvasWidth": 285,
+      "canvasHeight": 470,
+      "controls": [
+        47.59375,
+        47.59375,
+        47.59375,
+        44,
+        44,
+        44,
+        44,
+        46,
+        46
+      ]
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "canvasWidth": 300,
+      "canvasHeight": 470,
+      "controls": [
+        47.59375,
+        47.59375,
+        47.59375,
+        44,
+        44,
+        44,
+        44,
+        46,
+        46
+      ]
+    },
+    {
+      "width": 414,
+      "overflow": false,
+      "canvasWidth": 324,
+      "canvasHeight": 470,
+      "controls": [
+        47.59375,
+        47.59375,
+        47.59375,
+        44,
+        44,
+        44,
+        44,
+        46,
+        46
+      ]
+    },
+    {
+      "width": 430,
+      "overflow": false,
+      "canvasWidth": 340,
+      "canvasHeight": 470,
+      "controls": [
+        47.59375,
+        47.59375,
+        47.59375,
+        44,
+        44,
+        44,
+        44,
+        46,
+        46
+      ]
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "canvasWidth": 477,
+      "canvasHeight": 510,
+      "controls": [
+        47.59375,
+        47.59375,
+        47.59375,
+        44,
+        44,
+        44,
+        44,
+        46,
+        46
+      ]
+    },
+    {
+      "width": 1280,
+      "overflow": false,
+      "canvasWidth": 484.09375,
+      "canvasHeight": 530,
+      "controls": [
+        47.59375,
+        47.59375,
+        47.59375,
+        44,
+        44,
+        44,
+        44,
+        46,
+        46
+      ]
+    }
+  ],
+  "diagnostics": {
+    "renderer": "webgl",
+    "concept": "b",
+    "theme": "dark",
+    "camera": {
+      "yaw": 0,
+      "pitch": 0,
+      "distance": 3.8,
+      "target": [
+        0,
+        1.02,
+        0
+      ]
+    },
+    "selected": null,
+    "selectionOutlineIds": [],
+    "exampleScenario": null,
+    "filter": "all",
+    "counts": {
+      "Chest": {
+        "direct": 3,
+        "indirect": 0,
+        "stabilizing": 0,
+        "weighted": 3
+      },
+      "Triceps": {
+        "direct": 0,
+        "indirect": 1.5,
+        "stabilizing": 0,
+        "weighted": 1.5
+      },
+      "Shoulders": {
+        "direct": 0,
+        "indirect": 1.5,
+        "stabilizing": 0,
+        "weighted": 1.5
+      },
+      "Quads": {
+        "direct": 3,
+        "indirect": 0,
+        "stabilizing": 0,
+        "weighted": 3
+      },
+      "Glutes": {
+        "direct": 0,
+        "indirect": 2.25,
+        "stabilizing": 0,
+        "weighted": 2.25
+      },
+      "Adductors": {
+        "direct": 0,
+        "indirect": 1.5,
+        "stabilizing": 0,
+        "weighted": 1.5
+      },
+      "Spinal erectors": {
+        "direct": 0,
+        "indirect": 0,
+        "stabilizing": 0.3,
+        "weighted": 0.3
+      },
+      "Core": {
+        "direct": 0,
+        "indirect": 0,
+        "stabilizing": 0.3,
+        "weighted": 0.3
+      },
+      "Back": {
+        "direct": 3,
+        "indirect": 0,
+        "stabilizing": 0,
+        "weighted": 3
+      },
+      "Forearms": {
+        "direct": 0,
+        "indirect": 0,
+        "stabilizing": 0.3,
+        "weighted": 0.3
+      }
+    },
+    "modelStats": {
+      "meshes": 189,
+      "muscleMeshes": 140,
+      "vertices": 70074,
+      "triangles": 121328,
+      "source": "Fit Mit With adaptation of Z-Anatomy / BodyParts3D, CC BY-SA 4.0",
+      "assetBytes": 2545068,
+      "license": "CC-BY-SA-4.0",
+      "canonicalGroups": 14,
+      "presentation": "Supported muscle layers and refined satin boundaries"
+    },
+    "modelFallback": false,
+    "modelLoadMs": 158.5,
+    "loading": false,
+    "loadError": null,
+    "meshCount": 189,
+    "triangles": 121328,
+    "vertices": 70074,
+    "frames": 1,
+    "drawCalls": 376,
+    "drawCallsPerFrame": 376,
+    "lastFrameMs": 1.900000000372529,
+    "lastDraw": 400.028,
+    "framePending": false,
+    "gpuBuffers": 756,
+    "visible": true,
+    "intersecting": true,
+    "destroyed": false,
+    "contextLost": false,
+    "pointers": 0,
+    "performanceSamples": [
+      {
+        "at": 400.028,
+        "cpuMs": 1.900000000372529,
+        "dragging": false
+      }
+    ],
+    "elapsedMs": 396.30000000074506
+  },
+  "errors": [],
+  "scope": "Fresh disposable source snapshot; actual app, synthetic saved journal and active draft, Chromium mobile touch emulation. Physical iPhone/WebKit/GPU performance are not certified."
+}
