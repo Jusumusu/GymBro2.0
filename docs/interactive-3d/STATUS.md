@@ -20,7 +20,7 @@ All fixtures are synthetic in fresh browser profiles. Chromium checks distinguis
 
 The exact publication receipts and working URLs are maintained in PR #8. GitHub Pages now deploys this branch successfully to `/preview/`; the earlier protection rejection was superseded by run 46256032629 attempt 2. No rule was changed or bypassed by this implementation. The existing owner-private review Site retains the preceding selected-design mirror.
 
-The November 29 refinement keeps all 14 training groups but removes individual-head selections and technical names from the actual map. Both sides select together, with a visible teal surface and bold border, including when untrained or using the direct-only filter. See USER_REFINEMENTS.md and `artifacts/interactive-3d/implementation/anatomy/results.json`.
+The November 29 refinement keeps all 14 training groups but removes individual-head selections and technical names from the actual map. Both sides select together, with a visible teal surface and bold border, including when untrained or using the direct-only filter. The visible camera toolbar and angle presets are removed as requested; touch gestures and keyboard controls remain. See USER_REFINEMENTS.md and `artifacts/interactive-3d/implementation/anatomy/results.json`.
 
 Reproduce the main applied checks with:
 

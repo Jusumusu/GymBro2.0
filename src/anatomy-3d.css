@@ -10,13 +10,7 @@
 .anatomy-3d-viewer{height:100%;min-width:0;position:relative;overflow:hidden;touch-action:none;background:radial-gradient(ellipse at 50% 40%,color-mix(in srgb,var(--surface) 65%,transparent),transparent 72%)}
 .anatomy-3d-viewer>p{padding:30px 15px;text-align:center;color:var(--muted);font-size:12px}
 .anatomy-3d-canvas{max-width:100%;outline-offset:-4px!important}
-.anatomy-3d-tools{position:absolute;top:10px;left:0;display:flex;flex-direction:column;gap:7px;z-index:2}
-.anatomy-3d-tools[hidden]{display:none}
-.anatomy-3d-tools button{width:44px;min-height:44px;padding:6px;font-size:21px;border:1px solid var(--line);border-radius:11px;background:color-mix(in srgb,var(--surface) 78%,transparent);color:var(--ink)}
 .anatomy-3d-hint{color:var(--muted);font-size:11px;text-align:center;margin:0 0 14px;min-height:17px}
-.anatomy-3d-views{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin-bottom:12px}
-.anatomy-3d-views button{border:1px solid var(--line);border-radius:9px;min-height:44px;padding:8px 3px;font-size:11px;background:var(--surface);color:var(--muted)}
-.anatomy-3d-views button[aria-pressed=true]{color:var(--accent);border-color:var(--accent);background:var(--soft)}
 .anatomy-3d-controls{display:grid;grid-template-columns:1.1fr 1fr;gap:10px;text-align:left}
 .anatomy-3d-controls label{display:flex;flex-direction:column;gap:5px;min-width:0;font-size:10px;color:var(--muted)}
 .anatomy-3d-controls select{font-size:11px;min-height:44px;padding:9px 22px 9px 10px;background:var(--surface);color:var(--ink)}
@@ -33,7 +27,7 @@
 .anatomy-3d-credits a{text-decoration:underline;text-underline-offset:3px}
 .anatomy-3d-layout .muscle-information{min-width:0}
 .anatomy-3d-layout .muscle-information>.badge{display:inline-block;margin:4px 0 14px}
-.anatomy-3d-selection{position:absolute;top:10px;right:0;max-width:calc(100% - 58px);margin:0;padding:9px 12px;border:1px solid #138677;border-radius:11px;background:var(--surface);color:var(--ink);pointer-events:none;text-align:right}
+.anatomy-3d-selection{position:absolute;top:10px;right:0;max-width:100%;margin:0;padding:9px 12px;border:1px solid #138677;border-radius:11px;background:var(--surface);color:var(--ink);pointer-events:none;text-align:right}
 .anatomy-3d-selection[hidden]{display:none}
 .anatomy-3d-selection strong{display:block;font-size:12px;line-height:1.4}
 .anatomy-3d-selection span{display:block;font-size:10px;color:var(--muted);margin-top:2px}
@@ -46,4 +40,4 @@
 @media(max-width:899px){.anatomy-3d-layout{grid-template-columns:1fr}.anatomy-3d-stage{height:510px}.anatomy-3d-layout .anatomy-panel{padding:18px}.anatomy-3d-heading h2{font-size:20px}}
 @media(max-width:430px){.anatomy-3d-stage{height:470px;min-height:320px}.anatomy-3d-heading h2{font-size:18px}.anatomy-3d-layout .anatomy-panel{padding:16px}.anatomy-3d-controls{gap:8px}.anatomy-3d-legend{gap:8px 10px;font-size:9px}}
 @media(max-width:360px){.anatomy-3d-stage{height:430px}.anatomy-3d-heading .badge{font-size:7px;padding-inline:6px}.anatomy-3d-controls select{font-size:10px}.anatomy-3d-legend{gap:7px}.anatomy-3d-hint{font-size:10px}}
-@media(forced-colors:active){.anatomy-3d-legend i{border:1px solid CanvasText}.anatomy-3d-tools button,.anatomy-3d-views button{background:Canvas;color:CanvasText}}
+@media(forced-colors:active){.anatomy-3d-legend i{border:1px solid CanvasText}}

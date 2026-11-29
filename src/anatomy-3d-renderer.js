@@ -154,7 +154,7 @@ export function createAnatomyViewer(container,options={}){
  const pointers=new Map(),buffers=new Set(),shaders=new Set(),performanceSamples=[],started=performance.now();
  const originalChildren=[...container.childNodes],canvas=doc.createElement('canvas'),status=doc.createElement('p');
  canvas.className='anatomy-3d-canvas';canvas.tabIndex=0;canvas.setAttribute('role','img');canvas.setAttribute('aria-roledescription','interactive 3D anatomy');
- canvas.setAttribute('aria-label','Three-dimensional anatomy. Drag to rotate, pinch or use plus and minus to zoom. Arrow keys rotate. Home resets. Use the muscle-name controls to select without gestures.');
+ canvas.setAttribute('aria-label','Three-dimensional anatomy. Drag to rotate, pinch to zoom. Arrow keys rotate; plus and minus keys zoom; Home resets. Choose a muscle group by name to select without gestures.');
  Object.assign(canvas.style,{display:'block',width:'100%',height:options.showHint===false?'100%':'calc(100% - 34px)',touchAction:'none',outlineOffset:'-4px'});
  status.className='anatomy-3d-status';status.setAttribute('role','status');status.setAttribute('aria-live','polite');
  Object.assign(status.style,{position:'absolute',left:'16px',right:'16px',bottom:'8px',margin:'0',pointerEvents:'none',fontSize:'11px',lineHeight:'1.4',textAlign:'center',color:'inherit',opacity:'.7'});

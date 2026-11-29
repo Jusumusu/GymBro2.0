@@ -2,7 +2,7 @@
   "version": "0.10.0",
   "notes": [
     "Development preview: your selected Anatomy B, Focus C, Motion C, Menu A and Timer B are integrated. Production remains on 0.9.0.",
-    "Rotate and zoom the real 3D anatomy, select 14 familiar muscle groups and review your saved training. A stronger teal highlight selects both sides together, while smaller muscles share a simple group name.",
+    "Rotate and zoom the real 3D anatomy, select 14 familiar muscle groups and review your saved training. A stronger teal highlight selects both sides together, while smaller muscles share a simple group name. Drag to rotate and pinch to zoom in a minimal view.",
     "The Balanced Training Panel keeps current-set logging, previous performance, progress and navigation within the mobile Focus view. Large text and the keyboard retain an accessible scrolling fallback.",
     "Focus swipes follow your finger and settle with the selected expressive motion. Reduced Motion keeps transitions immediate.",
     "Focus stays visible beside a compact workout menu. Existing workout tools remain available, and completed rest alerts have a large Dismiss Alert action.",

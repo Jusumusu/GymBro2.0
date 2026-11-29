@@ -1,0 +1,23 @@
+{
+  "from": {
+    "version": "0.10.0",
+    "build": "6037bff68faf"
+  },
+  "to": {
+    "version": "0.10.0",
+    "build": "04e82e2e713c"
+  },
+  "production": "0.9.0",
+  "checks": [
+    "Actual previously published 0.10.0 technical preview is installed beside a distinct production journal",
+    "Old 0.10 preview detects the approved-design build and offers an update without interrupting the session",
+    "Updater clearly identifies 0.10.0 preview and its new release notes",
+    "Explicit update installs 0.10.0 and Settings uses the same release version",
+    "History, active workout, preferences, body records and private photo bytes survive unchanged",
+    "Updated preview opens offline with the complete journal",
+    "First-use offline Anatomy B loads the exact licensed GLB from the new verified app shell without opening the gallery",
+    "Production remains 0.9.0 with its own unchanged journal and release metadata"
+  ],
+  "errors": [],
+  "scope": "Actual archived published 0.10.0 technical preview to the approved-design app in Chromium; fresh synthetic production and preview journals, real worker update and offline reload. Physical mobile browsers not certified."
+}

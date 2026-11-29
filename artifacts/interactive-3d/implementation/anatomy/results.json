@@ -4,7 +4,7 @@
     "Native taps select both sides of a familiar group; tapping another head or the other side retains selection, and explicit clearing and name choices preserve camera, canvas and precise history",
     "All 14 groups include both sides with unchanged totals; native left/right calf taps visibly select the whole untrained calf group in both themes and direct-only filtering",
     "Actual native mobile gestures orbit indexed 3D geometry and pinch the camera without accidental selection",
-    "Front/back/left/right presets, reset, zoom controls and direct-only contribution filtering operate on the live viewer",
+    "The minimal map has no camera toolbar or angle buttons; keyboard rotation/zoom/reset and direct-only contribution filtering remain accessible",
     "Theme changes retain the live camera; eight responsive widths preserve full-size controls and render density remains capped at 1.65",
     "Loaded anatomy remains interactive offline; selection, camera, filters and theme produce zero journal writes and preserve the active draft",
     "Leaving the route disposes all GPU buffers and pending frames; returning creates a fresh working viewer",
@@ -17,13 +17,6 @@
       "canvasWidth": 242,
       "canvasHeight": 430,
       "controls": [
-        47.59375,
-        47.59375,
-        47.59375,
-        44,
-        44,
-        44,
-        44,
         46,
         46
       ]
@@ -34,13 +27,6 @@
       "canvasWidth": 270,
       "canvasHeight": 430,
       "controls": [
-        47.59375,
-        47.59375,
-        47.59375,
-        44,
-        44,
-        44,
-        44,
         46,
         46
       ]
@@ -51,13 +37,6 @@
       "canvasWidth": 285,
       "canvasHeight": 470,
       "controls": [
-        47.59375,
-        47.59375,
-        47.59375,
-        44,
-        44,
-        44,
-        44,
         46,
         46
       ]
@@ -68,13 +47,6 @@
       "canvasWidth": 300,
       "canvasHeight": 470,
       "controls": [
-        47.59375,
-        47.59375,
-        47.59375,
-        44,
-        44,
-        44,
-        44,
         46,
         46
       ]
@@ -85,13 +57,6 @@
       "canvasWidth": 324,
       "canvasHeight": 470,
       "controls": [
-        47.59375,
-        47.59375,
-        47.59375,
-        44,
-        44,
-        44,
-        44,
         46,
         46
       ]
@@ -102,13 +67,6 @@
       "canvasWidth": 340,
       "canvasHeight": 470,
       "controls": [
-        47.59375,
-        47.59375,
-        47.59375,
-        44,
-        44,
-        44,
-        44,
         46,
         46
       ]
@@ -119,13 +77,6 @@
       "canvasWidth": 477,
       "canvasHeight": 510,
       "controls": [
-        47.59375,
-        47.59375,
-        47.59375,
-        44,
-        44,
-        44,
-        44,
         46,
         46
       ]
@@ -136,13 +87,6 @@
       "canvasWidth": 484.09375,
       "canvasHeight": 530,
       "controls": [
-        47.59375,
-        47.59375,
-        47.59375,
-        44,
-        44,
-        44,
-        44,
         46,
         46
       ]
@@ -452,7 +396,7 @@
       "presentation": "Supported muscle layers and refined satin boundaries"
     },
     "modelFallback": false,
-    "modelLoadMs": 197.10000000149012,
+    "modelLoadMs": 209.10000000149012,
     "loading": false,
     "loadError": null,
     "meshCount": 189,
@@ -461,8 +405,8 @@
     "frames": 1,
     "drawCalls": 376,
     "drawCallsPerFrame": 376,
-    "lastFrameMs": 3.899999998509884,
-    "lastDraw": 477.222,
+    "lastFrameMs": 24.899999998509884,
+    "lastDraw": 527.062,
     "framePending": false,
     "gpuBuffers": 756,
     "visible": true,
@@ -472,12 +416,12 @@
     "pointers": 0,
     "performanceSamples": [
       {
-        "at": 477.222,
-        "cpuMs": 3.899999998509884,
+        "at": 527.062,
+        "cpuMs": 24.899999998509884,
         "dragging": false
       }
     ],
-    "elapsedMs": 1021.9000000022352
+    "elapsedMs": 606.1999999992549
   },
   "errors": [],
   "scope": "Fresh disposable source snapshot; actual app, synthetic saved journal and active draft, Chromium mobile touch emulation. Physical iPhone/WebKit/GPU performance are not certified."

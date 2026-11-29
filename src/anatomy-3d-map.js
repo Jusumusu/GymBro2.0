@@ -22,8 +22,6 @@ export function createAnatomyMap({getState,getSelection,onSelection,onContentUpd
   root.querySelector('[data-anatomy-legend]').innerHTML=['none','low','moderate','high'].map(level=>`<span><i data-level="${level}"></i>${level==='none'?'No recorded work':level[0].toUpperCase()+level.slice(1)}</span>`).join('')+'<span class="selection-key">Dashed outline: selected</span>';
   root.querySelector('[data-anatomy-legend]').className='muscle-legend anatomy-3d-legend';root.querySelector('[data-anatomy-legend]').setAttribute('aria-label','Weekly muscle intensity legend');
   root.querySelector('[data-anatomy-hint]').textContent='3D is unavailable here. The original Atlas keeps your muscle history accessible.';
-  root.querySelector('.anatomy-3d-tools').hidden=true;
-  for(const button of root.querySelectorAll('[data-anatomy-view]')){button.disabled=['left','right'].includes(button.dataset.anatomyView);button.setAttribute('aria-pressed',String(button.dataset.anatomyView===fallbackSide));}
   if(focusedRegion)(host.querySelector('[data-region="'+win.CSS.escape(focusedRegion)+'"]')||root.querySelector('[data-anatomy-muscle]')).focus({preventScroll:true});
   // The Atlas preserves its original relative weekly activity display.
   root.querySelector('[data-anatomy-filter]').disabled=true;
@@ -37,21 +35,10 @@ export function createAnatomyMap({getState,getSelection,onSelection,onContentUpd
  }
  function mount(next){
   root=next;host=root.querySelector('[data-anatomy-viewer]');events=new AbortController();const options={signal:events.signal},mountedRoot=root;
-  root.addEventListener('click',event=>{
-   const control=event.target.closest('[data-anatomy-view],[data-anatomy-reset],[data-anatomy-zoom]');if(!control||!root.contains(control))return;
-   if(control.hasAttribute('data-anatomy-view')){
-    const view=control.dataset.anatomyView;
-    if(fallback){fallbackSide=view==='back'?'back':'front';paintAtlas();}
-    else{viewer?.setView(view);for(const button of root.querySelectorAll('[data-anatomy-view]'))button.setAttribute('aria-pressed',String(button===control));}
-   }else if(control.hasAttribute('data-anatomy-reset')){viewer?.reset();for(const button of root.querySelectorAll('[data-anatomy-view]'))button.setAttribute('aria-pressed',String(button.dataset.anatomyView==='front'));}
-   else viewer?.zoomBy(control.dataset.anatomyZoom==='in'?.88:1/.88);
-  },options);
   root.addEventListener('change',event=>{
    if(event.target.matches('[data-anatomy-muscle]'))choose(event.target.value||null);
    if(event.target.matches('[data-anatomy-filter]'))viewer?.setFilter(event.target.value);
   },options);
-  // Dragging leaves the camera between quick views; no preset remains pressed.
-  host.addEventListener('pointermove',event=>{if(event.buttons||event.pointerType==='touch')for(const button of root.querySelectorAll('[data-anatomy-view]'))button.setAttribute('aria-pressed','false');},options);
   themeObserver=new win.MutationObserver(()=>viewer?.setTheme(theme()));themeObserver.observe(doc.documentElement,{attributes:true,attributeFilter:['data-theme']});
   const state=getState(),date=today();
   viewer=viewerFactory(host,{concept:'b',theme:theme(),showHint:false,proceduralFallback:false,contributions:muscleFacts(state,date).counts,regionFilter:recordedRegionFilter(state,date),onSelect:region=>{

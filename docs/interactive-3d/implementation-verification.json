@@ -19,7 +19,7 @@
   },
   "candidate": {
     "version": "0.10.0",
-    "build": "6037bff68faf",
+    "build": "04e82e2e713c",
     "environment": "preview"
   },
   "verifiedOfflineAssets": {
@@ -53,7 +53,7 @@
     },
     "publishedPreviewUpgrade": {
       "checks": 8,
-      "evidence": "artifacts/interactive-3d/implementation/group-upgrade/results.json"
+      "evidence": "artifacts/interactive-3d/implementation/minimal-upgrade/results.json"
     },
     "historicalGalleryOffline": {
       "checks": 4,
@@ -62,7 +62,7 @@
   },
   "upgradeFrom": {
     "version": "0.10.0",
-    "build": "2c72c2524bc3"
+    "build": "6037bff68faf"
   },
   "implementationCaptures": [
     "focus-light",
@@ -75,7 +75,7 @@
     "anatomy-dark"
   ],
   "sourceAndLicense": "MODEL_LICENSE.md; cached public anatomy license/attribution files accompany the pinned 2545068-byte GLB. Original asset hash remains d80bebc4045069b660ca8e7afe599d76d15ccc7d96410b3727c600ef01d24e54.",
-  "preservation": "Exact published 0.10 selected-design preview 2c72c2524bc3 updates through explicit consent to the muscle-group refinement; full synthetic journals, active workout, preferences and private photo bytes survive unchanged. First-use offline Anatomy B loads the exact GLB from the app cache without visiting the gallery. Production 0.9 shell/journal remain separate.",
+  "preservation": "Exact published 0.10 group-refinement preview 6037bff68faf updates through explicit consent to the minimal muscle-map build; full synthetic journals, active workout, preferences and private photo bytes survive unchanged. First-use offline Anatomy B loads the exact GLB from the app cache without visiting the gallery. Production 0.9 shell/journal remain separate. Earlier group-upgrade/results.json records the preceding published 2c72c2524bc3 to 6037bff68faf upgrade.",
   "additionalReliability": "A real aborted IndexedDB write uncovered a null error event. Storage now always rejects with an error, the commit queue reports it safely, the gesture unwinds and a subsequent save can succeed. Focus navigation retains keyboard focus without removing its duplicate-click guard.",
   "publication": "Exact pushed source and successful GitHub Pages receipts are maintained in PR #8. The owner-private Site retains the preceding 2c72c2524bc3 design mirror.",
   "limits": [
@@ -91,6 +91,8 @@
     "geometryAndHistory": "Original licensed geometry, anatomical memberships, contribution counts and saved records are unchanged. No head- or side-specific totals are inferred.",
     "sharedRendererChecks": 16,
     "previousSelectedBuild": "2c72c2524bc3",
-    "retainedWorkoutSubsystemEvidence": "Prior Focus/Timer/Motion/Menu subsystem suites remain recorded above; their implementation is unchanged. The six composed-app checks and eight captures were repeated for this build."
+    "retainedWorkoutSubsystemEvidence": "Prior Focus/Timer/Motion/Menu subsystem suites remain recorded above; their implementation is unchanged. The six composed-app checks and eight captures were repeated for this build.",
+    "minimalCamera": "The visible plus/minus/reset tools and bottom angle row are removed. Native orbit/pinch and existing canvas keyboard controls remain; the 2D fallback follows named groups to an available side.",
+    "previousPublishedBuild": "6037bff68faf"
   }
 }

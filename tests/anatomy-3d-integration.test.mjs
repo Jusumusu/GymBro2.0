@@ -65,4 +65,5 @@ test('familiar anatomy groups preserve all canonical categories and do not expos
  }
  const view=muscleMapView(state);assert.match(view,/value="Adductors"[^>]*>Inner thighs/);assert.match(view,/value="Obliques"[^>]*>Side abs/);
  assert.equal((view.match(/<option value="/g)||[]).length,MUSCLES.length+3,'only existing groups, empty choice and the two training filters');
+ assert(!/data-anatomy-(reset|zoom|view)=?\b/.test(view),'camera toolbars and angle buttons are absent');
 });
