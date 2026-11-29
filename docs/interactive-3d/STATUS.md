@@ -35,3 +35,7 @@ node tests/browser-interactive-focus-applied.mjs
 node tests/browser-interactive-3d-motion.mjs
 node tests/browser-workout-menu.mjs
 ```
+
+## Gains navigation refinement
+
+The top tracking navigation now fits without scrolling: all seven destinations align in two rows on phones and one row on wider screens, with a clear active state. Preview build e96d69d5c348 preserves the minimal grouped Anatomy B map and approved workout interfaces. See GAINS_NAVIGATION.md and `artifacts/interactive-3d/gains-navigation/results.json` for 28 verified layout/theme cases and actual captures. Baseline anatomy/update verification above remains recorded for its tested builds.

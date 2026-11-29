@@ -15,3 +15,7 @@ The actual Anatomy B app now selects one of the existing 14 training categories,
 A teal surface highlight plus a bolder contrasting outline makes selection visible even with no recorded work. A compact group label confirms that both sides are selected. Tapping the other side or another head keeps the group selected; Clear selection, Escape and a background tap can clear it. Selection does not assign training activity or duplicate either side's sets. This directly refines the approved Anatomy B; no main merge is implied.
 
 The user further requests a minimal map without plus/minus/reset buttons or the bottom angle options. These camera toolbars are removed from the actual app. Drag/pinch remain available, alongside existing arrow/plus/minus/Home keyboard controls on the canvas. The 2D fallback automatically shows a side containing the chosen muscle group, so history stays accessible without the removed camera controls.
+
+## November 29, 2026 — organized Gains navigation
+
+The user asks for a more professional top Gains navigation that fits the page without scrolling. The existing seven destinations keep their labels and routes. A full-width segmented navigation uses four equally sized links above three on phones, and one aligned row on wider screens. All sections remain visible, with a clear selected state, 44-pixel minimum touch height and natural text wrapping. The old horizontal overflow and automatic tab scrolling are removed. Existing Aero colors, journal data and the minimal Anatomy B camera remain intact.
