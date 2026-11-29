@@ -1,0 +1,5 @@
+/* Motion C: gesture transforms and committed state animations share one owner. */
+.focus-carousel{touch-action:pan-y pinch-zoom}
+.workout-progress-fill{transition:none}
+.workout-motion-focus-plane{background:var(--accent-soft);border:0;box-shadow:none}
+html[data-theme] .focus-set-picker .chip.workout-motion-focus-target{background:transparent!important;border-color:transparent!important}
