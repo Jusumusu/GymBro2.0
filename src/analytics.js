@@ -1,4 +1,4 @@
-import {contributions} from './muscle-contributions.js';
+import {contributions,contributionSummary} from './muscle-contributions.js';
 import {library} from './exercises.js';
 import {weekStart,weekStartsOn,addDays} from './calendar.js';
 export {weekStart} from './calendar.js';
@@ -16,6 +16,7 @@ export function muscleSets(state,date){
  for(const c of Object.values(counts)){c.indirect=Number(c.indirect.toFixed(2));c.stabilizing=Number(c.stabilizing.toFixed(2));c.weighted=Number((c.direct+c.indirect+c.stabilizing).toFixed(2));}
  return counts;
 }
+export const muscleDistribution=(state,date)=>contributionSummary(muscleSets(state,date));
 export function weightTrend(weights,date){const end=Date.parse(date+'T12:00:00Z');const entries=weights.filter(w=>{const age=(end-Date.parse(w.date+'T12:00:00Z'))/86400000;return age>=0&&age<7;});return {count:entries.length,average:entries.length?entries.reduce((s,w)=>s+w.kg,0)/entries.length:null};}
 export function strengthPoints(sessions,id){return exposures(sessions,id).map(x=>({date:x.date,value:Math.max(...x.sets.map(s=>e1rm(s.kg,s.reps)??0))})).filter(x=>x.value>0);}
 export function recordKinds(previous,current){if(!previous.length||!current.length)return [];const result=[];const oldLoad=Math.max(...previous.map(s=>s.kg)),newLoad=Math.max(...current.map(s=>s.kg));if(newLoad>oldLoad+.001)result.push('working load');if(current.some(s=>{const peers=previous.filter(p=>Math.abs(p.kg-s.kg)<.001);return peers.length&&s.reps>Math.max(...peers.map(p=>p.reps));}))result.push('reps at the same load');const oldEstimate=Math.max(0,...previous.map(s=>e1rm(s.kg,s.reps)??0)),newEstimate=Math.max(0,...current.map(s=>e1rm(s.kg,s.reps)??0));if(oldEstimate>0&&newEstimate>oldEstimate+.001)result.push('estimated strength');return result;}

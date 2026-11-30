@@ -1,0 +1,513 @@
+{
+  "checks": [
+    "WebGL compiles the verified licensed GLB; 14 canonical groups and real completed-set scenario counts drive materials without invented squat hamstring stimulus",
+    "Known examples color only supported named muscles: bench anterior shoulders secondary/posterior neutral and shrug upper traps primary/lats neutral; unrestricted historical count objects keep identical canonical totals",
+    "All three concepts render actual front/back/side/three-quarter anatomy in both themes: 24 unique captures, anatomical-layer versus cleaned geometry, and three material treatments",
+    "Sustained native touch drags measure CPU submission p50/p95 for each concept at simulated 3× DPR, with render density capped at 1.65",
+    "Native touch picks the visible Chest triangles with exact canonical counts; a real orbit gesture changes yaw/pitch and never selects a muscle",
+    "Four native one-finger swipes orbit through a complete 360 degrees with no accidental muscle selection",
+    "Real two-finger pinch zooms without selection; yaw passes 720 degrees while vertical angle and zoom stay bounded against inversion and clipping",
+    "Keyboard orbit/reset and canonical name selection/filter work independently of gesture input",
+    "Demand rendering stops when still, pauses when offscreen and resumes on visibility; no permanent idle animation loop",
+    "Reduced Motion settles without inertia; a real WebGL context loss/restoration rebuilds the working scene",
+    "Already-loaded local geometry, actual scenario calculations, camera and selection remain functional with the browser offline",
+    "Native taps select visible quads, glutes, hamstrings and back on the anatomical mesh; scenarios retain canonical contributions including shared Back/trapezius history",
+    "Destroy releases every GPU buffer and pending frame; denied WebGL retains all fourteen accessible name choices and selection without crashing",
+    "Destroyed pending loads never upload or call ready; rejected assets expose loadError and a visibly labelled original-geometry fallback, or accessible names when fallback is disabled"
+  ],
+  "diagnostics": [
+    {
+      "renderer": "webgl",
+      "concept": "a",
+      "theme": "light",
+      "camera": {
+        "yaw": 0,
+        "pitch": 0,
+        "distance": 3.8,
+        "target": [
+          0,
+          1.02,
+          0
+        ]
+      },
+      "selected": null,
+      "selectionOutlineIds": [],
+      "exampleScenario": "bench",
+      "filter": "all",
+      "counts": {
+        "Chest": {
+          "direct": 3,
+          "indirect": 0,
+          "stabilizing": 0,
+          "weighted": 3
+        },
+        "Triceps": {
+          "direct": 0,
+          "indirect": 1.5,
+          "stabilizing": 0,
+          "weighted": 1.5
+        },
+        "Shoulders": {
+          "direct": 0,
+          "indirect": 1.5,
+          "stabilizing": 0,
+          "weighted": 1.5
+        }
+      },
+      "modelStats": {
+        "meshes": 221,
+        "muscleMeshes": 140,
+        "vertices": 72848,
+        "triangles": 126922,
+        "source": "Fit Mit With adaptation of Z-Anatomy / BodyParts3D, CC BY-SA 4.0",
+        "assetBytes": 2545068,
+        "license": "CC-BY-SA-4.0",
+        "canonicalGroups": 14,
+        "presentation": "All named anatomical layers with illustrative fiber material"
+      },
+      "modelFallback": false,
+      "modelLoadMs": 0.10000000149011612,
+      "loading": false,
+      "loadError": null,
+      "meshCount": 221,
+      "triangles": 126922,
+      "vertices": 72848,
+      "frames": 3,
+      "drawCalls": 1320,
+      "drawCallsPerFrame": 440,
+      "lastFrameMs": 0.6000000014901161,
+      "lastDraw": 945.7,
+      "framePending": false,
+      "gpuBuffers": 884,
+      "visible": true,
+      "intersecting": true,
+      "destroyed": false,
+      "contextLost": false,
+      "pointers": 0,
+      "performanceSamples": [
+        {
+          "at": 612.4,
+          "cpuMs": 0.9000000022351742,
+          "dragging": false
+        },
+        {
+          "at": 779,
+          "cpuMs": 0.5,
+          "dragging": false
+        },
+        {
+          "at": 945.7,
+          "cpuMs": 0.6000000014901161,
+          "dragging": false
+        }
+      ],
+      "elapsedMs": 486.9000000022352
+    },
+    {
+      "renderer": "webgl",
+      "concept": "b",
+      "theme": "light",
+      "camera": {
+        "yaw": 0,
+        "pitch": 0,
+        "distance": 3.8,
+        "target": [
+          0,
+          1.02,
+          0
+        ]
+      },
+      "selected": null,
+      "selectionOutlineIds": [],
+      "exampleScenario": "bench",
+      "filter": "all",
+      "counts": {
+        "Chest": {
+          "direct": 3,
+          "indirect": 0,
+          "stabilizing": 0,
+          "weighted": 3
+        },
+        "Triceps": {
+          "direct": 0,
+          "indirect": 1.5,
+          "stabilizing": 0,
+          "weighted": 1.5
+        },
+        "Shoulders": {
+          "direct": 0,
+          "indirect": 1.5,
+          "stabilizing": 0,
+          "weighted": 1.5
+        }
+      },
+      "modelStats": {
+        "meshes": 189,
+        "muscleMeshes": 140,
+        "vertices": 70074,
+        "triangles": 121328,
+        "source": "Fit Mit With adaptation of Z-Anatomy / BodyParts3D, CC BY-SA 4.0",
+        "assetBytes": 2545068,
+        "license": "CC-BY-SA-4.0",
+        "canonicalGroups": 14,
+        "presentation": "Supported muscle layers and refined satin boundaries"
+      },
+      "modelFallback": false,
+      "modelLoadMs": 0.30000000074505806,
+      "loading": false,
+      "loadError": null,
+      "meshCount": 189,
+      "triangles": 121328,
+      "vertices": 70074,
+      "frames": 2,
+      "drawCalls": 752,
+      "drawCallsPerFrame": 376,
+      "lastFrameMs": 1.300000000745058,
+      "lastDraw": 3828.9,
+      "framePending": false,
+      "gpuBuffers": 756,
+      "visible": true,
+      "intersecting": true,
+      "destroyed": false,
+      "contextLost": false,
+      "pointers": 0,
+      "performanceSamples": [
+        {
+          "at": 3628.9,
+          "cpuMs": 0.3999999985098839,
+          "dragging": false
+        },
+        {
+          "at": 3828.9,
+          "cpuMs": 1.300000000745058,
+          "dragging": false
+        }
+      ],
+      "elapsedMs": 354
+    },
+    {
+      "renderer": "webgl",
+      "concept": "c",
+      "theme": "light",
+      "camera": {
+        "yaw": 0,
+        "pitch": 0,
+        "distance": 3.8,
+        "target": [
+          0,
+          1.02,
+          0
+        ]
+      },
+      "selected": null,
+      "selectionOutlineIds": [],
+      "exampleScenario": "bench",
+      "filter": "all",
+      "counts": {
+        "Chest": {
+          "direct": 3,
+          "indirect": 0,
+          "stabilizing": 0,
+          "weighted": 3
+        },
+        "Triceps": {
+          "direct": 0,
+          "indirect": 1.5,
+          "stabilizing": 0,
+          "weighted": 1.5
+        },
+        "Shoulders": {
+          "direct": 0,
+          "indirect": 1.5,
+          "stabilizing": 0,
+          "weighted": 1.5
+        }
+      },
+      "modelStats": {
+        "meshes": 165,
+        "muscleMeshes": 116,
+        "vertices": 60427,
+        "triangles": 113413,
+        "source": "Fit Mit With adaptation of Z-Anatomy / BodyParts3D, CC BY-SA 4.0",
+        "assetBytes": 2545068,
+        "license": "CC-BY-SA-4.0",
+        "canonicalGroups": 14,
+        "presentation": "Superficial muscle surfaces, retained erectors and restrained shading"
+      },
+      "modelFallback": false,
+      "modelLoadMs": 0,
+      "loading": false,
+      "loadError": null,
+      "meshCount": 165,
+      "triangles": 113413,
+      "vertices": 60427,
+      "frames": 2,
+      "drawCalls": 656,
+      "drawCallsPerFrame": 328,
+      "lastFrameMs": 0.5,
+      "lastDraw": 6445.5,
+      "framePending": false,
+      "gpuBuffers": 660,
+      "visible": true,
+      "intersecting": true,
+      "destroyed": false,
+      "contextLost": false,
+      "pointers": 0,
+      "performanceSamples": [
+        {
+          "at": 6295.464,
+          "cpuMs": 0.6000000014901161,
+          "dragging": false
+        },
+        {
+          "at": 6445.5,
+          "cpuMs": 0.5,
+          "dragging": false
+        }
+      ],
+      "elapsedMs": 287.1000000014901
+    }
+  ],
+  "performance": [
+    {
+      "concept": "a",
+      "triangles": 126922,
+      "drawCallsPerFrame": 440,
+      "nativeDragFrames": 60,
+      "cpuSubmissionP50": 0.4000000022351742,
+      "cpuSubmissionP95": 0.8000000007450581,
+      "devicePixelRatio": 3,
+      "renderPixelRatio": 1.648876404494382,
+      "gpuRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36"
+    },
+    {
+      "concept": "b",
+      "triangles": 121328,
+      "drawCallsPerFrame": 376,
+      "nativeDragFrames": 60,
+      "cpuSubmissionP50": 0.4000000022351742,
+      "cpuSubmissionP95": 0.6000000014901161,
+      "devicePixelRatio": 3,
+      "renderPixelRatio": 1.648876404494382,
+      "gpuRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36"
+    },
+    {
+      "concept": "c",
+      "triangles": 113413,
+      "drawCallsPerFrame": 328,
+      "nativeDragFrames": 60,
+      "cpuSubmissionP50": 0.30000000074505806,
+      "cpuSubmissionP95": 0.6000000014901161,
+      "devicePixelRatio": 3,
+      "renderPixelRatio": 1.648876404494382,
+      "gpuRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36"
+    }
+  ],
+  "captures": [
+    {
+      "concept": "a",
+      "theme": "light",
+      "view": "front",
+      "file": "artifacts/interactive-3d/renderer/a-light-front.png",
+      "hash": "b08e1efe180e1423583a2c99b0e976e650edbe035a3d7e7005e8887908696a04"
+    },
+    {
+      "concept": "a",
+      "theme": "light",
+      "view": "back",
+      "file": "artifacts/interactive-3d/renderer/a-light-back.png",
+      "hash": "02db645031a53568542e044746cf68b22ad3585a564b13549fb806efebe361a1"
+    },
+    {
+      "concept": "a",
+      "theme": "light",
+      "view": "side",
+      "file": "artifacts/interactive-3d/renderer/a-light-side.png",
+      "hash": "df5a8892c3086be706443857288e3858dc40a027f07393ac5c12a7f60fc75469"
+    },
+    {
+      "concept": "a",
+      "theme": "light",
+      "view": "three-quarter",
+      "file": "artifacts/interactive-3d/renderer/a-light-three-quarter.png",
+      "hash": "8c8e68095a7d04750f13eec767dcc9e55bca401b4508cec29bf6f1cb97234d77"
+    },
+    {
+      "concept": "a",
+      "theme": "dark",
+      "view": "front",
+      "file": "artifacts/interactive-3d/renderer/a-dark-front.png",
+      "hash": "ced45d6d31f2c28e6f33f5f3e6a4f43a886ef6815074df3527dadf9aa009a94b"
+    },
+    {
+      "concept": "a",
+      "theme": "dark",
+      "view": "back",
+      "file": "artifacts/interactive-3d/renderer/a-dark-back.png",
+      "hash": "45a133b9d3af1f0126b8673cd4c0852f05107254292cf36b1f43d8b2f2a21332"
+    },
+    {
+      "concept": "a",
+      "theme": "dark",
+      "view": "side",
+      "file": "artifacts/interactive-3d/renderer/a-dark-side.png",
+      "hash": "d7c56d300c3c804a0d89f7aeafa0403940bb2535cc844216d243fbad37f66219"
+    },
+    {
+      "concept": "a",
+      "theme": "dark",
+      "view": "three-quarter",
+      "file": "artifacts/interactive-3d/renderer/a-dark-three-quarter.png",
+      "hash": "ccd5b43d7f7efa4b3f38db97de81b2b3554821471785d6882941755f6d29d935"
+    },
+    {
+      "concept": "b",
+      "theme": "light",
+      "view": "front",
+      "file": "artifacts/interactive-3d/renderer/b-light-front.png",
+      "hash": "b8897196660c5fd4beb501a32710366f06191ecc7bf782941cd5e5f41f5236e2"
+    },
+    {
+      "concept": "b",
+      "theme": "light",
+      "view": "back",
+      "file": "artifacts/interactive-3d/renderer/b-light-back.png",
+      "hash": "8a1ea5403038847d2a2166ab14a35d9af3304bfdf53c386b1bfebc93313cce25"
+    },
+    {
+      "concept": "b",
+      "theme": "light",
+      "view": "side",
+      "file": "artifacts/interactive-3d/renderer/b-light-side.png",
+      "hash": "41837ea519c8e223d333b3af438a7760d1c243d5b679ecb51ed76388bcd26077"
+    },
+    {
+      "concept": "b",
+      "theme": "light",
+      "view": "three-quarter",
+      "file": "artifacts/interactive-3d/renderer/b-light-three-quarter.png",
+      "hash": "cc9b6c73df1cc25c3b5c786488e4750137d5266627bb855472ac1cc7e8430723"
+    },
+    {
+      "concept": "b",
+      "theme": "dark",
+      "view": "front",
+      "file": "artifacts/interactive-3d/renderer/b-dark-front.png",
+      "hash": "b637bb368ffba820a11dca5e226f2f3474e6420defb3288c8a6d028e9f74b5bb"
+    },
+    {
+      "concept": "b",
+      "theme": "dark",
+      "view": "back",
+      "file": "artifacts/interactive-3d/renderer/b-dark-back.png",
+      "hash": "b4cb62a207f3349bdc1856f48bcb9cfeea3e249748619cccebb02c61bf1ac04c"
+    },
+    {
+      "concept": "b",
+      "theme": "dark",
+      "view": "side",
+      "file": "artifacts/interactive-3d/renderer/b-dark-side.png",
+      "hash": "64bc2488ffa6f67476d6deb91025d297bbbb29705e0994a7889cb9034ca3d5ed"
+    },
+    {
+      "concept": "b",
+      "theme": "dark",
+      "view": "three-quarter",
+      "file": "artifacts/interactive-3d/renderer/b-dark-three-quarter.png",
+      "hash": "4fd468f5d1bdd568e8a084d769096d84f196ae373021bbcadd9ca22e7c659f14"
+    },
+    {
+      "concept": "c",
+      "theme": "light",
+      "view": "front",
+      "file": "artifacts/interactive-3d/renderer/c-light-front.png",
+      "hash": "f1677afc9fcb88384936795a77757fbc5635d8c19fbc2e3a04ab051618f7ba4d"
+    },
+    {
+      "concept": "c",
+      "theme": "light",
+      "view": "back",
+      "file": "artifacts/interactive-3d/renderer/c-light-back.png",
+      "hash": "de58985de6928b43f8d985897e8faeaf3fad9e13723c3e340092d263e9b35d69"
+    },
+    {
+      "concept": "c",
+      "theme": "light",
+      "view": "side",
+      "file": "artifacts/interactive-3d/renderer/c-light-side.png",
+      "hash": "1b05cd9538fba90d0f8b18bf10d74e74d65ebfd29b07adea81d6f028afdfb69d"
+    },
+    {
+      "concept": "c",
+      "theme": "light",
+      "view": "three-quarter",
+      "file": "artifacts/interactive-3d/renderer/c-light-three-quarter.png",
+      "hash": "695c27eda5b0f70419dd503ff01548f07ba402aa7cd0a791b209ac5355552d32"
+    },
+    {
+      "concept": "c",
+      "theme": "dark",
+      "view": "front",
+      "file": "artifacts/interactive-3d/renderer/c-dark-front.png",
+      "hash": "bacbd987a3830152e5e679548599f5eb790dbb5e44acd8034be769bfa82d8694"
+    },
+    {
+      "concept": "c",
+      "theme": "dark",
+      "view": "back",
+      "file": "artifacts/interactive-3d/renderer/c-dark-back.png",
+      "hash": "9ce2b3d32c4dc976f5455ab5e51dbceb511bea89119eb7bca55654ce740871ac"
+    },
+    {
+      "concept": "c",
+      "theme": "dark",
+      "view": "side",
+      "file": "artifacts/interactive-3d/renderer/c-dark-side.png",
+      "hash": "1d7ed512f061f70ad5c3157f9b16c84ca8fdf63ed02df7058fb277626da98f29"
+    },
+    {
+      "concept": "c",
+      "theme": "dark",
+      "view": "three-quarter",
+      "file": "artifacts/interactive-3d/renderer/c-dark-three-quarter.png",
+      "hash": "07dd7e1f1e44437848dc37fa4742a0a8b99f4a9ed9c250b06d179d5a40ce1315"
+    }
+  ],
+  "neutralCaptures": [
+    {
+      "concept": "a",
+      "theme": "light",
+      "file": "artifacts/interactive-3d/renderer/a-light-neutral.png"
+    },
+    {
+      "concept": "a",
+      "theme": "dark",
+      "file": "artifacts/interactive-3d/renderer/a-dark-neutral.png"
+    },
+    {
+      "concept": "b",
+      "theme": "light",
+      "file": "artifacts/interactive-3d/renderer/b-light-neutral.png"
+    },
+    {
+      "concept": "b",
+      "theme": "dark",
+      "file": "artifacts/interactive-3d/renderer/b-dark-neutral.png"
+    },
+    {
+      "concept": "c",
+      "theme": "light",
+      "file": "artifacts/interactive-3d/renderer/c-light-neutral.png"
+    },
+    {
+      "concept": "c",
+      "theme": "dark",
+      "file": "artifacts/interactive-3d/renderer/c-dark-neutral.png"
+    }
+  ],
+  "errors": [],
+  "scope": "Actual native WebGL in repository Chromium, real CDP touch/pinch and context loss; synthetic completed-set scenarios. CPU submission times exclude full GPU duration. This renderer proof of concept uses the pinned CC BY-SA 4.0 anatomical GLB; it is not production-integrated or physical iPhone/Android certification. Offline interaction tested after load; offline reload is the gallery worker responsibility."
+}

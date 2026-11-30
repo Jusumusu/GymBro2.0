@@ -1,0 +1,47 @@
+# Model source, rights and anatomical limits
+
+The primary review model is a real, locally bundled anatomical GLB, not the earlier procedural study. Its source is [Fit Mit With — anatomy atlas](https://github.com/slfresh/fitmitwith-anatomy-atlas), pinned at [commit `4120ee68b6604b8f2f69105d6de6166fad4734c4`](https://github.com/slfresh/fitmitwith-anatomy-atlas/tree/4120ee68b6604b8f2f69105d6de6166fad4734c4). The copied file is [`models/full-body-male-mobile.glb`](https://github.com/slfresh/fitmitwith-anatomy-atlas/blob/4120ee68b6604b8f2f69105d6de6166fad4734c4/models/full-body-male-mobile.glb), renamed here to [`assets/anatomy-male.glb`](assets/anatomy-male.glb). It is 2,545,068 bytes, contains 128,917 source triangles across 221 separately addressable meshes, and has SHA-256 `d80bebc4045069b660ca8e7afe599d76d15ccc7d96410b3727c600ef01d24e54`.
+
+The asset and adaptations of its anatomy geometry are distributed under **[Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/)**. That license permits modification and redistribution, including commercial use, with attribution, a notice of changes and the same license for adapted material. The full license, warranty disclaimer and upstream notices are included in [`assets/CC-BY-SA-4.0.txt`](assets/CC-BY-SA-4.0.txt), [`assets/UPSTREAM_ATTRIBUTION.txt`](assets/UPSTREAM_ATTRIBUTION.txt) and [`assets/Z-Anatomy-LICENSE.txt`](assets/Z-Anatomy-LICENSE.txt). No model service, paid infrastructure, runtime CDN or external asset request is needed.
+
+## Required credits and provenance
+
+Retain these credits when sharing the anatomy asset or derived anatomy views:
+
+- **“Z-Anatomy - The libre 3D atlas of anatomy - CC-BY-SA 4.0”** — <https://github.com/Z-Anatomy/Models-of-human-anatomy>. Authors include Kousaku Okubo (original BodyParts3D model), Gauthier Kervyn (design, 3D, anatomy), Marcin Zielinski (Blender add-on) and the contributors named in the included upstream license notice.
+- **“BodyParts3D - The Database Center for Life Science - CC-BY-SA 2.1 Japan”** — <https://creativecommons.org/licenses/by-sa/2.1/jp/>. This is the credit/license chain stated by Z-Anatomy.
+- **“BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International”** — <https://dbarchive.biosciencedbc.jp/en/bodyparts3d/download.html>. This additional current credit is retained as supplied by the adaptation's author.
+- **Fit Mit With anatomy atlas adaptation, CC BY-SA 4.0** — <https://github.com/slfresh/fitmitwith-anatomy-atlas>.
+- **Gym Bro presentation adaptation:** normalized scale/height, generated illustrative fiber UVs, canonical training-group mapping, selectively exposed layers and anterior rectus-sheath omission, as described below. Adapted anatomy geometry remains CC BY-SA 4.0; other Gym Bro application files retain their existing licenses.
+
+The pinned upstream [`ATTRIBUTION.txt`](https://github.com/slfresh/fitmitwith-anatomy-atlas/blob/4120ee68b6604b8f2f69105d6de6166fad4734c4/ATTRIBUTION.txt) records a Z-Anatomy source archive SHA-256 of `E029688545627BD0214B269E1063143ABB580AAD72B2C2445D6D8A9A0D9DA736`. Its Blender export [`build_full_body.py`](https://github.com/slfresh/fitmitwith-anatomy-atlas/blob/4120ee68b6604b8f2f69105d6de6166fad4734c4/scripts/build_full_body.py), plus the referenced [`build_assets.py`](https://github.com/slfresh/fitmitwith-anatomy-atlas/blob/4120ee68b6604b8f2f69105d6de6166fad4734c4/scripts/build_assets.py), select named skeletal muscles and only the source's **Muscular system** and **Skeletal system** collections. They apply source world transforms, decimate/validate the meshes, smooth normals, preserve semantic node extras and convert Blender Z-up to glTF Y-up. Original textures, definitions and source scene scripts are absent from the GLB. The local GLB is byte-identical to that published male export.
+
+The upstream notice explicitly excludes the separately licensed **brain, cranial nerves, inner ear and kidney**. These are not selected by those export scripts. The normal anatomical head is retained: cranial/mandibular skeletal context and named facial/masticatory/neck muscles (including frontalis, temporalis, masseter, orbicularis and platysma), derived from the same permitted muscular/skeletal collections. It is not the separately licensed brain or inner-ear asset. The export also excludes ear ossicles and nonstructural sinus/ethmoid-cell objects. A licensing exclusion in a different investigated model is not applied to this independently sourced head. This review inspected the pinned notices, selection scripts, exported metadata and identical file hashes; it did not independently rebuild the original Blender archive.
+
+## Geometry and presentation changes
+
+`decodeAnatomyGLB()` strictly decodes the pinned, texture-free, uncompressed glTF 2.0 layout. `buildAnatomyModel({concept:'a'|'b'|'c'})` asynchronously verifies and loads the local file, normalizes its full-body height to 1.907 renderer units and returns independent semantic mesh records. Coordinates are Y-up, anterior +Z and anatomical left +X. Genuine side-view thickness, fingers, feet and the cranial skeleton come from the actual exported anatomy.
+
+The source external/internal oblique and transversus meshes contain broad anterior aponeurotic sheets over the rectus abdominis. In the review presentations, an **illustrative anterior-sheath dissection** clips only medial anterior faces within the frontal footprint of the actual underlying rectus mesh. The opening follows that mesh's sampled boundary with a small overlap margin. This exposes the existing rectus geometry while retaining lateral oblique muscle bellies, posterior surfaces and the central connective structures. The rectus is neither moved nor replaced, and the pinned GLB and raw decoded source arrays remain unchanged. The resulting sheets are intentionally open dissection surfaces; they are not claimed to be closed anatomical solids.
+
+- **A, Medical:** all 221 named meshes and layers; approximately 126,922 presentation triangles; a red muscle material with illustrative directional fibers and neutral supporting structures.
+- **B, Athletic:** 189 meshes, approximately 121,328 triangles; unsupported deep context layers omitted, with supported canonical muscle layers retained and a satin material.
+- **C, Sculpted:** 165 meshes, approximately 113,413 triangles; superficial surfaces plus retained spinal erectors, using restrained smooth shading. Deep layers omitted here remain available in A/B. All fourteen canonical groups remain in every concept.
+
+These are layer/material presentations of the same licensed human anatomy. C is not a separately authored human, and shader fiber lines are illustrative material detail rather than scanned muscle fibers. The supplied screenshot guided exposed-muscle clarity and presentation; its pixels and depicted proprietary asset were not copied.
+
+## Training semantics and limits
+
+The app's fourteen existing canonical categories remain unchanged. Explicit anatomical-key membership maps pectoralis-major divisions to Chest; deltoid heads to Shoulders; trapezius, latissimus, rhomboids and teres major to Back; brachialis/biceps to Biceps; quadriceps to Quads; the existing adductor/hamstring/gluteal groups to their respective categories; gastrocnemius/soleus to Calves; abdominal-wall groups to Core/Obliques; and named forearm/spinal-extensor structures to Forearms/Spinal erectors.
+
+A detailed anatomical label does **not** establish an independently recorded historical total or exact activation for that muscle head. These are broad training-category memberships. Unsupported cuff, neck, serratus, hip-flexor/rotator, tibialis, plantaris, pectoralis-minor, levator-scapulae and other context structures have `muscle:null`; they receive no invented workload. Context head/hand/foot muscles, bone and connective tissue are likewise outside the training categories. The model module does not edit exercise metadata, contribution weights, histories, IDs, storage or journal data.
+
+The upstream model has not been reviewed by an anatomy specialist. Mesh decimation, layer omissions, illustrative dissection, synthesized material fibers, individual variation and the broad canonical groups limit its use. It is an anatomical fitness visualization, not a clinical atlas, diagnostic tool, physiological activation measurement or validated representation of every origin/insertion. Only the licensed male export is included; no female anatomy is claimed.
+
+## Original fallback
+
+[`procedural-model.js`](procedural-model.js) is the separate, original Gym Bro procedural study. Its source and generated geometry are dedicated to the public domain under **[CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)**. It contains no copied atlas geometry. The renderer may offer it only as an explicitly labelled simplified fallback. This CC0 dedication does not apply to the licensed GLB or its derived anatomy views.
+
+## Verification
+
+`tests/interactive-3d-model.test.mjs` verifies the pinned hash, finite indexed geometry/normals, three-dimensional thickness, fourteen-category semantics, expected orientation/proportions, layer differences, the rectus-sheath adaptation and rejection of malformed GLB data. Renderer/browser tests separately exercise real rotation, selection and resource lifecycle. These are internal geometry and behavior checks, not medical validation or a claim of physical-device performance.

@@ -1,0 +1,6813 @@
+{
+  "release": {
+    "version": "0.10.0",
+    "build": "712d4f21afad"
+  },
+  "checks": [
+    "chromium: shared glass, aligned selection and all seven labels fit 28 theme/layout cases without clipping or scrolling, including enlarged text",
+    "chromium: native touch moves the light, compresses only the glass surface and slides the selection through both rows across an app redraw without journal writes",
+    "chromium: all seven routes and native keyboard order retain one selected section, accurate pill alignment and the complete saved draft",
+    "chromium: Reduced Motion disables press/selection animation and Reduced Transparency uses a solid readable surface",
+    "chromium: main and exercise selection positions remain independent when leaving Gains; existing workout glass and saved data are intact",
+    "chromium: the new glass navigation and complete synthetic journal reload offline without browser errors",
+    "ios-css: shared glass, aligned selection and all seven labels fit 28 theme/layout cases without clipping or scrolling, including enlarged text",
+    "ios-css: native touch moves the light, compresses only the glass surface and slides the selection through both rows across an app redraw without journal writes",
+    "ios-css: all seven routes and native keyboard order retain one selected section, accurate pill alignment and the complete saved draft",
+    "ios-css: Reduced Motion disables press/selection animation and Reduced Transparency uses a solid readable surface",
+    "ios-css: main and exercise selection positions remain independent when leaving Gains; existing workout glass and saved data are intact",
+    "ios-css: the new glass navigation and complete synthetic journal reload offline without browser errors"
+  ],
+  "layouts": [
+    {
+      "mode": "lens",
+      "theme": "light",
+      "width": 320,
+      "fontScale": 1,
+      "viewport": 320,
+      "nav": {
+        "x": 16,
+        "y": 126,
+        "right": 304,
+        "width": 288,
+        "height": 102,
+        "scrollWidth": 287,
+        "clientWidth": 286,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 16,
+        "y": 126,
+        "right": 304,
+        "width": 288,
+        "height": 102,
+        "filter": "url(\"http://127.0.0.1:5542/preview/#gymbro-glass-4\") blur(4px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.1)"
+      },
+      "pill": {
+        "x": 22,
+        "y": 132,
+        "right": 88,
+        "width": 66,
+        "height": 44
+      },
+      "active": {
+        "x": 22,
+        "y": 132,
+        "right": 88,
+        "width": 66,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 22,
+          "y": 132,
+          "right": 88,
+          "width": 66,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 92,
+          "y": 132,
+          "right": 158,
+          "width": 66,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 162,
+          "y": 132,
+          "right": 228,
+          "width": 66,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 232,
+          "y": 132,
+          "right": 298,
+          "width": 66,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 22,
+          "y": 178,
+          "right": 111.328125,
+          "width": 89.328125,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 89,
+          "clientWidth": 89
+        },
+        {
+          "x": 115.328125,
+          "y": 178,
+          "right": 204.65625,
+          "width": 89.328125,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 89,
+          "clientWidth": 89
+        },
+        {
+          "x": 208.65625,
+          "y": 178,
+          "right": 298,
+          "width": 89.34375,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 89,
+          "clientWidth": 89
+        }
+      ]
+    },
+    {
+      "mode": "lens",
+      "theme": "light",
+      "width": 360,
+      "fontScale": 1,
+      "viewport": 360,
+      "nav": {
+        "x": 22,
+        "y": 126,
+        "right": 338,
+        "width": 316,
+        "height": 102,
+        "scrollWidth": 315,
+        "clientWidth": 314,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 22,
+        "y": 126,
+        "right": 338,
+        "width": 316,
+        "height": 102,
+        "filter": "url(\"http://127.0.0.1:5542/preview/#gymbro-glass-6\") blur(4px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.1)"
+      },
+      "pill": {
+        "x": 28,
+        "y": 132,
+        "right": 101,
+        "width": 73,
+        "height": 44
+      },
+      "active": {
+        "x": 28,
+        "y": 132,
+        "right": 101,
+        "width": 73,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 28,
+          "y": 132,
+          "right": 101,
+          "width": 73,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 73,
+          "clientWidth": 73
+        },
+        {
+          "x": 105,
+          "y": 132,
+          "right": 178,
+          "width": 73,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 73,
+          "clientWidth": 73
+        },
+        {
+          "x": 182,
+          "y": 132,
+          "right": 254.984375,
+          "width": 72.984375,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 73,
+          "clientWidth": 73
+        },
+        {
+          "x": 258.984375,
+          "y": 132,
+          "right": 332,
+          "width": 73.015625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 73,
+          "clientWidth": 73
+        },
+        {
+          "x": 28,
+          "y": 178,
+          "right": 126.65625,
+          "width": 98.65625,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 99,
+          "clientWidth": 99
+        },
+        {
+          "x": 130.65625,
+          "y": 178,
+          "right": 229.328125,
+          "width": 98.671875,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 99,
+          "clientWidth": 99
+        },
+        {
+          "x": 233.328125,
+          "y": 178,
+          "right": 332,
+          "width": 98.671875,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 99,
+          "clientWidth": 99
+        }
+      ]
+    },
+    {
+      "mode": "lens",
+      "theme": "light",
+      "width": 375,
+      "fontScale": 1,
+      "viewport": 375,
+      "nav": {
+        "x": 22,
+        "y": 126,
+        "right": 353,
+        "width": 331,
+        "height": 102,
+        "scrollWidth": 330,
+        "clientWidth": 329,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 22,
+        "y": 126,
+        "right": 353,
+        "width": 331,
+        "height": 102,
+        "filter": "url(\"http://127.0.0.1:5542/preview/#gymbro-glass-8\") blur(4px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.1)"
+      },
+      "pill": {
+        "x": 28,
+        "y": 132,
+        "right": 104.75,
+        "width": 76.75,
+        "height": 44
+      },
+      "active": {
+        "x": 28,
+        "y": 132,
+        "right": 104.75,
+        "width": 76.75,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 28,
+          "y": 132,
+          "right": 104.75,
+          "width": 76.75,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 77,
+          "clientWidth": 77
+        },
+        {
+          "x": 108.75,
+          "y": 132,
+          "right": 185.5,
+          "width": 76.75,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 77,
+          "clientWidth": 77
+        },
+        {
+          "x": 189.5,
+          "y": 132,
+          "right": 266.234375,
+          "width": 76.734375,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 77,
+          "clientWidth": 77
+        },
+        {
+          "x": 270.234375,
+          "y": 132,
+          "right": 347,
+          "width": 76.765625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 77,
+          "clientWidth": 77
+        },
+        {
+          "x": 28,
+          "y": 178,
+          "right": 131.65625,
+          "width": 103.65625,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 104,
+          "clientWidth": 104
+        },
+        {
+          "x": 135.65625,
+          "y": 178,
+          "right": 239.328125,
+          "width": 103.671875,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 104,
+          "clientWidth": 104
+        },
+        {
+          "x": 243.328125,
+          "y": 178,
+          "right": 347,
+          "width": 103.671875,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 104,
+          "clientWidth": 104
+        }
+      ]
+    },
+    {
+      "mode": "lens",
+      "theme": "light",
+      "width": 390,
+      "fontScale": 1,
+      "viewport": 390,
+      "nav": {
+        "x": 22,
+        "y": 126,
+        "right": 368,
+        "width": 346,
+        "height": 102,
+        "scrollWidth": 345,
+        "clientWidth": 344,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 22,
+        "y": 126,
+        "right": 368,
+        "width": 346,
+        "height": 102,
+        "filter": "url(\"http://127.0.0.1:5542/preview/#gymbro-glass-3\") blur(4px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.1)"
+      },
+      "pill": {
+        "x": 28,
+        "y": 132,
+        "right": 108.5,
+        "width": 80.5,
+        "height": 44
+      },
+      "active": {
+        "x": 28,
+        "y": 132,
+        "right": 108.5,
+        "width": 80.5,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 28,
+          "y": 132,
+          "right": 108.5,
+          "width": 80.5,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 81,
+          "clientWidth": 81
+        },
+        {
+          "x": 112.5,
+          "y": 132,
+          "right": 193,
+          "width": 80.5,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 81,
+          "clientWidth": 81
+        },
+        {
+          "x": 197,
+          "y": 132,
+          "right": 277.484375,
+          "width": 80.484375,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 80,
+          "clientWidth": 80
+        },
+        {
+          "x": 281.484375,
+          "y": 132,
+          "right": 362,
+          "width": 80.515625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 81,
+          "clientWidth": 81
+        },
+        {
+          "x": 28,
+          "y": 178,
+          "right": 136.65625,
+          "width": 108.65625,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 109,
+          "clientWidth": 109
+        },
+        {
+          "x": 140.65625,
+          "y": 178,
+          "right": 249.328125,
+          "width": 108.671875,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 109,
+          "clientWidth": 109
+        },
+        {
+          "x": 253.328125,
+          "y": 178,
+          "right": 362,
+          "width": 108.671875,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 109,
+          "clientWidth": 109
+        }
+      ]
+    },
+    {
+      "mode": "lens",
+      "theme": "light",
+      "width": 414,
+      "fontScale": 1,
+      "viewport": 414,
+      "nav": {
+        "x": 22,
+        "y": 126,
+        "right": 392,
+        "width": 370,
+        "height": 102,
+        "scrollWidth": 369,
+        "clientWidth": 368,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 22,
+        "y": 126,
+        "right": 392,
+        "width": 370,
+        "height": 102,
+        "filter": "url(\"http://127.0.0.1:5542/preview/#gymbro-glass-10\") blur(4px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.1)"
+      },
+      "pill": {
+        "x": 28,
+        "y": 132,
+        "right": 114.5,
+        "width": 86.5,
+        "height": 44
+      },
+      "active": {
+        "x": 28,
+        "y": 132,
+        "right": 114.5,
+        "width": 86.5,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 28,
+          "y": 132,
+          "right": 114.5,
+          "width": 86.5,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 87,
+          "clientWidth": 87
+        },
+        {
+          "x": 118.5,
+          "y": 132,
+          "right": 205,
+          "width": 86.5,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 87,
+          "clientWidth": 87
+        },
+        {
+          "x": 209,
+          "y": 132,
+          "right": 295.484375,
+          "width": 86.484375,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 86,
+          "clientWidth": 86
+        },
+        {
+          "x": 299.484375,
+          "y": 132,
+          "right": 386,
+          "width": 86.515625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 87,
+          "clientWidth": 87
+        },
+        {
+          "x": 28,
+          "y": 178,
+          "right": 144.65625,
+          "width": 116.65625,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 117,
+          "clientWidth": 117
+        },
+        {
+          "x": 148.65625,
+          "y": 178,
+          "right": 265.328125,
+          "width": 116.671875,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 117,
+          "clientWidth": 117
+        },
+        {
+          "x": 269.328125,
+          "y": 178,
+          "right": 386,
+          "width": 116.671875,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 117,
+          "clientWidth": 117
+        }
+      ]
+    },
+    {
+      "mode": "lens",
+      "theme": "light",
+      "width": 430,
+      "fontScale": 1,
+      "viewport": 430,
+      "nav": {
+        "x": 22,
+        "y": 126,
+        "right": 408,
+        "width": 386,
+        "height": 102,
+        "scrollWidth": 385,
+        "clientWidth": 384,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 22,
+        "y": 126,
+        "right": 408,
+        "width": 386,
+        "height": 102,
+        "filter": "url(\"http://127.0.0.1:5542/preview/#gymbro-glass-12\") blur(4px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.1)"
+      },
+      "pill": {
+        "x": 28,
+        "y": 132,
+        "right": 118.5,
+        "width": 90.5,
+        "height": 44
+      },
+      "active": {
+        "x": 28,
+        "y": 132,
+        "right": 118.5,
+        "width": 90.5,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 28,
+          "y": 132,
+          "right": 118.5,
+          "width": 90.5,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 91,
+          "clientWidth": 91
+        },
+        {
+          "x": 122.5,
+          "y": 132,
+          "right": 213,
+          "width": 90.5,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 91,
+          "clientWidth": 91
+        },
+        {
+          "x": 217,
+          "y": 132,
+          "right": 307.5,
+          "width": 90.5,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 91,
+          "clientWidth": 91
+        },
+        {
+          "x": 311.5,
+          "y": 132,
+          "right": 402,
+          "width": 90.5,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 91,
+          "clientWidth": 91
+        },
+        {
+          "x": 28,
+          "y": 178,
+          "right": 150,
+          "width": 122,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 122,
+          "clientWidth": 122
+        },
+        {
+          "x": 154,
+          "y": 178,
+          "right": 276,
+          "width": 122,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 122,
+          "clientWidth": 122
+        },
+        {
+          "x": 280,
+          "y": 178,
+          "right": 402,
+          "width": 122,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 122,
+          "clientWidth": 122
+        }
+      ]
+    },
+    {
+      "mode": "lens",
+      "theme": "light",
+      "width": 650,
+      "fontScale": 1,
+      "viewport": 650,
+      "nav": {
+        "x": 22,
+        "y": 126,
+        "right": 628,
+        "width": 606,
+        "height": 102,
+        "scrollWidth": 605,
+        "clientWidth": 604,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 22,
+        "y": 126,
+        "right": 628,
+        "width": 606,
+        "height": 102,
+        "filter": "url(\"http://127.0.0.1:5542/preview/#gymbro-glass-14\") blur(4px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.1)"
+      },
+      "pill": {
+        "x": 28,
+        "y": 132,
+        "right": 173.5,
+        "width": 145.5,
+        "height": 44
+      },
+      "active": {
+        "x": 28,
+        "y": 132,
+        "right": 173.5,
+        "width": 145.5,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 28,
+          "y": 132,
+          "right": 173.5,
+          "width": 145.5,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 146,
+          "clientWidth": 146
+        },
+        {
+          "x": 177.5,
+          "y": 132,
+          "right": 323,
+          "width": 145.5,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 146,
+          "clientWidth": 146
+        },
+        {
+          "x": 327,
+          "y": 132,
+          "right": 472.484375,
+          "width": 145.484375,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 145,
+          "clientWidth": 145
+        },
+        {
+          "x": 476.484375,
+          "y": 132,
+          "right": 622,
+          "width": 145.515625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 146,
+          "clientWidth": 146
+        },
+        {
+          "x": 28,
+          "y": 178,
+          "right": 223.328125,
+          "width": 195.328125,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 195,
+          "clientWidth": 195
+        },
+        {
+          "x": 227.328125,
+          "y": 178,
+          "right": 422.65625,
+          "width": 195.328125,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 195,
+          "clientWidth": 195
+        },
+        {
+          "x": 426.65625,
+          "y": 178,
+          "right": 622,
+          "width": 195.34375,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 195,
+          "clientWidth": 195
+        }
+      ]
+    },
+    {
+      "mode": "lens",
+      "theme": "light",
+      "width": 651,
+      "fontScale": 1,
+      "viewport": 651,
+      "nav": {
+        "x": 198,
+        "y": 138,
+        "right": 619,
+        "width": 421,
+        "height": 62.375,
+        "scrollWidth": 420,
+        "clientWidth": 419,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 198,
+        "y": 138,
+        "right": 619,
+        "width": 421,
+        "height": 62.375,
+        "filter": "url(\"http://127.0.0.1:5542/preview/#gymbro-glass-17\") blur(4px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.1)"
+      },
+      "pill": {
+        "x": 204,
+        "y": 144,
+        "right": 259,
+        "width": 55,
+        "height": 50.375
+      },
+      "active": {
+        "x": 204,
+        "y": 144,
+        "right": 259,
+        "width": 55,
+        "height": 50.375
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 204,
+          "y": 144,
+          "right": 259,
+          "width": 55,
+          "height": 50.375,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 55,
+          "clientWidth": 55
+        },
+        {
+          "x": 263,
+          "y": 144,
+          "right": 318,
+          "width": 55,
+          "height": 50.375,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 55,
+          "clientWidth": 55
+        },
+        {
+          "x": 322,
+          "y": 144,
+          "right": 377,
+          "width": 55,
+          "height": 50.375,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 55,
+          "clientWidth": 55
+        },
+        {
+          "x": 381,
+          "y": 144,
+          "right": 436,
+          "width": 55,
+          "height": 50.375,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 55,
+          "clientWidth": 55
+        },
+        {
+          "x": 440,
+          "y": 144,
+          "right": 495,
+          "width": 55,
+          "height": 50.375,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 55,
+          "clientWidth": 55
+        },
+        {
+          "x": 499,
+          "y": 144,
+          "right": 554,
+          "width": 55,
+          "height": 50.375,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 55,
+          "clientWidth": 55
+        },
+        {
+          "x": 558,
+          "y": 144,
+          "right": 613,
+          "width": 55,
+          "height": 50.375,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 55,
+          "clientWidth": 55
+        }
+      ]
+    },
+    {
+      "mode": "lens",
+      "theme": "light",
+      "width": 768,
+      "fontScale": 1,
+      "viewport": 768,
+      "nav": {
+        "x": 198,
+        "y": 138,
+        "right": 721,
+        "width": 523,
+        "height": 62.375,
+        "scrollWidth": 522,
+        "clientWidth": 521,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 198,
+        "y": 138,
+        "right": 721,
+        "width": 523,
+        "height": 62.375,
+        "filter": "url(\"http://127.0.0.1:5542/preview/#gymbro-glass-18\") blur(4px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.1)"
+      },
+      "pill": {
+        "x": 204,
+        "y": 144,
+        "right": 273.5625,
+        "width": 69.5625,
+        "height": 50.375
+      },
+      "active": {
+        "x": 204,
+        "y": 144,
+        "right": 273.5625,
+        "width": 69.5625,
+        "height": 50.375
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 204,
+          "y": 144,
+          "right": 273.5625,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 277.5625,
+          "y": 144,
+          "right": 347.140625,
+          "width": 69.578125,
+          "height": 50.375,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 351.140625,
+          "y": 144,
+          "right": 420.703125,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 424.703125,
+          "y": 144,
+          "right": 494.28125,
+          "width": 69.578125,
+          "height": 50.375,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 498.28125,
+          "y": 144,
+          "right": 567.84375,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 571.84375,
+          "y": 144,
+          "right": 641.421875,
+          "width": 69.578125,
+          "height": 50.375,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 645.421875,
+          "y": 144,
+          "right": 714.984375,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        }
+      ]
+    },
+    {
+      "mode": "lens",
+      "theme": "light",
+      "width": 1024,
+      "fontScale": 1,
+      "viewport": 1024,
+      "nav": {
+        "x": 198,
+        "y": 138,
+        "right": 977,
+        "width": 779,
+        "height": 56,
+        "scrollWidth": 778,
+        "clientWidth": 777,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 198,
+        "y": 138,
+        "right": 977,
+        "width": 779,
+        "height": 56,
+        "filter": "url(\"http://127.0.0.1:5542/preview/#gymbro-glass-19\") blur(4px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.1)"
+      },
+      "pill": {
+        "x": 204,
+        "y": 144,
+        "right": 310.140625,
+        "width": 106.140625,
+        "height": 44
+      },
+      "active": {
+        "x": 204,
+        "y": 144,
+        "right": 310.140625,
+        "width": 106.140625,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 204,
+          "y": 144,
+          "right": 310.140625,
+          "width": 106.140625,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 106,
+          "clientWidth": 106
+        },
+        {
+          "x": 314.140625,
+          "y": 144,
+          "right": 420.28125,
+          "width": 106.140625,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 106,
+          "clientWidth": 106
+        },
+        {
+          "x": 424.28125,
+          "y": 144,
+          "right": 530.421875,
+          "width": 106.140625,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 106,
+          "clientWidth": 106
+        },
+        {
+          "x": 534.421875,
+          "y": 144,
+          "right": 640.5625,
+          "width": 106.140625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 106,
+          "clientWidth": 106
+        },
+        {
+          "x": 644.5625,
+          "y": 144,
+          "right": 750.703125,
+          "width": 106.140625,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 106,
+          "clientWidth": 106
+        },
+        {
+          "x": 754.703125,
+          "y": 144,
+          "right": 860.84375,
+          "width": 106.140625,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 106,
+          "clientWidth": 106
+        },
+        {
+          "x": 864.84375,
+          "y": 144,
+          "right": 971,
+          "width": 106.15625,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 106,
+          "clientWidth": 106
+        }
+      ]
+    },
+    {
+      "mode": "lens",
+      "theme": "light",
+      "width": 1440,
+      "fontScale": 1,
+      "viewport": 1440,
+      "nav": {
+        "x": 227.5,
+        "y": 138,
+        "right": 1363.5,
+        "width": 1136,
+        "height": 56,
+        "scrollWidth": 1135,
+        "clientWidth": 1134,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 227.5,
+        "y": 138,
+        "right": 1363.5,
+        "width": 1136,
+        "height": 56,
+        "filter": "url(\"http://127.0.0.1:5542/preview/#gymbro-glass-20\") blur(4px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.1)"
+      },
+      "pill": {
+        "x": 233.5,
+        "y": 144,
+        "right": 390.640625,
+        "width": 157.140625,
+        "height": 44
+      },
+      "active": {
+        "x": 233.5,
+        "y": 144,
+        "right": 390.640625,
+        "width": 157.140625,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 233.5,
+          "y": 144,
+          "right": 390.640625,
+          "width": 157.140625,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 157,
+          "clientWidth": 157
+        },
+        {
+          "x": 394.640625,
+          "y": 144,
+          "right": 551.78125,
+          "width": 157.140625,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 157,
+          "clientWidth": 157
+        },
+        {
+          "x": 555.78125,
+          "y": 144,
+          "right": 712.921875,
+          "width": 157.140625,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 157,
+          "clientWidth": 157
+        },
+        {
+          "x": 716.921875,
+          "y": 144,
+          "right": 874.0625,
+          "width": 157.140625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 157,
+          "clientWidth": 157
+        },
+        {
+          "x": 878.0625,
+          "y": 144,
+          "right": 1035.203125,
+          "width": 157.140625,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 157,
+          "clientWidth": 157
+        },
+        {
+          "x": 1039.203125,
+          "y": 144,
+          "right": 1196.34375,
+          "width": 157.140625,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 157,
+          "clientWidth": 157
+        },
+        {
+          "x": 1200.34375,
+          "y": 144,
+          "right": 1357.484375,
+          "width": 157.140625,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 157,
+          "clientWidth": 157
+        }
+      ]
+    },
+    {
+      "mode": "lens",
+      "theme": "light",
+      "width": 320,
+      "fontScale": 2,
+      "viewport": 320,
+      "nav": {
+        "x": 16,
+        "y": 126,
+        "right": 304,
+        "width": 288,
+        "height": 102,
+        "scrollWidth": 287,
+        "clientWidth": 286,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 16,
+        "y": 126,
+        "right": 304,
+        "width": 288,
+        "height": 102,
+        "filter": "url(\"http://127.0.0.1:5542/preview/#gymbro-glass-4\") blur(4px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.1)"
+      },
+      "pill": {
+        "x": 22,
+        "y": 132,
+        "right": 88,
+        "width": 66,
+        "height": 44
+      },
+      "active": {
+        "x": 22,
+        "y": 132,
+        "right": 88,
+        "width": 66,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 22,
+          "y": 132,
+          "right": 88,
+          "width": 66,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 92,
+          "y": 132,
+          "right": 158,
+          "width": 66,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 162,
+          "y": 132,
+          "right": 228,
+          "width": 66,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 232,
+          "y": 132,
+          "right": 298,
+          "width": 66,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 22,
+          "y": 178,
+          "right": 111.328125,
+          "width": 89.328125,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 89,
+          "clientWidth": 89
+        },
+        {
+          "x": 115.328125,
+          "y": 178,
+          "right": 204.65625,
+          "width": 89.328125,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 89,
+          "clientWidth": 89
+        },
+        {
+          "x": 208.65625,
+          "y": 178,
+          "right": 298,
+          "width": 89.34375,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 89,
+          "clientWidth": 89
+        }
+      ]
+    },
+    {
+      "mode": "lens",
+      "theme": "light",
+      "width": 390,
+      "fontScale": 2,
+      "viewport": 390,
+      "nav": {
+        "x": 22,
+        "y": 126,
+        "right": 368,
+        "width": 346,
+        "height": 102,
+        "scrollWidth": 345,
+        "clientWidth": 344,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 22,
+        "y": 126,
+        "right": 368,
+        "width": 346,
+        "height": 102,
+        "filter": "url(\"http://127.0.0.1:5542/preview/#gymbro-glass-3\") blur(4px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.1)"
+      },
+      "pill": {
+        "x": 28,
+        "y": 132,
+        "right": 108.5,
+        "width": 80.5,
+        "height": 44
+      },
+      "active": {
+        "x": 28,
+        "y": 132,
+        "right": 108.5,
+        "width": 80.5,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 28,
+          "y": 132,
+          "right": 108.5,
+          "width": 80.5,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 81,
+          "clientWidth": 81
+        },
+        {
+          "x": 112.5,
+          "y": 132,
+          "right": 193,
+          "width": 80.5,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 81,
+          "clientWidth": 81
+        },
+        {
+          "x": 197,
+          "y": 132,
+          "right": 277.484375,
+          "width": 80.484375,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 80,
+          "clientWidth": 80
+        },
+        {
+          "x": 281.484375,
+          "y": 132,
+          "right": 362,
+          "width": 80.515625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 81,
+          "clientWidth": 81
+        },
+        {
+          "x": 28,
+          "y": 178,
+          "right": 136.65625,
+          "width": 108.65625,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 109,
+          "clientWidth": 109
+        },
+        {
+          "x": 140.65625,
+          "y": 178,
+          "right": 249.328125,
+          "width": 108.671875,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 109,
+          "clientWidth": 109
+        },
+        {
+          "x": 253.328125,
+          "y": 178,
+          "right": 362,
+          "width": 108.671875,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 109,
+          "clientWidth": 109
+        }
+      ]
+    },
+    {
+      "mode": "lens",
+      "theme": "light",
+      "width": 768,
+      "fontScale": 2,
+      "viewport": 768,
+      "nav": {
+        "x": 198,
+        "y": 138,
+        "right": 721,
+        "width": 523,
+        "height": 62.375,
+        "scrollWidth": 522,
+        "clientWidth": 521,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 198,
+        "y": 138,
+        "right": 721,
+        "width": 523,
+        "height": 62.375,
+        "filter": "url(\"http://127.0.0.1:5542/preview/#gymbro-glass-18\") blur(4px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.1)"
+      },
+      "pill": {
+        "x": 204,
+        "y": 144,
+        "right": 273.5625,
+        "width": 69.5625,
+        "height": 50.375
+      },
+      "active": {
+        "x": 204,
+        "y": 144,
+        "right": 273.5625,
+        "width": 69.5625,
+        "height": 50.375
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 204,
+          "y": 144,
+          "right": 273.5625,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 277.5625,
+          "y": 144,
+          "right": 347.140625,
+          "width": 69.578125,
+          "height": 50.375,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 351.140625,
+          "y": 144,
+          "right": 420.703125,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 424.703125,
+          "y": 144,
+          "right": 494.28125,
+          "width": 69.578125,
+          "height": 50.375,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 498.28125,
+          "y": 144,
+          "right": 567.84375,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 571.84375,
+          "y": 144,
+          "right": 641.421875,
+          "width": 69.578125,
+          "height": 50.375,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 645.421875,
+          "y": 144,
+          "right": 714.984375,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        }
+      ]
+    },
+    {
+      "mode": "lens",
+      "theme": "dark",
+      "width": 320,
+      "fontScale": 1,
+      "viewport": 320,
+      "nav": {
+        "x": 16,
+        "y": 126,
+        "right": 304,
+        "width": 288,
+        "height": 102,
+        "scrollWidth": 287,
+        "clientWidth": 286,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 16,
+        "y": 126,
+        "right": 304,
+        "width": 288,
+        "height": 102,
+        "filter": "url(\"http://127.0.0.1:5542/preview/#gymbro-glass-4\") blur(5px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.14)"
+      },
+      "pill": {
+        "x": 22,
+        "y": 132,
+        "right": 88,
+        "width": 66,
+        "height": 44
+      },
+      "active": {
+        "x": 22,
+        "y": 132,
+        "right": 88,
+        "width": 66,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 22,
+          "y": 132,
+          "right": 88,
+          "width": 66,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 92,
+          "y": 132,
+          "right": 158,
+          "width": 66,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 162,
+          "y": 132,
+          "right": 228,
+          "width": 66,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 232,
+          "y": 132,
+          "right": 298,
+          "width": 66,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 22,
+          "y": 178,
+          "right": 111.328125,
+          "width": 89.328125,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 89,
+          "clientWidth": 89
+        },
+        {
+          "x": 115.328125,
+          "y": 178,
+          "right": 204.65625,
+          "width": 89.328125,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 89,
+          "clientWidth": 89
+        },
+        {
+          "x": 208.65625,
+          "y": 178,
+          "right": 298,
+          "width": 89.34375,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 89,
+          "clientWidth": 89
+        }
+      ]
+    },
+    {
+      "mode": "lens",
+      "theme": "dark",
+      "width": 360,
+      "fontScale": 1,
+      "viewport": 360,
+      "nav": {
+        "x": 22,
+        "y": 126,
+        "right": 338,
+        "width": 316,
+        "height": 102,
+        "scrollWidth": 315,
+        "clientWidth": 314,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 22,
+        "y": 126,
+        "right": 338,
+        "width": 316,
+        "height": 102,
+        "filter": "url(\"http://127.0.0.1:5542/preview/#gymbro-glass-6\") blur(5px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.14)"
+      },
+      "pill": {
+        "x": 28,
+        "y": 132,
+        "right": 101,
+        "width": 73,
+        "height": 44
+      },
+      "active": {
+        "x": 28,
+        "y": 132,
+        "right": 101,
+        "width": 73,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 28,
+          "y": 132,
+          "right": 101,
+          "width": 73,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 73,
+          "clientWidth": 73
+        },
+        {
+          "x": 105,
+          "y": 132,
+          "right": 178,
+          "width": 73,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 73,
+          "clientWidth": 73
+        },
+        {
+          "x": 182,
+          "y": 132,
+          "right": 254.984375,
+          "width": 72.984375,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 73,
+          "clientWidth": 73
+        },
+        {
+          "x": 258.984375,
+          "y": 132,
+          "right": 332,
+          "width": 73.015625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 73,
+          "clientWidth": 73
+        },
+        {
+          "x": 28,
+          "y": 178,
+          "right": 126.65625,
+          "width": 98.65625,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 99,
+          "clientWidth": 99
+        },
+        {
+          "x": 130.65625,
+          "y": 178,
+          "right": 229.328125,
+          "width": 98.671875,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 99,
+          "clientWidth": 99
+        },
+        {
+          "x": 233.328125,
+          "y": 178,
+          "right": 332,
+          "width": 98.671875,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 99,
+          "clientWidth": 99
+        }
+      ]
+    },
+    {
+      "mode": "lens",
+      "theme": "dark",
+      "width": 375,
+      "fontScale": 1,
+      "viewport": 375,
+      "nav": {
+        "x": 22,
+        "y": 126,
+        "right": 353,
+        "width": 331,
+        "height": 102,
+        "scrollWidth": 330,
+        "clientWidth": 329,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 22,
+        "y": 126,
+        "right": 353,
+        "width": 331,
+        "height": 102,
+        "filter": "url(\"http://127.0.0.1:5542/preview/#gymbro-glass-8\") blur(5px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.14)"
+      },
+      "pill": {
+        "x": 28,
+        "y": 132,
+        "right": 104.75,
+        "width": 76.75,
+        "height": 44
+      },
+      "active": {
+        "x": 28,
+        "y": 132,
+        "right": 104.75,
+        "width": 76.75,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 28,
+          "y": 132,
+          "right": 104.75,
+          "width": 76.75,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 77,
+          "clientWidth": 77
+        },
+        {
+          "x": 108.75,
+          "y": 132,
+          "right": 185.5,
+          "width": 76.75,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 77,
+          "clientWidth": 77
+        },
+        {
+          "x": 189.5,
+          "y": 132,
+          "right": 266.234375,
+          "width": 76.734375,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 77,
+          "clientWidth": 77
+        },
+        {
+          "x": 270.234375,
+          "y": 132,
+          "right": 347,
+          "width": 76.765625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 77,
+          "clientWidth": 77
+        },
+        {
+          "x": 28,
+          "y": 178,
+          "right": 131.65625,
+          "width": 103.65625,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 104,
+          "clientWidth": 104
+        },
+        {
+          "x": 135.65625,
+          "y": 178,
+          "right": 239.328125,
+          "width": 103.671875,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 104,
+          "clientWidth": 104
+        },
+        {
+          "x": 243.328125,
+          "y": 178,
+          "right": 347,
+          "width": 103.671875,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 104,
+          "clientWidth": 104
+        }
+      ]
+    },
+    {
+      "mode": "lens",
+      "theme": "dark",
+      "width": 390,
+      "fontScale": 1,
+      "viewport": 390,
+      "nav": {
+        "x": 22,
+        "y": 126,
+        "right": 368,
+        "width": 346,
+        "height": 102,
+        "scrollWidth": 345,
+        "clientWidth": 344,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 22,
+        "y": 126,
+        "right": 368,
+        "width": 346,
+        "height": 102,
+        "filter": "url(\"http://127.0.0.1:5542/preview/#gymbro-glass-3\") blur(5px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.14)"
+      },
+      "pill": {
+        "x": 28,
+        "y": 132,
+        "right": 108.5,
+        "width": 80.5,
+        "height": 44
+      },
+      "active": {
+        "x": 28,
+        "y": 132,
+        "right": 108.5,
+        "width": 80.5,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 28,
+          "y": 132,
+          "right": 108.5,
+          "width": 80.5,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 81,
+          "clientWidth": 81
+        },
+        {
+          "x": 112.5,
+          "y": 132,
+          "right": 193,
+          "width": 80.5,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 81,
+          "clientWidth": 81
+        },
+        {
+          "x": 197,
+          "y": 132,
+          "right": 277.484375,
+          "width": 80.484375,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 80,
+          "clientWidth": 80
+        },
+        {
+          "x": 281.484375,
+          "y": 132,
+          "right": 362,
+          "width": 80.515625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 81,
+          "clientWidth": 81
+        },
+        {
+          "x": 28,
+          "y": 178,
+          "right": 136.65625,
+          "width": 108.65625,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 109,
+          "clientWidth": 109
+        },
+        {
+          "x": 140.65625,
+          "y": 178,
+          "right": 249.328125,
+          "width": 108.671875,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 109,
+          "clientWidth": 109
+        },
+        {
+          "x": 253.328125,
+          "y": 178,
+          "right": 362,
+          "width": 108.671875,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 109,
+          "clientWidth": 109
+        }
+      ]
+    },
+    {
+      "mode": "lens",
+      "theme": "dark",
+      "width": 414,
+      "fontScale": 1,
+      "viewport": 414,
+      "nav": {
+        "x": 22,
+        "y": 126,
+        "right": 392,
+        "width": 370,
+        "height": 102,
+        "scrollWidth": 369,
+        "clientWidth": 368,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 22,
+        "y": 126,
+        "right": 392,
+        "width": 370,
+        "height": 102,
+        "filter": "url(\"http://127.0.0.1:5542/preview/#gymbro-glass-10\") blur(5px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.14)"
+      },
+      "pill": {
+        "x": 28,
+        "y": 132,
+        "right": 114.5,
+        "width": 86.5,
+        "height": 44
+      },
+      "active": {
+        "x": 28,
+        "y": 132,
+        "right": 114.5,
+        "width": 86.5,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 28,
+          "y": 132,
+          "right": 114.5,
+          "width": 86.5,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 87,
+          "clientWidth": 87
+        },
+        {
+          "x": 118.5,
+          "y": 132,
+          "right": 205,
+          "width": 86.5,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 87,
+          "clientWidth": 87
+        },
+        {
+          "x": 209,
+          "y": 132,
+          "right": 295.484375,
+          "width": 86.484375,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 86,
+          "clientWidth": 86
+        },
+        {
+          "x": 299.484375,
+          "y": 132,
+          "right": 386,
+          "width": 86.515625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 87,
+          "clientWidth": 87
+        },
+        {
+          "x": 28,
+          "y": 178,
+          "right": 144.65625,
+          "width": 116.65625,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 117,
+          "clientWidth": 117
+        },
+        {
+          "x": 148.65625,
+          "y": 178,
+          "right": 265.328125,
+          "width": 116.671875,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 117,
+          "clientWidth": 117
+        },
+        {
+          "x": 269.328125,
+          "y": 178,
+          "right": 386,
+          "width": 116.671875,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 117,
+          "clientWidth": 117
+        }
+      ]
+    },
+    {
+      "mode": "lens",
+      "theme": "dark",
+      "width": 430,
+      "fontScale": 1,
+      "viewport": 430,
+      "nav": {
+        "x": 22,
+        "y": 126,
+        "right": 408,
+        "width": 386,
+        "height": 102,
+        "scrollWidth": 385,
+        "clientWidth": 384,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 22,
+        "y": 126,
+        "right": 408,
+        "width": 386,
+        "height": 102,
+        "filter": "url(\"http://127.0.0.1:5542/preview/#gymbro-glass-12\") blur(5px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.14)"
+      },
+      "pill": {
+        "x": 28,
+        "y": 132,
+        "right": 118.5,
+        "width": 90.5,
+        "height": 44
+      },
+      "active": {
+        "x": 28,
+        "y": 132,
+        "right": 118.5,
+        "width": 90.5,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 28,
+          "y": 132,
+          "right": 118.5,
+          "width": 90.5,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 91,
+          "clientWidth": 91
+        },
+        {
+          "x": 122.5,
+          "y": 132,
+          "right": 213,
+          "width": 90.5,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 91,
+          "clientWidth": 91
+        },
+        {
+          "x": 217,
+          "y": 132,
+          "right": 307.5,
+          "width": 90.5,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 91,
+          "clientWidth": 91
+        },
+        {
+          "x": 311.5,
+          "y": 132,
+          "right": 402,
+          "width": 90.5,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 91,
+          "clientWidth": 91
+        },
+        {
+          "x": 28,
+          "y": 178,
+          "right": 150,
+          "width": 122,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 122,
+          "clientWidth": 122
+        },
+        {
+          "x": 154,
+          "y": 178,
+          "right": 276,
+          "width": 122,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 122,
+          "clientWidth": 122
+        },
+        {
+          "x": 280,
+          "y": 178,
+          "right": 402,
+          "width": 122,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 122,
+          "clientWidth": 122
+        }
+      ]
+    },
+    {
+      "mode": "lens",
+      "theme": "dark",
+      "width": 650,
+      "fontScale": 1,
+      "viewport": 650,
+      "nav": {
+        "x": 22,
+        "y": 126,
+        "right": 628,
+        "width": 606,
+        "height": 102,
+        "scrollWidth": 605,
+        "clientWidth": 604,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 22,
+        "y": 126,
+        "right": 628,
+        "width": 606,
+        "height": 102,
+        "filter": "url(\"http://127.0.0.1:5542/preview/#gymbro-glass-14\") blur(5px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.14)"
+      },
+      "pill": {
+        "x": 28,
+        "y": 132,
+        "right": 173.5,
+        "width": 145.5,
+        "height": 44
+      },
+      "active": {
+        "x": 28,
+        "y": 132,
+        "right": 173.5,
+        "width": 145.5,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 28,
+          "y": 132,
+          "right": 173.5,
+          "width": 145.5,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 146,
+          "clientWidth": 146
+        },
+        {
+          "x": 177.5,
+          "y": 132,
+          "right": 323,
+          "width": 145.5,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 146,
+          "clientWidth": 146
+        },
+        {
+          "x": 327,
+          "y": 132,
+          "right": 472.484375,
+          "width": 145.484375,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 145,
+          "clientWidth": 145
+        },
+        {
+          "x": 476.484375,
+          "y": 132,
+          "right": 622,
+          "width": 145.515625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 146,
+          "clientWidth": 146
+        },
+        {
+          "x": 28,
+          "y": 178,
+          "right": 223.328125,
+          "width": 195.328125,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 195,
+          "clientWidth": 195
+        },
+        {
+          "x": 227.328125,
+          "y": 178,
+          "right": 422.65625,
+          "width": 195.328125,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 195,
+          "clientWidth": 195
+        },
+        {
+          "x": 426.65625,
+          "y": 178,
+          "right": 622,
+          "width": 195.34375,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 195,
+          "clientWidth": 195
+        }
+      ]
+    },
+    {
+      "mode": "lens",
+      "theme": "dark",
+      "width": 651,
+      "fontScale": 1,
+      "viewport": 651,
+      "nav": {
+        "x": 198,
+        "y": 138,
+        "right": 619,
+        "width": 421,
+        "height": 62.375,
+        "scrollWidth": 420,
+        "clientWidth": 419,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 198,
+        "y": 138,
+        "right": 619,
+        "width": 421,
+        "height": 62.375,
+        "filter": "url(\"http://127.0.0.1:5542/preview/#gymbro-glass-17\") blur(5px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.14)"
+      },
+      "pill": {
+        "x": 204,
+        "y": 144,
+        "right": 259,
+        "width": 55,
+        "height": 50.375
+      },
+      "active": {
+        "x": 204,
+        "y": 144,
+        "right": 259,
+        "width": 55,
+        "height": 50.375
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 204,
+          "y": 144,
+          "right": 259,
+          "width": 55,
+          "height": 50.375,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 55,
+          "clientWidth": 55
+        },
+        {
+          "x": 263,
+          "y": 144,
+          "right": 318,
+          "width": 55,
+          "height": 50.375,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 55,
+          "clientWidth": 55
+        },
+        {
+          "x": 322,
+          "y": 144,
+          "right": 377,
+          "width": 55,
+          "height": 50.375,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 55,
+          "clientWidth": 55
+        },
+        {
+          "x": 381,
+          "y": 144,
+          "right": 436,
+          "width": 55,
+          "height": 50.375,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 55,
+          "clientWidth": 55
+        },
+        {
+          "x": 440,
+          "y": 144,
+          "right": 495,
+          "width": 55,
+          "height": 50.375,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 55,
+          "clientWidth": 55
+        },
+        {
+          "x": 499,
+          "y": 144,
+          "right": 554,
+          "width": 55,
+          "height": 50.375,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 55,
+          "clientWidth": 55
+        },
+        {
+          "x": 558,
+          "y": 144,
+          "right": 613,
+          "width": 55,
+          "height": 50.375,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 55,
+          "clientWidth": 55
+        }
+      ]
+    },
+    {
+      "mode": "lens",
+      "theme": "dark",
+      "width": 768,
+      "fontScale": 1,
+      "viewport": 768,
+      "nav": {
+        "x": 198,
+        "y": 138,
+        "right": 721,
+        "width": 523,
+        "height": 62.375,
+        "scrollWidth": 522,
+        "clientWidth": 521,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 198,
+        "y": 138,
+        "right": 721,
+        "width": 523,
+        "height": 62.375,
+        "filter": "url(\"http://127.0.0.1:5542/preview/#gymbro-glass-18\") blur(5px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.14)"
+      },
+      "pill": {
+        "x": 204,
+        "y": 144,
+        "right": 273.5625,
+        "width": 69.5625,
+        "height": 50.375
+      },
+      "active": {
+        "x": 204,
+        "y": 144,
+        "right": 273.5625,
+        "width": 69.5625,
+        "height": 50.375
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 204,
+          "y": 144,
+          "right": 273.5625,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 277.5625,
+          "y": 144,
+          "right": 347.140625,
+          "width": 69.578125,
+          "height": 50.375,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 351.140625,
+          "y": 144,
+          "right": 420.703125,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 424.703125,
+          "y": 144,
+          "right": 494.28125,
+          "width": 69.578125,
+          "height": 50.375,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 498.28125,
+          "y": 144,
+          "right": 567.84375,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 571.84375,
+          "y": 144,
+          "right": 641.421875,
+          "width": 69.578125,
+          "height": 50.375,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 645.421875,
+          "y": 144,
+          "right": 714.984375,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        }
+      ]
+    },
+    {
+      "mode": "lens",
+      "theme": "dark",
+      "width": 1024,
+      "fontScale": 1,
+      "viewport": 1024,
+      "nav": {
+        "x": 198,
+        "y": 138,
+        "right": 977,
+        "width": 779,
+        "height": 56,
+        "scrollWidth": 778,
+        "clientWidth": 777,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 198,
+        "y": 138,
+        "right": 977,
+        "width": 779,
+        "height": 56,
+        "filter": "url(\"http://127.0.0.1:5542/preview/#gymbro-glass-19\") blur(5px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.14)"
+      },
+      "pill": {
+        "x": 204,
+        "y": 144,
+        "right": 310.140625,
+        "width": 106.140625,
+        "height": 44
+      },
+      "active": {
+        "x": 204,
+        "y": 144,
+        "right": 310.140625,
+        "width": 106.140625,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 204,
+          "y": 144,
+          "right": 310.140625,
+          "width": 106.140625,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 106,
+          "clientWidth": 106
+        },
+        {
+          "x": 314.140625,
+          "y": 144,
+          "right": 420.28125,
+          "width": 106.140625,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 106,
+          "clientWidth": 106
+        },
+        {
+          "x": 424.28125,
+          "y": 144,
+          "right": 530.421875,
+          "width": 106.140625,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 106,
+          "clientWidth": 106
+        },
+        {
+          "x": 534.421875,
+          "y": 144,
+          "right": 640.5625,
+          "width": 106.140625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 106,
+          "clientWidth": 106
+        },
+        {
+          "x": 644.5625,
+          "y": 144,
+          "right": 750.703125,
+          "width": 106.140625,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 106,
+          "clientWidth": 106
+        },
+        {
+          "x": 754.703125,
+          "y": 144,
+          "right": 860.84375,
+          "width": 106.140625,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 106,
+          "clientWidth": 106
+        },
+        {
+          "x": 864.84375,
+          "y": 144,
+          "right": 971,
+          "width": 106.15625,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 106,
+          "clientWidth": 106
+        }
+      ]
+    },
+    {
+      "mode": "lens",
+      "theme": "dark",
+      "width": 1440,
+      "fontScale": 1,
+      "viewport": 1440,
+      "nav": {
+        "x": 227.5,
+        "y": 138,
+        "right": 1363.5,
+        "width": 1136,
+        "height": 56,
+        "scrollWidth": 1135,
+        "clientWidth": 1134,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 227.5,
+        "y": 138,
+        "right": 1363.5,
+        "width": 1136,
+        "height": 56,
+        "filter": "url(\"http://127.0.0.1:5542/preview/#gymbro-glass-20\") blur(5px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.14)"
+      },
+      "pill": {
+        "x": 233.5,
+        "y": 144,
+        "right": 390.640625,
+        "width": 157.140625,
+        "height": 44
+      },
+      "active": {
+        "x": 233.5,
+        "y": 144,
+        "right": 390.640625,
+        "width": 157.140625,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 233.5,
+          "y": 144,
+          "right": 390.640625,
+          "width": 157.140625,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 157,
+          "clientWidth": 157
+        },
+        {
+          "x": 394.640625,
+          "y": 144,
+          "right": 551.78125,
+          "width": 157.140625,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 157,
+          "clientWidth": 157
+        },
+        {
+          "x": 555.78125,
+          "y": 144,
+          "right": 712.921875,
+          "width": 157.140625,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 157,
+          "clientWidth": 157
+        },
+        {
+          "x": 716.921875,
+          "y": 144,
+          "right": 874.0625,
+          "width": 157.140625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 157,
+          "clientWidth": 157
+        },
+        {
+          "x": 878.0625,
+          "y": 144,
+          "right": 1035.203125,
+          "width": 157.140625,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 157,
+          "clientWidth": 157
+        },
+        {
+          "x": 1039.203125,
+          "y": 144,
+          "right": 1196.34375,
+          "width": 157.140625,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 157,
+          "clientWidth": 157
+        },
+        {
+          "x": 1200.34375,
+          "y": 144,
+          "right": 1357.484375,
+          "width": 157.140625,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 157,
+          "clientWidth": 157
+        }
+      ]
+    },
+    {
+      "mode": "lens",
+      "theme": "dark",
+      "width": 320,
+      "fontScale": 2,
+      "viewport": 320,
+      "nav": {
+        "x": 16,
+        "y": 126,
+        "right": 304,
+        "width": 288,
+        "height": 102,
+        "scrollWidth": 287,
+        "clientWidth": 286,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 16,
+        "y": 126,
+        "right": 304,
+        "width": 288,
+        "height": 102,
+        "filter": "url(\"http://127.0.0.1:5542/preview/#gymbro-glass-4\") blur(5px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.14)"
+      },
+      "pill": {
+        "x": 22,
+        "y": 132,
+        "right": 88,
+        "width": 66,
+        "height": 44
+      },
+      "active": {
+        "x": 22,
+        "y": 132,
+        "right": 88,
+        "width": 66,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 22,
+          "y": 132,
+          "right": 88,
+          "width": 66,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 92,
+          "y": 132,
+          "right": 158,
+          "width": 66,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 162,
+          "y": 132,
+          "right": 228,
+          "width": 66,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 232,
+          "y": 132,
+          "right": 298,
+          "width": 66,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 22,
+          "y": 178,
+          "right": 111.328125,
+          "width": 89.328125,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 89,
+          "clientWidth": 89
+        },
+        {
+          "x": 115.328125,
+          "y": 178,
+          "right": 204.65625,
+          "width": 89.328125,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 89,
+          "clientWidth": 89
+        },
+        {
+          "x": 208.65625,
+          "y": 178,
+          "right": 298,
+          "width": 89.34375,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 89,
+          "clientWidth": 89
+        }
+      ]
+    },
+    {
+      "mode": "lens",
+      "theme": "dark",
+      "width": 390,
+      "fontScale": 2,
+      "viewport": 390,
+      "nav": {
+        "x": 22,
+        "y": 126,
+        "right": 368,
+        "width": 346,
+        "height": 102,
+        "scrollWidth": 345,
+        "clientWidth": 344,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 22,
+        "y": 126,
+        "right": 368,
+        "width": 346,
+        "height": 102,
+        "filter": "url(\"http://127.0.0.1:5542/preview/#gymbro-glass-3\") blur(5px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.14)"
+      },
+      "pill": {
+        "x": 28,
+        "y": 132,
+        "right": 108.5,
+        "width": 80.5,
+        "height": 44
+      },
+      "active": {
+        "x": 28,
+        "y": 132,
+        "right": 108.5,
+        "width": 80.5,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 28,
+          "y": 132,
+          "right": 108.5,
+          "width": 80.5,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 81,
+          "clientWidth": 81
+        },
+        {
+          "x": 112.5,
+          "y": 132,
+          "right": 193,
+          "width": 80.5,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 81,
+          "clientWidth": 81
+        },
+        {
+          "x": 197,
+          "y": 132,
+          "right": 277.484375,
+          "width": 80.484375,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 80,
+          "clientWidth": 80
+        },
+        {
+          "x": 281.484375,
+          "y": 132,
+          "right": 362,
+          "width": 80.515625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 81,
+          "clientWidth": 81
+        },
+        {
+          "x": 28,
+          "y": 178,
+          "right": 136.65625,
+          "width": 108.65625,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 109,
+          "clientWidth": 109
+        },
+        {
+          "x": 140.65625,
+          "y": 178,
+          "right": 249.328125,
+          "width": 108.671875,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 109,
+          "clientWidth": 109
+        },
+        {
+          "x": 253.328125,
+          "y": 178,
+          "right": 362,
+          "width": 108.671875,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 109,
+          "clientWidth": 109
+        }
+      ]
+    },
+    {
+      "mode": "lens",
+      "theme": "dark",
+      "width": 768,
+      "fontScale": 2,
+      "viewport": 768,
+      "nav": {
+        "x": 198,
+        "y": 138,
+        "right": 721,
+        "width": 523,
+        "height": 62.375,
+        "scrollWidth": 522,
+        "clientWidth": 521,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 198,
+        "y": 138,
+        "right": 721,
+        "width": 523,
+        "height": 62.375,
+        "filter": "url(\"http://127.0.0.1:5542/preview/#gymbro-glass-18\") blur(5px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.14)"
+      },
+      "pill": {
+        "x": 204,
+        "y": 144,
+        "right": 273.5625,
+        "width": 69.5625,
+        "height": 50.375
+      },
+      "active": {
+        "x": 204,
+        "y": 144,
+        "right": 273.5625,
+        "width": 69.5625,
+        "height": 50.375
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 204,
+          "y": 144,
+          "right": 273.5625,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 277.5625,
+          "y": 144,
+          "right": 347.140625,
+          "width": 69.578125,
+          "height": 50.375,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 351.140625,
+          "y": 144,
+          "right": 420.703125,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 424.703125,
+          "y": 144,
+          "right": 494.28125,
+          "width": 69.578125,
+          "height": 50.375,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 498.28125,
+          "y": 144,
+          "right": 567.84375,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 571.84375,
+          "y": 144,
+          "right": 641.421875,
+          "width": 69.578125,
+          "height": 50.375,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 645.421875,
+          "y": 144,
+          "right": 714.984375,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        }
+      ]
+    },
+    {
+      "mode": "fluid-css",
+      "theme": "light",
+      "width": 320,
+      "fontScale": 1,
+      "viewport": 320,
+      "nav": {
+        "x": 16,
+        "y": 126,
+        "right": 304,
+        "width": 288,
+        "height": 102,
+        "scrollWidth": 287,
+        "clientWidth": 286,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 16,
+        "y": 126,
+        "right": 304,
+        "width": 288,
+        "height": 102,
+        "filter": "blur(4px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.1)"
+      },
+      "pill": {
+        "x": 22,
+        "y": 132,
+        "right": 88,
+        "width": 66,
+        "height": 44
+      },
+      "active": {
+        "x": 22,
+        "y": 132,
+        "right": 88,
+        "width": 66,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 22,
+          "y": 132,
+          "right": 88,
+          "width": 66,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 92,
+          "y": 132,
+          "right": 158,
+          "width": 66,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 162,
+          "y": 132,
+          "right": 228,
+          "width": 66,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 232,
+          "y": 132,
+          "right": 298,
+          "width": 66,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 22,
+          "y": 178,
+          "right": 111.328125,
+          "width": 89.328125,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 89,
+          "clientWidth": 89
+        },
+        {
+          "x": 115.328125,
+          "y": 178,
+          "right": 204.65625,
+          "width": 89.328125,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 89,
+          "clientWidth": 89
+        },
+        {
+          "x": 208.65625,
+          "y": 178,
+          "right": 298,
+          "width": 89.34375,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 89,
+          "clientWidth": 89
+        }
+      ]
+    },
+    {
+      "mode": "fluid-css",
+      "theme": "light",
+      "width": 360,
+      "fontScale": 1,
+      "viewport": 360,
+      "nav": {
+        "x": 22,
+        "y": 126,
+        "right": 338,
+        "width": 316,
+        "height": 102,
+        "scrollWidth": 315,
+        "clientWidth": 314,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 22,
+        "y": 126,
+        "right": 338,
+        "width": 316,
+        "height": 102,
+        "filter": "blur(4px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.1)"
+      },
+      "pill": {
+        "x": 28,
+        "y": 132,
+        "right": 101,
+        "width": 73,
+        "height": 44
+      },
+      "active": {
+        "x": 28,
+        "y": 132,
+        "right": 101,
+        "width": 73,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 28,
+          "y": 132,
+          "right": 101,
+          "width": 73,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 73,
+          "clientWidth": 73
+        },
+        {
+          "x": 105,
+          "y": 132,
+          "right": 178,
+          "width": 73,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 73,
+          "clientWidth": 73
+        },
+        {
+          "x": 182,
+          "y": 132,
+          "right": 254.984375,
+          "width": 72.984375,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 73,
+          "clientWidth": 73
+        },
+        {
+          "x": 258.984375,
+          "y": 132,
+          "right": 332,
+          "width": 73.015625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 73,
+          "clientWidth": 73
+        },
+        {
+          "x": 28,
+          "y": 178,
+          "right": 126.65625,
+          "width": 98.65625,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 99,
+          "clientWidth": 99
+        },
+        {
+          "x": 130.65625,
+          "y": 178,
+          "right": 229.328125,
+          "width": 98.671875,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 99,
+          "clientWidth": 99
+        },
+        {
+          "x": 233.328125,
+          "y": 178,
+          "right": 332,
+          "width": 98.671875,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 99,
+          "clientWidth": 99
+        }
+      ]
+    },
+    {
+      "mode": "fluid-css",
+      "theme": "light",
+      "width": 375,
+      "fontScale": 1,
+      "viewport": 375,
+      "nav": {
+        "x": 22,
+        "y": 126,
+        "right": 353,
+        "width": 331,
+        "height": 102,
+        "scrollWidth": 330,
+        "clientWidth": 329,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 22,
+        "y": 126,
+        "right": 353,
+        "width": 331,
+        "height": 102,
+        "filter": "blur(4px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.1)"
+      },
+      "pill": {
+        "x": 28,
+        "y": 132,
+        "right": 104.75,
+        "width": 76.75,
+        "height": 44
+      },
+      "active": {
+        "x": 28,
+        "y": 132,
+        "right": 104.75,
+        "width": 76.75,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 28,
+          "y": 132,
+          "right": 104.75,
+          "width": 76.75,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 77,
+          "clientWidth": 77
+        },
+        {
+          "x": 108.75,
+          "y": 132,
+          "right": 185.5,
+          "width": 76.75,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 77,
+          "clientWidth": 77
+        },
+        {
+          "x": 189.5,
+          "y": 132,
+          "right": 266.234375,
+          "width": 76.734375,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 77,
+          "clientWidth": 77
+        },
+        {
+          "x": 270.234375,
+          "y": 132,
+          "right": 347,
+          "width": 76.765625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 77,
+          "clientWidth": 77
+        },
+        {
+          "x": 28,
+          "y": 178,
+          "right": 131.65625,
+          "width": 103.65625,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 104,
+          "clientWidth": 104
+        },
+        {
+          "x": 135.65625,
+          "y": 178,
+          "right": 239.328125,
+          "width": 103.671875,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 104,
+          "clientWidth": 104
+        },
+        {
+          "x": 243.328125,
+          "y": 178,
+          "right": 347,
+          "width": 103.671875,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 104,
+          "clientWidth": 104
+        }
+      ]
+    },
+    {
+      "mode": "fluid-css",
+      "theme": "light",
+      "width": 390,
+      "fontScale": 1,
+      "viewport": 390,
+      "nav": {
+        "x": 22,
+        "y": 126,
+        "right": 368,
+        "width": 346,
+        "height": 102,
+        "scrollWidth": 345,
+        "clientWidth": 344,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 22,
+        "y": 126,
+        "right": 368,
+        "width": 346,
+        "height": 102,
+        "filter": "blur(4px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.1)"
+      },
+      "pill": {
+        "x": 28,
+        "y": 132,
+        "right": 108.5,
+        "width": 80.5,
+        "height": 44
+      },
+      "active": {
+        "x": 28,
+        "y": 132,
+        "right": 108.5,
+        "width": 80.5,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 28,
+          "y": 132,
+          "right": 108.5,
+          "width": 80.5,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 81,
+          "clientWidth": 81
+        },
+        {
+          "x": 112.5,
+          "y": 132,
+          "right": 193,
+          "width": 80.5,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 81,
+          "clientWidth": 81
+        },
+        {
+          "x": 197,
+          "y": 132,
+          "right": 277.484375,
+          "width": 80.484375,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 80,
+          "clientWidth": 80
+        },
+        {
+          "x": 281.484375,
+          "y": 132,
+          "right": 362,
+          "width": 80.515625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 81,
+          "clientWidth": 81
+        },
+        {
+          "x": 28,
+          "y": 178,
+          "right": 136.65625,
+          "width": 108.65625,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 109,
+          "clientWidth": 109
+        },
+        {
+          "x": 140.65625,
+          "y": 178,
+          "right": 249.328125,
+          "width": 108.671875,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 109,
+          "clientWidth": 109
+        },
+        {
+          "x": 253.328125,
+          "y": 178,
+          "right": 362,
+          "width": 108.671875,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 109,
+          "clientWidth": 109
+        }
+      ]
+    },
+    {
+      "mode": "fluid-css",
+      "theme": "light",
+      "width": 414,
+      "fontScale": 1,
+      "viewport": 414,
+      "nav": {
+        "x": 22,
+        "y": 126,
+        "right": 392,
+        "width": 370,
+        "height": 102,
+        "scrollWidth": 369,
+        "clientWidth": 368,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 22,
+        "y": 126,
+        "right": 392,
+        "width": 370,
+        "height": 102,
+        "filter": "blur(4px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.1)"
+      },
+      "pill": {
+        "x": 28,
+        "y": 132,
+        "right": 114.5,
+        "width": 86.5,
+        "height": 44
+      },
+      "active": {
+        "x": 28,
+        "y": 132,
+        "right": 114.5,
+        "width": 86.5,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 28,
+          "y": 132,
+          "right": 114.5,
+          "width": 86.5,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 87,
+          "clientWidth": 87
+        },
+        {
+          "x": 118.5,
+          "y": 132,
+          "right": 205,
+          "width": 86.5,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 87,
+          "clientWidth": 87
+        },
+        {
+          "x": 209,
+          "y": 132,
+          "right": 295.484375,
+          "width": 86.484375,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 86,
+          "clientWidth": 86
+        },
+        {
+          "x": 299.484375,
+          "y": 132,
+          "right": 386,
+          "width": 86.515625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 87,
+          "clientWidth": 87
+        },
+        {
+          "x": 28,
+          "y": 178,
+          "right": 144.65625,
+          "width": 116.65625,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 117,
+          "clientWidth": 117
+        },
+        {
+          "x": 148.65625,
+          "y": 178,
+          "right": 265.328125,
+          "width": 116.671875,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 117,
+          "clientWidth": 117
+        },
+        {
+          "x": 269.328125,
+          "y": 178,
+          "right": 386,
+          "width": 116.671875,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 117,
+          "clientWidth": 117
+        }
+      ]
+    },
+    {
+      "mode": "fluid-css",
+      "theme": "light",
+      "width": 430,
+      "fontScale": 1,
+      "viewport": 430,
+      "nav": {
+        "x": 22,
+        "y": 126,
+        "right": 408,
+        "width": 386,
+        "height": 102,
+        "scrollWidth": 385,
+        "clientWidth": 384,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 22,
+        "y": 126,
+        "right": 408,
+        "width": 386,
+        "height": 102,
+        "filter": "blur(4px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.1)"
+      },
+      "pill": {
+        "x": 28,
+        "y": 132,
+        "right": 118.5,
+        "width": 90.5,
+        "height": 44
+      },
+      "active": {
+        "x": 28,
+        "y": 132,
+        "right": 118.5,
+        "width": 90.5,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 28,
+          "y": 132,
+          "right": 118.5,
+          "width": 90.5,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 91,
+          "clientWidth": 91
+        },
+        {
+          "x": 122.5,
+          "y": 132,
+          "right": 213,
+          "width": 90.5,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 91,
+          "clientWidth": 91
+        },
+        {
+          "x": 217,
+          "y": 132,
+          "right": 307.5,
+          "width": 90.5,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 91,
+          "clientWidth": 91
+        },
+        {
+          "x": 311.5,
+          "y": 132,
+          "right": 402,
+          "width": 90.5,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 91,
+          "clientWidth": 91
+        },
+        {
+          "x": 28,
+          "y": 178,
+          "right": 150,
+          "width": 122,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 122,
+          "clientWidth": 122
+        },
+        {
+          "x": 154,
+          "y": 178,
+          "right": 276,
+          "width": 122,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 122,
+          "clientWidth": 122
+        },
+        {
+          "x": 280,
+          "y": 178,
+          "right": 402,
+          "width": 122,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 122,
+          "clientWidth": 122
+        }
+      ]
+    },
+    {
+      "mode": "fluid-css",
+      "theme": "light",
+      "width": 650,
+      "fontScale": 1,
+      "viewport": 650,
+      "nav": {
+        "x": 22,
+        "y": 126,
+        "right": 628,
+        "width": 606,
+        "height": 102,
+        "scrollWidth": 605,
+        "clientWidth": 604,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 22,
+        "y": 126,
+        "right": 628,
+        "width": 606,
+        "height": 102,
+        "filter": "blur(4px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.1)"
+      },
+      "pill": {
+        "x": 28,
+        "y": 132,
+        "right": 173.5,
+        "width": 145.5,
+        "height": 44
+      },
+      "active": {
+        "x": 28,
+        "y": 132,
+        "right": 173.5,
+        "width": 145.5,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 28,
+          "y": 132,
+          "right": 173.5,
+          "width": 145.5,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 146,
+          "clientWidth": 146
+        },
+        {
+          "x": 177.5,
+          "y": 132,
+          "right": 323,
+          "width": 145.5,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 146,
+          "clientWidth": 146
+        },
+        {
+          "x": 327,
+          "y": 132,
+          "right": 472.484375,
+          "width": 145.484375,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 145,
+          "clientWidth": 145
+        },
+        {
+          "x": 476.484375,
+          "y": 132,
+          "right": 622,
+          "width": 145.515625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 146,
+          "clientWidth": 146
+        },
+        {
+          "x": 28,
+          "y": 178,
+          "right": 223.328125,
+          "width": 195.328125,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 195,
+          "clientWidth": 195
+        },
+        {
+          "x": 227.328125,
+          "y": 178,
+          "right": 422.65625,
+          "width": 195.328125,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 195,
+          "clientWidth": 195
+        },
+        {
+          "x": 426.65625,
+          "y": 178,
+          "right": 622,
+          "width": 195.34375,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 195,
+          "clientWidth": 195
+        }
+      ]
+    },
+    {
+      "mode": "fluid-css",
+      "theme": "light",
+      "width": 651,
+      "fontScale": 1,
+      "viewport": 651,
+      "nav": {
+        "x": 198,
+        "y": 138,
+        "right": 619,
+        "width": 421,
+        "height": 62.375,
+        "scrollWidth": 420,
+        "clientWidth": 419,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 198,
+        "y": 138,
+        "right": 619,
+        "width": 421,
+        "height": 62.375,
+        "filter": "blur(4px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.1)"
+      },
+      "pill": {
+        "x": 204,
+        "y": 144,
+        "right": 259,
+        "width": 55,
+        "height": 50.375
+      },
+      "active": {
+        "x": 204,
+        "y": 144,
+        "right": 259,
+        "width": 55,
+        "height": 50.375
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 204,
+          "y": 144,
+          "right": 259,
+          "width": 55,
+          "height": 50.375,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 55,
+          "clientWidth": 55
+        },
+        {
+          "x": 263,
+          "y": 144,
+          "right": 318,
+          "width": 55,
+          "height": 50.375,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 55,
+          "clientWidth": 55
+        },
+        {
+          "x": 322,
+          "y": 144,
+          "right": 377,
+          "width": 55,
+          "height": 50.375,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 55,
+          "clientWidth": 55
+        },
+        {
+          "x": 381,
+          "y": 144,
+          "right": 436,
+          "width": 55,
+          "height": 50.375,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 55,
+          "clientWidth": 55
+        },
+        {
+          "x": 440,
+          "y": 144,
+          "right": 495,
+          "width": 55,
+          "height": 50.375,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 55,
+          "clientWidth": 55
+        },
+        {
+          "x": 499,
+          "y": 144,
+          "right": 554,
+          "width": 55,
+          "height": 50.375,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 55,
+          "clientWidth": 55
+        },
+        {
+          "x": 558,
+          "y": 144,
+          "right": 613,
+          "width": 55,
+          "height": 50.375,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 55,
+          "clientWidth": 55
+        }
+      ]
+    },
+    {
+      "mode": "fluid-css",
+      "theme": "light",
+      "width": 768,
+      "fontScale": 1,
+      "viewport": 768,
+      "nav": {
+        "x": 198,
+        "y": 138,
+        "right": 721,
+        "width": 523,
+        "height": 62.375,
+        "scrollWidth": 522,
+        "clientWidth": 521,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 198,
+        "y": 138,
+        "right": 721,
+        "width": 523,
+        "height": 62.375,
+        "filter": "blur(4px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.1)"
+      },
+      "pill": {
+        "x": 204,
+        "y": 144,
+        "right": 273.5625,
+        "width": 69.5625,
+        "height": 50.375
+      },
+      "active": {
+        "x": 204,
+        "y": 144,
+        "right": 273.5625,
+        "width": 69.5625,
+        "height": 50.375
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 204,
+          "y": 144,
+          "right": 273.5625,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 277.5625,
+          "y": 144,
+          "right": 347.140625,
+          "width": 69.578125,
+          "height": 50.375,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 351.140625,
+          "y": 144,
+          "right": 420.703125,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 424.703125,
+          "y": 144,
+          "right": 494.28125,
+          "width": 69.578125,
+          "height": 50.375,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 498.28125,
+          "y": 144,
+          "right": 567.84375,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 571.84375,
+          "y": 144,
+          "right": 641.421875,
+          "width": 69.578125,
+          "height": 50.375,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 645.421875,
+          "y": 144,
+          "right": 714.984375,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        }
+      ]
+    },
+    {
+      "mode": "fluid-css",
+      "theme": "light",
+      "width": 1024,
+      "fontScale": 1,
+      "viewport": 1024,
+      "nav": {
+        "x": 198,
+        "y": 138,
+        "right": 977,
+        "width": 779,
+        "height": 56,
+        "scrollWidth": 778,
+        "clientWidth": 777,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 198,
+        "y": 138,
+        "right": 977,
+        "width": 779,
+        "height": 56,
+        "filter": "blur(4px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.1)"
+      },
+      "pill": {
+        "x": 204,
+        "y": 144,
+        "right": 310.140625,
+        "width": 106.140625,
+        "height": 44
+      },
+      "active": {
+        "x": 204,
+        "y": 144,
+        "right": 310.140625,
+        "width": 106.140625,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 204,
+          "y": 144,
+          "right": 310.140625,
+          "width": 106.140625,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 106,
+          "clientWidth": 106
+        },
+        {
+          "x": 314.140625,
+          "y": 144,
+          "right": 420.28125,
+          "width": 106.140625,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 106,
+          "clientWidth": 106
+        },
+        {
+          "x": 424.28125,
+          "y": 144,
+          "right": 530.421875,
+          "width": 106.140625,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 106,
+          "clientWidth": 106
+        },
+        {
+          "x": 534.421875,
+          "y": 144,
+          "right": 640.5625,
+          "width": 106.140625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 106,
+          "clientWidth": 106
+        },
+        {
+          "x": 644.5625,
+          "y": 144,
+          "right": 750.703125,
+          "width": 106.140625,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 106,
+          "clientWidth": 106
+        },
+        {
+          "x": 754.703125,
+          "y": 144,
+          "right": 860.84375,
+          "width": 106.140625,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 106,
+          "clientWidth": 106
+        },
+        {
+          "x": 864.84375,
+          "y": 144,
+          "right": 971,
+          "width": 106.15625,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 106,
+          "clientWidth": 106
+        }
+      ]
+    },
+    {
+      "mode": "fluid-css",
+      "theme": "light",
+      "width": 1440,
+      "fontScale": 1,
+      "viewport": 1440,
+      "nav": {
+        "x": 227.5,
+        "y": 138,
+        "right": 1363.5,
+        "width": 1136,
+        "height": 56,
+        "scrollWidth": 1135,
+        "clientWidth": 1134,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 227.5,
+        "y": 138,
+        "right": 1363.5,
+        "width": 1136,
+        "height": 56,
+        "filter": "blur(4px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.1)"
+      },
+      "pill": {
+        "x": 233.5,
+        "y": 144,
+        "right": 390.640625,
+        "width": 157.140625,
+        "height": 44
+      },
+      "active": {
+        "x": 233.5,
+        "y": 144,
+        "right": 390.640625,
+        "width": 157.140625,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 233.5,
+          "y": 144,
+          "right": 390.640625,
+          "width": 157.140625,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 157,
+          "clientWidth": 157
+        },
+        {
+          "x": 394.640625,
+          "y": 144,
+          "right": 551.78125,
+          "width": 157.140625,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 157,
+          "clientWidth": 157
+        },
+        {
+          "x": 555.78125,
+          "y": 144,
+          "right": 712.921875,
+          "width": 157.140625,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 157,
+          "clientWidth": 157
+        },
+        {
+          "x": 716.921875,
+          "y": 144,
+          "right": 874.0625,
+          "width": 157.140625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 157,
+          "clientWidth": 157
+        },
+        {
+          "x": 878.0625,
+          "y": 144,
+          "right": 1035.203125,
+          "width": 157.140625,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 157,
+          "clientWidth": 157
+        },
+        {
+          "x": 1039.203125,
+          "y": 144,
+          "right": 1196.34375,
+          "width": 157.140625,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 157,
+          "clientWidth": 157
+        },
+        {
+          "x": 1200.34375,
+          "y": 144,
+          "right": 1357.484375,
+          "width": 157.140625,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 157,
+          "clientWidth": 157
+        }
+      ]
+    },
+    {
+      "mode": "fluid-css",
+      "theme": "light",
+      "width": 320,
+      "fontScale": 2,
+      "viewport": 320,
+      "nav": {
+        "x": 16,
+        "y": 126,
+        "right": 304,
+        "width": 288,
+        "height": 102,
+        "scrollWidth": 287,
+        "clientWidth": 286,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 16,
+        "y": 126,
+        "right": 304,
+        "width": 288,
+        "height": 102,
+        "filter": "blur(4px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.1)"
+      },
+      "pill": {
+        "x": 22,
+        "y": 132,
+        "right": 88,
+        "width": 66,
+        "height": 44
+      },
+      "active": {
+        "x": 22,
+        "y": 132,
+        "right": 88,
+        "width": 66,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 22,
+          "y": 132,
+          "right": 88,
+          "width": 66,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 92,
+          "y": 132,
+          "right": 158,
+          "width": 66,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 162,
+          "y": 132,
+          "right": 228,
+          "width": 66,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 232,
+          "y": 132,
+          "right": 298,
+          "width": 66,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 22,
+          "y": 178,
+          "right": 111.328125,
+          "width": 89.328125,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 89,
+          "clientWidth": 89
+        },
+        {
+          "x": 115.328125,
+          "y": 178,
+          "right": 204.65625,
+          "width": 89.328125,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 89,
+          "clientWidth": 89
+        },
+        {
+          "x": 208.65625,
+          "y": 178,
+          "right": 298,
+          "width": 89.34375,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 89,
+          "clientWidth": 89
+        }
+      ]
+    },
+    {
+      "mode": "fluid-css",
+      "theme": "light",
+      "width": 390,
+      "fontScale": 2,
+      "viewport": 390,
+      "nav": {
+        "x": 22,
+        "y": 126,
+        "right": 368,
+        "width": 346,
+        "height": 102,
+        "scrollWidth": 345,
+        "clientWidth": 344,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 22,
+        "y": 126,
+        "right": 368,
+        "width": 346,
+        "height": 102,
+        "filter": "blur(4px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.1)"
+      },
+      "pill": {
+        "x": 28,
+        "y": 132,
+        "right": 108.5,
+        "width": 80.5,
+        "height": 44
+      },
+      "active": {
+        "x": 28,
+        "y": 132,
+        "right": 108.5,
+        "width": 80.5,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 28,
+          "y": 132,
+          "right": 108.5,
+          "width": 80.5,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 81,
+          "clientWidth": 81
+        },
+        {
+          "x": 112.5,
+          "y": 132,
+          "right": 193,
+          "width": 80.5,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 81,
+          "clientWidth": 81
+        },
+        {
+          "x": 197,
+          "y": 132,
+          "right": 277.484375,
+          "width": 80.484375,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 80,
+          "clientWidth": 80
+        },
+        {
+          "x": 281.484375,
+          "y": 132,
+          "right": 362,
+          "width": 80.515625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 81,
+          "clientWidth": 81
+        },
+        {
+          "x": 28,
+          "y": 178,
+          "right": 136.65625,
+          "width": 108.65625,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 109,
+          "clientWidth": 109
+        },
+        {
+          "x": 140.65625,
+          "y": 178,
+          "right": 249.328125,
+          "width": 108.671875,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 109,
+          "clientWidth": 109
+        },
+        {
+          "x": 253.328125,
+          "y": 178,
+          "right": 362,
+          "width": 108.671875,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 109,
+          "clientWidth": 109
+        }
+      ]
+    },
+    {
+      "mode": "fluid-css",
+      "theme": "light",
+      "width": 768,
+      "fontScale": 2,
+      "viewport": 768,
+      "nav": {
+        "x": 198,
+        "y": 138,
+        "right": 721,
+        "width": 523,
+        "height": 62.375,
+        "scrollWidth": 522,
+        "clientWidth": 521,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 198,
+        "y": 138,
+        "right": 721,
+        "width": 523,
+        "height": 62.375,
+        "filter": "blur(4px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.1)"
+      },
+      "pill": {
+        "x": 204,
+        "y": 144,
+        "right": 273.5625,
+        "width": 69.5625,
+        "height": 50.375
+      },
+      "active": {
+        "x": 204,
+        "y": 144,
+        "right": 273.5625,
+        "width": 69.5625,
+        "height": 50.375
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 204,
+          "y": 144,
+          "right": 273.5625,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 277.5625,
+          "y": 144,
+          "right": 347.140625,
+          "width": 69.578125,
+          "height": 50.375,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 351.140625,
+          "y": 144,
+          "right": 420.703125,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 424.703125,
+          "y": 144,
+          "right": 494.28125,
+          "width": 69.578125,
+          "height": 50.375,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 498.28125,
+          "y": 144,
+          "right": 567.84375,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 571.84375,
+          "y": 144,
+          "right": 641.421875,
+          "width": 69.578125,
+          "height": 50.375,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 645.421875,
+          "y": 144,
+          "right": 714.984375,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        }
+      ]
+    },
+    {
+      "mode": "fluid-css",
+      "theme": "dark",
+      "width": 320,
+      "fontScale": 1,
+      "viewport": 320,
+      "nav": {
+        "x": 16,
+        "y": 126,
+        "right": 304,
+        "width": 288,
+        "height": 102,
+        "scrollWidth": 287,
+        "clientWidth": 286,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 16,
+        "y": 126,
+        "right": 304,
+        "width": 288,
+        "height": 102,
+        "filter": "blur(5px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.14)"
+      },
+      "pill": {
+        "x": 22,
+        "y": 132,
+        "right": 88,
+        "width": 66,
+        "height": 44
+      },
+      "active": {
+        "x": 22,
+        "y": 132,
+        "right": 88,
+        "width": 66,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 22,
+          "y": 132,
+          "right": 88,
+          "width": 66,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 92,
+          "y": 132,
+          "right": 158,
+          "width": 66,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 162,
+          "y": 132,
+          "right": 228,
+          "width": 66,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 232,
+          "y": 132,
+          "right": 298,
+          "width": 66,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 22,
+          "y": 178,
+          "right": 111.328125,
+          "width": 89.328125,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 89,
+          "clientWidth": 89
+        },
+        {
+          "x": 115.328125,
+          "y": 178,
+          "right": 204.65625,
+          "width": 89.328125,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 89,
+          "clientWidth": 89
+        },
+        {
+          "x": 208.65625,
+          "y": 178,
+          "right": 298,
+          "width": 89.34375,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 89,
+          "clientWidth": 89
+        }
+      ]
+    },
+    {
+      "mode": "fluid-css",
+      "theme": "dark",
+      "width": 360,
+      "fontScale": 1,
+      "viewport": 360,
+      "nav": {
+        "x": 22,
+        "y": 126,
+        "right": 338,
+        "width": 316,
+        "height": 102,
+        "scrollWidth": 315,
+        "clientWidth": 314,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 22,
+        "y": 126,
+        "right": 338,
+        "width": 316,
+        "height": 102,
+        "filter": "blur(5px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.14)"
+      },
+      "pill": {
+        "x": 28,
+        "y": 132,
+        "right": 101,
+        "width": 73,
+        "height": 44
+      },
+      "active": {
+        "x": 28,
+        "y": 132,
+        "right": 101,
+        "width": 73,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 28,
+          "y": 132,
+          "right": 101,
+          "width": 73,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 73,
+          "clientWidth": 73
+        },
+        {
+          "x": 105,
+          "y": 132,
+          "right": 178,
+          "width": 73,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 73,
+          "clientWidth": 73
+        },
+        {
+          "x": 182,
+          "y": 132,
+          "right": 254.984375,
+          "width": 72.984375,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 73,
+          "clientWidth": 73
+        },
+        {
+          "x": 258.984375,
+          "y": 132,
+          "right": 332,
+          "width": 73.015625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 73,
+          "clientWidth": 73
+        },
+        {
+          "x": 28,
+          "y": 178,
+          "right": 126.65625,
+          "width": 98.65625,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 99,
+          "clientWidth": 99
+        },
+        {
+          "x": 130.65625,
+          "y": 178,
+          "right": 229.328125,
+          "width": 98.671875,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 99,
+          "clientWidth": 99
+        },
+        {
+          "x": 233.328125,
+          "y": 178,
+          "right": 332,
+          "width": 98.671875,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 99,
+          "clientWidth": 99
+        }
+      ]
+    },
+    {
+      "mode": "fluid-css",
+      "theme": "dark",
+      "width": 375,
+      "fontScale": 1,
+      "viewport": 375,
+      "nav": {
+        "x": 22,
+        "y": 126,
+        "right": 353,
+        "width": 331,
+        "height": 102,
+        "scrollWidth": 330,
+        "clientWidth": 329,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 22,
+        "y": 126,
+        "right": 353,
+        "width": 331,
+        "height": 102,
+        "filter": "blur(5px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.14)"
+      },
+      "pill": {
+        "x": 28,
+        "y": 132,
+        "right": 104.75,
+        "width": 76.75,
+        "height": 44
+      },
+      "active": {
+        "x": 28,
+        "y": 132,
+        "right": 104.75,
+        "width": 76.75,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 28,
+          "y": 132,
+          "right": 104.75,
+          "width": 76.75,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 77,
+          "clientWidth": 77
+        },
+        {
+          "x": 108.75,
+          "y": 132,
+          "right": 185.5,
+          "width": 76.75,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 77,
+          "clientWidth": 77
+        },
+        {
+          "x": 189.5,
+          "y": 132,
+          "right": 266.234375,
+          "width": 76.734375,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 77,
+          "clientWidth": 77
+        },
+        {
+          "x": 270.234375,
+          "y": 132,
+          "right": 347,
+          "width": 76.765625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 77,
+          "clientWidth": 77
+        },
+        {
+          "x": 28,
+          "y": 178,
+          "right": 131.65625,
+          "width": 103.65625,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 104,
+          "clientWidth": 104
+        },
+        {
+          "x": 135.65625,
+          "y": 178,
+          "right": 239.328125,
+          "width": 103.671875,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 104,
+          "clientWidth": 104
+        },
+        {
+          "x": 243.328125,
+          "y": 178,
+          "right": 347,
+          "width": 103.671875,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 104,
+          "clientWidth": 104
+        }
+      ]
+    },
+    {
+      "mode": "fluid-css",
+      "theme": "dark",
+      "width": 390,
+      "fontScale": 1,
+      "viewport": 390,
+      "nav": {
+        "x": 22,
+        "y": 126,
+        "right": 368,
+        "width": 346,
+        "height": 102,
+        "scrollWidth": 345,
+        "clientWidth": 344,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 22,
+        "y": 126,
+        "right": 368,
+        "width": 346,
+        "height": 102,
+        "filter": "blur(5px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.14)"
+      },
+      "pill": {
+        "x": 28,
+        "y": 132,
+        "right": 108.5,
+        "width": 80.5,
+        "height": 44
+      },
+      "active": {
+        "x": 28,
+        "y": 132,
+        "right": 108.5,
+        "width": 80.5,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 28,
+          "y": 132,
+          "right": 108.5,
+          "width": 80.5,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 81,
+          "clientWidth": 81
+        },
+        {
+          "x": 112.5,
+          "y": 132,
+          "right": 193,
+          "width": 80.5,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 81,
+          "clientWidth": 81
+        },
+        {
+          "x": 197,
+          "y": 132,
+          "right": 277.484375,
+          "width": 80.484375,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 80,
+          "clientWidth": 80
+        },
+        {
+          "x": 281.484375,
+          "y": 132,
+          "right": 362,
+          "width": 80.515625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 81,
+          "clientWidth": 81
+        },
+        {
+          "x": 28,
+          "y": 178,
+          "right": 136.65625,
+          "width": 108.65625,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 109,
+          "clientWidth": 109
+        },
+        {
+          "x": 140.65625,
+          "y": 178,
+          "right": 249.328125,
+          "width": 108.671875,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 109,
+          "clientWidth": 109
+        },
+        {
+          "x": 253.328125,
+          "y": 178,
+          "right": 362,
+          "width": 108.671875,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 109,
+          "clientWidth": 109
+        }
+      ]
+    },
+    {
+      "mode": "fluid-css",
+      "theme": "dark",
+      "width": 414,
+      "fontScale": 1,
+      "viewport": 414,
+      "nav": {
+        "x": 22,
+        "y": 126,
+        "right": 392,
+        "width": 370,
+        "height": 102,
+        "scrollWidth": 369,
+        "clientWidth": 368,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 22,
+        "y": 126,
+        "right": 392,
+        "width": 370,
+        "height": 102,
+        "filter": "blur(5px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.14)"
+      },
+      "pill": {
+        "x": 28,
+        "y": 132,
+        "right": 114.5,
+        "width": 86.5,
+        "height": 44
+      },
+      "active": {
+        "x": 28,
+        "y": 132,
+        "right": 114.5,
+        "width": 86.5,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 28,
+          "y": 132,
+          "right": 114.5,
+          "width": 86.5,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 87,
+          "clientWidth": 87
+        },
+        {
+          "x": 118.5,
+          "y": 132,
+          "right": 205,
+          "width": 86.5,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 87,
+          "clientWidth": 87
+        },
+        {
+          "x": 209,
+          "y": 132,
+          "right": 295.484375,
+          "width": 86.484375,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 86,
+          "clientWidth": 86
+        },
+        {
+          "x": 299.484375,
+          "y": 132,
+          "right": 386,
+          "width": 86.515625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 87,
+          "clientWidth": 87
+        },
+        {
+          "x": 28,
+          "y": 178,
+          "right": 144.65625,
+          "width": 116.65625,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 117,
+          "clientWidth": 117
+        },
+        {
+          "x": 148.65625,
+          "y": 178,
+          "right": 265.328125,
+          "width": 116.671875,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 117,
+          "clientWidth": 117
+        },
+        {
+          "x": 269.328125,
+          "y": 178,
+          "right": 386,
+          "width": 116.671875,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 117,
+          "clientWidth": 117
+        }
+      ]
+    },
+    {
+      "mode": "fluid-css",
+      "theme": "dark",
+      "width": 430,
+      "fontScale": 1,
+      "viewport": 430,
+      "nav": {
+        "x": 22,
+        "y": 126,
+        "right": 408,
+        "width": 386,
+        "height": 102,
+        "scrollWidth": 385,
+        "clientWidth": 384,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 22,
+        "y": 126,
+        "right": 408,
+        "width": 386,
+        "height": 102,
+        "filter": "blur(5px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.14)"
+      },
+      "pill": {
+        "x": 28,
+        "y": 132,
+        "right": 118.5,
+        "width": 90.5,
+        "height": 44
+      },
+      "active": {
+        "x": 28,
+        "y": 132,
+        "right": 118.5,
+        "width": 90.5,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 28,
+          "y": 132,
+          "right": 118.5,
+          "width": 90.5,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 91,
+          "clientWidth": 91
+        },
+        {
+          "x": 122.5,
+          "y": 132,
+          "right": 213,
+          "width": 90.5,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 91,
+          "clientWidth": 91
+        },
+        {
+          "x": 217,
+          "y": 132,
+          "right": 307.5,
+          "width": 90.5,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 91,
+          "clientWidth": 91
+        },
+        {
+          "x": 311.5,
+          "y": 132,
+          "right": 402,
+          "width": 90.5,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 91,
+          "clientWidth": 91
+        },
+        {
+          "x": 28,
+          "y": 178,
+          "right": 150,
+          "width": 122,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 122,
+          "clientWidth": 122
+        },
+        {
+          "x": 154,
+          "y": 178,
+          "right": 276,
+          "width": 122,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 122,
+          "clientWidth": 122
+        },
+        {
+          "x": 280,
+          "y": 178,
+          "right": 402,
+          "width": 122,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 122,
+          "clientWidth": 122
+        }
+      ]
+    },
+    {
+      "mode": "fluid-css",
+      "theme": "dark",
+      "width": 650,
+      "fontScale": 1,
+      "viewport": 650,
+      "nav": {
+        "x": 22,
+        "y": 126,
+        "right": 628,
+        "width": 606,
+        "height": 102,
+        "scrollWidth": 605,
+        "clientWidth": 604,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 22,
+        "y": 126,
+        "right": 628,
+        "width": 606,
+        "height": 102,
+        "filter": "blur(5px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.14)"
+      },
+      "pill": {
+        "x": 28,
+        "y": 132,
+        "right": 173.5,
+        "width": 145.5,
+        "height": 44
+      },
+      "active": {
+        "x": 28,
+        "y": 132,
+        "right": 173.5,
+        "width": 145.5,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 28,
+          "y": 132,
+          "right": 173.5,
+          "width": 145.5,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 146,
+          "clientWidth": 146
+        },
+        {
+          "x": 177.5,
+          "y": 132,
+          "right": 323,
+          "width": 145.5,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 146,
+          "clientWidth": 146
+        },
+        {
+          "x": 327,
+          "y": 132,
+          "right": 472.484375,
+          "width": 145.484375,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 145,
+          "clientWidth": 145
+        },
+        {
+          "x": 476.484375,
+          "y": 132,
+          "right": 622,
+          "width": 145.515625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 146,
+          "clientWidth": 146
+        },
+        {
+          "x": 28,
+          "y": 178,
+          "right": 223.328125,
+          "width": 195.328125,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 195,
+          "clientWidth": 195
+        },
+        {
+          "x": 227.328125,
+          "y": 178,
+          "right": 422.65625,
+          "width": 195.328125,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 195,
+          "clientWidth": 195
+        },
+        {
+          "x": 426.65625,
+          "y": 178,
+          "right": 622,
+          "width": 195.34375,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 195,
+          "clientWidth": 195
+        }
+      ]
+    },
+    {
+      "mode": "fluid-css",
+      "theme": "dark",
+      "width": 651,
+      "fontScale": 1,
+      "viewport": 651,
+      "nav": {
+        "x": 198,
+        "y": 138,
+        "right": 619,
+        "width": 421,
+        "height": 62.375,
+        "scrollWidth": 420,
+        "clientWidth": 419,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 198,
+        "y": 138,
+        "right": 619,
+        "width": 421,
+        "height": 62.375,
+        "filter": "blur(5px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.14)"
+      },
+      "pill": {
+        "x": 204,
+        "y": 144,
+        "right": 259,
+        "width": 55,
+        "height": 50.375
+      },
+      "active": {
+        "x": 204,
+        "y": 144,
+        "right": 259,
+        "width": 55,
+        "height": 50.375
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 204,
+          "y": 144,
+          "right": 259,
+          "width": 55,
+          "height": 50.375,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 55,
+          "clientWidth": 55
+        },
+        {
+          "x": 263,
+          "y": 144,
+          "right": 318,
+          "width": 55,
+          "height": 50.375,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 55,
+          "clientWidth": 55
+        },
+        {
+          "x": 322,
+          "y": 144,
+          "right": 377,
+          "width": 55,
+          "height": 50.375,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 55,
+          "clientWidth": 55
+        },
+        {
+          "x": 381,
+          "y": 144,
+          "right": 436,
+          "width": 55,
+          "height": 50.375,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 55,
+          "clientWidth": 55
+        },
+        {
+          "x": 440,
+          "y": 144,
+          "right": 495,
+          "width": 55,
+          "height": 50.375,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 55,
+          "clientWidth": 55
+        },
+        {
+          "x": 499,
+          "y": 144,
+          "right": 554,
+          "width": 55,
+          "height": 50.375,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 55,
+          "clientWidth": 55
+        },
+        {
+          "x": 558,
+          "y": 144,
+          "right": 613,
+          "width": 55,
+          "height": 50.375,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 55,
+          "clientWidth": 55
+        }
+      ]
+    },
+    {
+      "mode": "fluid-css",
+      "theme": "dark",
+      "width": 768,
+      "fontScale": 1,
+      "viewport": 768,
+      "nav": {
+        "x": 198,
+        "y": 138,
+        "right": 721,
+        "width": 523,
+        "height": 62.375,
+        "scrollWidth": 522,
+        "clientWidth": 521,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 198,
+        "y": 138,
+        "right": 721,
+        "width": 523,
+        "height": 62.375,
+        "filter": "blur(5px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.14)"
+      },
+      "pill": {
+        "x": 204,
+        "y": 144,
+        "right": 273.5625,
+        "width": 69.5625,
+        "height": 50.375
+      },
+      "active": {
+        "x": 204,
+        "y": 144,
+        "right": 273.5625,
+        "width": 69.5625,
+        "height": 50.375
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 204,
+          "y": 144,
+          "right": 273.5625,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 277.5625,
+          "y": 144,
+          "right": 347.140625,
+          "width": 69.578125,
+          "height": 50.375,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 351.140625,
+          "y": 144,
+          "right": 420.703125,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 424.703125,
+          "y": 144,
+          "right": 494.28125,
+          "width": 69.578125,
+          "height": 50.375,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 498.28125,
+          "y": 144,
+          "right": 567.84375,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 571.84375,
+          "y": 144,
+          "right": 641.421875,
+          "width": 69.578125,
+          "height": 50.375,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 645.421875,
+          "y": 144,
+          "right": 714.984375,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        }
+      ]
+    },
+    {
+      "mode": "fluid-css",
+      "theme": "dark",
+      "width": 1024,
+      "fontScale": 1,
+      "viewport": 1024,
+      "nav": {
+        "x": 198,
+        "y": 138,
+        "right": 977,
+        "width": 779,
+        "height": 56,
+        "scrollWidth": 778,
+        "clientWidth": 777,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 198,
+        "y": 138,
+        "right": 977,
+        "width": 779,
+        "height": 56,
+        "filter": "blur(5px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.14)"
+      },
+      "pill": {
+        "x": 204,
+        "y": 144,
+        "right": 310.140625,
+        "width": 106.140625,
+        "height": 44
+      },
+      "active": {
+        "x": 204,
+        "y": 144,
+        "right": 310.140625,
+        "width": 106.140625,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 204,
+          "y": 144,
+          "right": 310.140625,
+          "width": 106.140625,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 106,
+          "clientWidth": 106
+        },
+        {
+          "x": 314.140625,
+          "y": 144,
+          "right": 420.28125,
+          "width": 106.140625,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 106,
+          "clientWidth": 106
+        },
+        {
+          "x": 424.28125,
+          "y": 144,
+          "right": 530.421875,
+          "width": 106.140625,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 106,
+          "clientWidth": 106
+        },
+        {
+          "x": 534.421875,
+          "y": 144,
+          "right": 640.5625,
+          "width": 106.140625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 106,
+          "clientWidth": 106
+        },
+        {
+          "x": 644.5625,
+          "y": 144,
+          "right": 750.703125,
+          "width": 106.140625,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 106,
+          "clientWidth": 106
+        },
+        {
+          "x": 754.703125,
+          "y": 144,
+          "right": 860.84375,
+          "width": 106.140625,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 106,
+          "clientWidth": 106
+        },
+        {
+          "x": 864.84375,
+          "y": 144,
+          "right": 971,
+          "width": 106.15625,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 106,
+          "clientWidth": 106
+        }
+      ]
+    },
+    {
+      "mode": "fluid-css",
+      "theme": "dark",
+      "width": 1440,
+      "fontScale": 1,
+      "viewport": 1440,
+      "nav": {
+        "x": 227.5,
+        "y": 138,
+        "right": 1363.5,
+        "width": 1136,
+        "height": 56,
+        "scrollWidth": 1135,
+        "clientWidth": 1134,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 227.5,
+        "y": 138,
+        "right": 1363.5,
+        "width": 1136,
+        "height": 56,
+        "filter": "blur(5px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.14)"
+      },
+      "pill": {
+        "x": 233.5,
+        "y": 144,
+        "right": 390.640625,
+        "width": 157.140625,
+        "height": 44
+      },
+      "active": {
+        "x": 233.5,
+        "y": 144,
+        "right": 390.640625,
+        "width": 157.140625,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 233.5,
+          "y": 144,
+          "right": 390.640625,
+          "width": 157.140625,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 157,
+          "clientWidth": 157
+        },
+        {
+          "x": 394.640625,
+          "y": 144,
+          "right": 551.78125,
+          "width": 157.140625,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 157,
+          "clientWidth": 157
+        },
+        {
+          "x": 555.78125,
+          "y": 144,
+          "right": 712.921875,
+          "width": 157.140625,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 157,
+          "clientWidth": 157
+        },
+        {
+          "x": 716.921875,
+          "y": 144,
+          "right": 874.0625,
+          "width": 157.140625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 157,
+          "clientWidth": 157
+        },
+        {
+          "x": 878.0625,
+          "y": 144,
+          "right": 1035.203125,
+          "width": 157.140625,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 157,
+          "clientWidth": 157
+        },
+        {
+          "x": 1039.203125,
+          "y": 144,
+          "right": 1196.34375,
+          "width": 157.140625,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 157,
+          "clientWidth": 157
+        },
+        {
+          "x": 1200.34375,
+          "y": 144,
+          "right": 1357.484375,
+          "width": 157.140625,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 157,
+          "clientWidth": 157
+        }
+      ]
+    },
+    {
+      "mode": "fluid-css",
+      "theme": "dark",
+      "width": 320,
+      "fontScale": 2,
+      "viewport": 320,
+      "nav": {
+        "x": 16,
+        "y": 126,
+        "right": 304,
+        "width": 288,
+        "height": 102,
+        "scrollWidth": 287,
+        "clientWidth": 286,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 16,
+        "y": 126,
+        "right": 304,
+        "width": 288,
+        "height": 102,
+        "filter": "blur(5px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.14)"
+      },
+      "pill": {
+        "x": 22,
+        "y": 132,
+        "right": 88,
+        "width": 66,
+        "height": 44
+      },
+      "active": {
+        "x": 22,
+        "y": 132,
+        "right": 88,
+        "width": 66,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 22,
+          "y": 132,
+          "right": 88,
+          "width": 66,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 92,
+          "y": 132,
+          "right": 158,
+          "width": 66,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 162,
+          "y": 132,
+          "right": 228,
+          "width": 66,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 232,
+          "y": 132,
+          "right": 298,
+          "width": 66,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 66,
+          "clientWidth": 66
+        },
+        {
+          "x": 22,
+          "y": 178,
+          "right": 111.328125,
+          "width": 89.328125,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 89,
+          "clientWidth": 89
+        },
+        {
+          "x": 115.328125,
+          "y": 178,
+          "right": 204.65625,
+          "width": 89.328125,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 89,
+          "clientWidth": 89
+        },
+        {
+          "x": 208.65625,
+          "y": 178,
+          "right": 298,
+          "width": 89.34375,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 89,
+          "clientWidth": 89
+        }
+      ]
+    },
+    {
+      "mode": "fluid-css",
+      "theme": "dark",
+      "width": 390,
+      "fontScale": 2,
+      "viewport": 390,
+      "nav": {
+        "x": 22,
+        "y": 126,
+        "right": 368,
+        "width": 346,
+        "height": 102,
+        "scrollWidth": 345,
+        "clientWidth": 344,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 22,
+        "y": 126,
+        "right": 368,
+        "width": 346,
+        "height": 102,
+        "filter": "blur(5px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.14)"
+      },
+      "pill": {
+        "x": 28,
+        "y": 132,
+        "right": 108.5,
+        "width": 80.5,
+        "height": 44
+      },
+      "active": {
+        "x": 28,
+        "y": 132,
+        "right": 108.5,
+        "width": 80.5,
+        "height": 44
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 28,
+          "y": 132,
+          "right": 108.5,
+          "width": 80.5,
+          "height": 44,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 81,
+          "clientWidth": 81
+        },
+        {
+          "x": 112.5,
+          "y": 132,
+          "right": 193,
+          "width": 80.5,
+          "height": 44,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 81,
+          "clientWidth": 81
+        },
+        {
+          "x": 197,
+          "y": 132,
+          "right": 277.484375,
+          "width": 80.484375,
+          "height": 44,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 80,
+          "clientWidth": 80
+        },
+        {
+          "x": 281.484375,
+          "y": 132,
+          "right": 362,
+          "width": 80.515625,
+          "height": 44,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 81,
+          "clientWidth": 81
+        },
+        {
+          "x": 28,
+          "y": 178,
+          "right": 136.65625,
+          "width": 108.65625,
+          "height": 44,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 109,
+          "clientWidth": 109
+        },
+        {
+          "x": 140.65625,
+          "y": 178,
+          "right": 249.328125,
+          "width": 108.671875,
+          "height": 44,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 109,
+          "clientWidth": 109
+        },
+        {
+          "x": 253.328125,
+          "y": 178,
+          "right": 362,
+          "width": 108.671875,
+          "height": 44,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 109,
+          "clientWidth": 109
+        }
+      ]
+    },
+    {
+      "mode": "fluid-css",
+      "theme": "dark",
+      "width": 768,
+      "fontScale": 2,
+      "viewport": 768,
+      "nav": {
+        "x": 198,
+        "y": 138,
+        "right": 721,
+        "width": 523,
+        "height": 62.375,
+        "scrollWidth": 522,
+        "clientWidth": 521,
+        "scrollLeft": 0
+      },
+      "surface": {
+        "x": 198,
+        "y": 138,
+        "right": 721,
+        "width": 523,
+        "height": 62.375,
+        "filter": "blur(5px) saturate(1.15)",
+        "fill": "rgba(255, 255, 255, 0.14)"
+      },
+      "pill": {
+        "x": 204,
+        "y": 144,
+        "right": 273.5625,
+        "width": 69.5625,
+        "height": 50.375
+      },
+      "active": {
+        "x": 204,
+        "y": 144,
+        "right": 273.5625,
+        "width": 69.5625,
+        "height": 50.375
+      },
+      "pageOverflow": false,
+      "links": [
+        {
+          "x": 204,
+          "y": 144,
+          "right": 273.5625,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "Gains",
+          "href": "#progress",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 277.5625,
+          "y": 144,
+          "right": 347.140625,
+          "width": 69.578125,
+          "height": 50.375,
+          "label": "Body",
+          "href": "#body",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 351.140625,
+          "y": 144,
+          "right": 420.703125,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "History",
+          "href": "#history",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 424.703125,
+          "y": 144,
+          "right": 494.28125,
+          "width": 69.578125,
+          "height": 50.375,
+          "label": "Calendar",
+          "href": "#calendar",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 498.28125,
+          "y": 144,
+          "right": 567.84375,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "Goals",
+          "href": "#goals",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 571.84375,
+          "y": 144,
+          "right": 641.421875,
+          "width": 69.578125,
+          "height": 50.375,
+          "label": "Muscle map",
+          "href": "#muscles",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        },
+        {
+          "x": 645.421875,
+          "y": 144,
+          "right": 714.984375,
+          "width": 69.5625,
+          "height": 50.375,
+          "label": "Weekly review",
+          "href": "#review",
+          "scrollWidth": 70,
+          "clientWidth": 70
+        }
+      ]
+    }
+  ],
+  "interactions": [
+    {
+      "mode": "chromium",
+      "press": {
+        "transform": "matrix(1.0114, 0, 0, 0.969595, 0, 0)",
+        "x": "82.56186777456648%",
+        "y": "72.54901960784314%"
+      },
+      "frames": [
+        {
+          "x": 5,
+          "y": 5
+        },
+        {
+          "x": 5,
+          "y": 5
+        },
+        {
+          "x": 149.059,
+          "y": 34.4091
+        },
+        {
+          "x": 197.419,
+          "y": 44.2817
+        },
+        {
+          "x": 214.897,
+          "y": 47.8497
+        },
+        {
+          "x": 223.189,
+          "y": 49.5426
+        }
+      ]
+    },
+    {
+      "mode": "ios-css",
+      "press": {
+        "transform": "matrix(1.0114, 0, 0, 0.969596, 0, 0)",
+        "x": "82.56186777456648%",
+        "y": "72.54901960784314%"
+      },
+      "frames": [
+        {
+          "x": 5,
+          "y": 5
+        },
+        {
+          "x": 5,
+          "y": 5
+        },
+        {
+          "x": 149.021,
+          "y": 34.4014
+        },
+        {
+          "x": 204.85,
+          "y": 45.7986
+        },
+        {
+          "x": 214.908,
+          "y": 47.8521
+        },
+        {
+          "x": 223.195,
+          "y": 49.5438
+        }
+      ]
+    }
+  ],
+  "scope": "Fresh synthetic Chromium preview journals; real touch/keyboard, animations, media and workers. Chrome-iOS UA selects the CSS compatibility path, not the physical WebKit engine. Physical phones remain unverified."
+}

@@ -29,3 +29,17 @@ import './mobile-polish-identity.test.mjs';
 import './mobile-polish-atlas.test.mjs';
 import './mobile-polish-weekly-design.test.mjs';
 import './mobile-polish-settings-design.test.mjs';
+
+import './interactive-3d-charts.test.mjs';
+
+import './interactive-3d-audio.test.mjs';
+
+import './interactive-muscle-distribution.test.mjs';
+
+import './interactive-3d-model.test.mjs';
+
+import './interactive-3d-scenario-regions.test.mjs';
+
+import './anatomy-3d-integration.test.mjs';
+
+import './workout-menu.test.mjs';

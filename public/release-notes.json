@@ -1,12 +1,12 @@
 {
-  "version": "0.9.0",
+  "version": "0.10.0",
   "notes": [
-    "0.9.0 brings the new weekly report, Athletic Atlas, Aperture identity and organized mobile Settings.",
-    "Drag charts to inspect exact saved values and dates. Vertical page scrolling stays available.",
-    "Completing sets keeps the workout stable. Update controls wait for your explicit choice and preserve active work.",
-    "Weekly summaries group recorded work and six-week trends, respecting your week-start and unit preferences.",
-    "The selectable front/back anatomy keeps your existing muscle classifications and history.",
-    "Aperture appears in the header and themed icons. Home Screen icon refresh timing depends on your browser or operating system.",
-    "All Settings controls remain available by category. Coach is in development; saved Coach records and other personal data are retained."
+    "Gym Bro 0.10.0 brings interactive 3D anatomy, a clearer Focus workout and refined liquid-glass navigation.",
+    "Rotate and zoom the real 3D anatomy, select 14 familiar muscle groups and review your saved training. A stronger teal highlight selects both sides together, while smaller muscles share a simple group name. Drag to rotate and pinch to zoom in a minimal view.",
+    "The Balanced Training Panel keeps current-set logging, previous performance, progress and navigation within the mobile Focus view. Large text and the keyboard retain an accessible scrolling fallback.",
+    "Focus swipes follow your finger and settle with the selected expressive motion. Reduced Motion keeps transitions immediate.",
+    "Focus stays visible beside a compact workout menu. Existing workout tools remain available, and completed rest alerts have a large Dismiss Alert action.",
+    "Chart precision, outside-touch dismissal, weighted muscle distribution and rest-audio repairs remain included. Your history, photos, preferences and active workout are preserved.",
+    "Gains navigation now uses touch-responsive liquid glass, a softer floating selection and cleaner spacing. All seven sections stay visible without scrolling."
   ]
 }

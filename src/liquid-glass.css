@@ -1,5 +1,5 @@
 /* One material and interaction layer for every engine, including Chrome on iOS. */
-html[data-theme] :is(.mobile-nav,.advanced-rest,.exercise-glass-frame,.exercise-jump-nav,.sidebar nav,.optical-demo-lens)[data-liquid-motion]{isolation:isolate;background:transparent;border-color:transparent;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+html[data-theme] :is(.mobile-nav,.tracking-subnav,.advanced-rest,.exercise-glass-frame,.exercise-jump-nav,.sidebar nav,.optical-demo-lens)[data-liquid-motion]{isolation:isolate;background:transparent;border-color:transparent;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
 /* The optical frame stays outside the native horizontal scroll container. */
 .exercise-glass-frame{position:relative;border-radius:calc(var(--control-radius) + 10px)}
 html[data-theme] .exercise-glass-frame>.exercise-jump-nav{background:transparent;border-color:transparent;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none;overscroll-behavior-x:contain}
@@ -12,8 +12,9 @@ html[data-theme] [data-liquid-motion]>.liquid-surface::after{content:'';position
 html[data-theme] [data-liquid-pressed]>.liquid-surface::after{opacity:1}
 html[data-theme] :is([data-liquid-motion],.exercise-glass-frame>.exercise-jump-nav)>.liquid-selection{position:absolute;display:block;pointer-events:none;z-index:1;border-radius:17px;border:1px solid var(--glass-edge);background:rgb(var(--glass-rgb) / .12);box-shadow:inset 0 1px 0 var(--glass-rim),0 2px 8px #00000012;transform-origin:center}
 html[data-theme] .exercise-glass-frame>.exercise-jump-nav>.liquid-selection{transform-origin:left center}
+html[data-theme] .tracking-subnav[data-liquid-motion]>.liquid-selection{border-radius:18px;background:color-mix(in srgb,var(--surface) 68%,transparent);box-shadow:inset 0 1px 0 var(--glass-rim),0 2px 8px #14273314;transform-origin:left top}
 html[data-theme] [data-liquid-motion]>:not(.liquid-surface):not(.liquid-selection){position:relative;z-index:2}
-html[data-theme] .mobile-nav[data-liquid-motion] a[aria-current],html[data-theme] :is(.exercise-glass-frame,.exercise-jump-nav)[data-liquid-motion] button[aria-current]{background:transparent;border-color:transparent;box-shadow:none;color:var(--accent)}
+html[data-theme] :is(.mobile-nav,.tracking-subnav)[data-liquid-motion] a[aria-current],html[data-theme] :is(.exercise-glass-frame,.exercise-jump-nav)[data-liquid-motion] button[aria-current]{background:transparent;border-color:transparent;box-shadow:none;color:var(--accent)}
 html[data-theme] :is(.mobile-nav[data-liquid-motion] a,.exercise-glass-frame[data-liquid-motion] button,.exercise-jump-nav[data-liquid-motion] button,.advanced-rest[data-liquid-motion]){text-shadow:0 1px 1px var(--paper)}
 @media(prefers-reduced-motion:reduce){html[data-theme] [data-liquid-motion]>.liquid-surface::after{transition:none;background-position:0 0;opacity:.55}}
 @media(prefers-reduced-transparency:reduce){html[data-theme] [data-liquid-motion]>.liquid-surface{background:var(--surface);-webkit-backdrop-filter:none;backdrop-filter:none}html[data-theme] [data-liquid-motion]>.liquid-surface::after{display:none}}

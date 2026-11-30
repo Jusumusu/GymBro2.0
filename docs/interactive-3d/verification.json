@@ -1,0 +1,177 @@
+{
+  "branch": "feature/interactive-3d-muscle-map-focus-refinement",
+  "reviewedOn": "2026-11-28",
+  "stableMain": "beaa51fd0eb73a2e82e7f7bed968318df4451d87",
+  "stable": {
+    "version": "0.9.0",
+    "build": "2be4050f23d5",
+    "environment": "production"
+  },
+  "candidate": {
+    "version": "0.10.0",
+    "build": "fe90a003599d",
+    "environment": "preview"
+  },
+  "offlineAssetDigests": {
+    "production": 90,
+    "preview": 91
+  },
+  "gallery": {
+    "build": "67487911c52e",
+    "scope": "./review/",
+    "files": [
+      "../../../aperture-dark.svg",
+      "../../../aperture-light.svg",
+      "../../../dm-sans.woff",
+      "../assets/anatomy-male.glb",
+      "../MODEL_LICENSE.md",
+      "../model.js",
+      "../procedural-model.js",
+      "../renderer.js",
+      "DESIGN_NOTES.md",
+      "gallery.css",
+      "gallery.js",
+      "index.html",
+      "offline.js",
+      "../scenario-regions.js",
+      "../scenarios.js",
+      "../../../manrope.woff",
+      "../../../src/active-workout.js",
+      "../../../src/advanced-data.js",
+      "../../../src/analytics.js",
+      "../../../src/calendar.js",
+      "../../../src/engine.js",
+      "../../../src/exercise-catalog-weekly.js",
+      "../../../src/exercise-catalog.js",
+      "../../../src/exercise-definition.js",
+      "../../../src/exercise-equipment.js",
+      "../../../src/exercises.js",
+      "../../../src/extensions.js",
+      "../../../src/model.js",
+      "../../../src/muscle-contributions.js",
+      "../../../src/recurrence.js"
+    ],
+    "bytes": 2968363,
+    "excludes": "Application documents, database data, photos and updater state are not cached or changed."
+  },
+  "designApproval": {
+    "status": "Awaiting user selections in five areas; new anatomy, Focus, motion, menu and timer designs remain review-only.",
+    "refinement": "All anatomy concepts use calm non-flesh materials, clear individual-muscle borders and a separate cyan selection contour.",
+    "record": "USER_REFINEMENTS.md",
+    "mainMergeAuthorized": false
+  },
+  "model": {
+    "asset": "assets/anatomy-male.glb",
+    "bytes": 2545068,
+    "sourceCommit": "4120ee68b6604b8f2f69105d6de6166fad4734c4",
+    "sha256": "d80bebc4045069b660ca8e7afe599d76d15ccc7d96410b3727c600ef01d24e54",
+    "sourceMeshes": 221,
+    "sourceTriangles": 128917,
+    "license": "CC-BY-SA-4.0",
+    "canonicalGroups": 14,
+    "rightsAndChanges": "MODEL_LICENSE.md"
+  },
+  "unit": 378,
+  "backend": 9,
+  "browserSuites": {
+    "audio": {
+      "checks": 6,
+      "evidence": "artifacts/interactive-3d/audio/results.json"
+    },
+    "charts": {
+      "checks": 11,
+      "evidence": "artifacts/interactive-3d/charts/results.json"
+    },
+    "distribution": {
+      "checks": 6,
+      "evidence": "artifacts/interactive-3d/distribution/results.json"
+    },
+    "functional": {
+      "checks": 7,
+      "evidence": "artifacts/interactive-3d/functional/results.json",
+      "layouts": 16
+    },
+    "upgrade": {
+      "checks": 7,
+      "evidence": "artifacts/interactive-3d/upgrade/results.json"
+    },
+    "pwa": {
+      "checks": 10,
+      "evidence": "artifacts/interactive-3d/pwa/results.json"
+    },
+    "workout": {
+      "checks": 12,
+      "evidence": "artifacts/interactive-3d/workout/results.json"
+    },
+    "renderer": {
+      "checks": 14,
+      "evidence": "artifacts/interactive-3d/renderer/results.json"
+    },
+    "review": {
+      "checks": 12,
+      "evidence": "artifacts/interactive-3d/review/results.json",
+      "layouts": 384
+    },
+    "offline": {
+      "checks": 4,
+      "evidence": "artifacts/interactive-3d/offline/results.json"
+    },
+    "finalAnatomySelection": {
+      "checks": 1,
+      "views": 6,
+      "evidence": "artifacts/interactive-3d/review/anatomy-selection-results.json"
+    },
+    "retainedCharts": {
+      "checks": 10,
+      "layouts": 16,
+      "evidence": "artifacts/interactive-3d/charts/regression/results.json"
+    }
+  },
+  "performance": [
+    {
+      "concept": "a",
+      "triangles": 126922,
+      "drawCallsPerFrame": 440,
+      "nativeDragFrames": 60,
+      "cpuSubmissionP50": 0.4000000001396984,
+      "cpuSubmissionP95": 0.6000000000931323,
+      "devicePixelRatio": 3,
+      "renderPixelRatio": 1.648876404494382,
+      "gpuRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36"
+    },
+    {
+      "concept": "b",
+      "triangles": 121328,
+      "drawCallsPerFrame": 376,
+      "nativeDragFrames": 60,
+      "cpuSubmissionP50": 0.39999999990686774,
+      "cpuSubmissionP95": 1.1999999999534339,
+      "devicePixelRatio": 3,
+      "renderPixelRatio": 1.648876404494382,
+      "gpuRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36"
+    },
+    {
+      "concept": "c",
+      "triangles": 113413,
+      "drawCallsPerFrame": 328,
+      "nativeDragFrames": 60,
+      "cpuSubmissionP50": 0.39999999990686774,
+      "cpuSubmissionP95": 0.8000000000465661,
+      "devicePixelRatio": 3,
+      "renderPixelRatio": 1.648876404494382,
+      "gpuRenderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36"
+    }
+  ],
+  "storage": "Synthetic full journals, active workouts, preferences and private photo bytes retain separate production/preview scopes through real explicit updates and offline reopening. Gallery never opens a journal. No schema migration or exercise-ID rename.",
+  "publication": "Exact source/PR/native deployment receipts are maintained in the draft pull request after publication.",
+  "limits": [
+    "Chromium source-browser QA, including touch, pointer capture, Web Audio, workers and viewport emulation; physical iPhone/WebKit and Android are not certified.",
+    "CPU submission times on SwiftShader do not establish real-device GPU frame rate or power consumption.",
+    "External-player music ducking, background/locked-phone audio, physical speakers and Home Screen behavior are not certified.",
+    "Anatomical selections show existing canonical training-group totals. Known exercise illustrations use conservative named-region extents; separate anatomical-head workout histories are not invented.",
+    "The model is educational, with documented layer and rectus-sheath adaptations; clinical accuracy has not been certified."
+  ]
+}

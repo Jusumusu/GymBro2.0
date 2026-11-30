@@ -1,0 +1,87 @@
+{
+  "checks": [
+    "All six neutral anatomy views compile and select with unchanged contribution colors and counts; cyan contours identify selection separately."
+  ],
+  "selections": [
+    {
+      "key": "anatomy-a-light",
+      "outlineMeshes": [
+        "pectoralis_major_clavicular_left",
+        "pectoralis_major_clavicular_right",
+        "pectoralis_major_sternocostal_left",
+        "pectoralis_major_sternocostal_right",
+        "pectoralis_major_abdominal_left",
+        "pectoralis_major_abdominal_right"
+      ],
+      "fillUnchanged": true,
+      "countsUnchanged": true
+    },
+    {
+      "key": "anatomy-b-light",
+      "outlineMeshes": [
+        "pectoralis_major_clavicular_left",
+        "pectoralis_major_clavicular_right",
+        "pectoralis_major_sternocostal_left",
+        "pectoralis_major_sternocostal_right",
+        "pectoralis_major_abdominal_left",
+        "pectoralis_major_abdominal_right"
+      ],
+      "fillUnchanged": true,
+      "countsUnchanged": true
+    },
+    {
+      "key": "anatomy-c-light",
+      "outlineMeshes": [
+        "pectoralis_major_clavicular_left",
+        "pectoralis_major_clavicular_right",
+        "pectoralis_major_sternocostal_left",
+        "pectoralis_major_sternocostal_right",
+        "pectoralis_major_abdominal_left",
+        "pectoralis_major_abdominal_right"
+      ],
+      "fillUnchanged": true,
+      "countsUnchanged": true
+    },
+    {
+      "key": "anatomy-a-dark",
+      "outlineMeshes": [
+        "pectoralis_major_clavicular_left",
+        "pectoralis_major_clavicular_right",
+        "pectoralis_major_sternocostal_left",
+        "pectoralis_major_sternocostal_right",
+        "pectoralis_major_abdominal_left",
+        "pectoralis_major_abdominal_right"
+      ],
+      "fillUnchanged": true,
+      "countsUnchanged": true
+    },
+    {
+      "key": "anatomy-b-dark",
+      "outlineMeshes": [
+        "pectoralis_major_clavicular_left",
+        "pectoralis_major_clavicular_right",
+        "pectoralis_major_sternocostal_left",
+        "pectoralis_major_sternocostal_right",
+        "pectoralis_major_abdominal_left",
+        "pectoralis_major_abdominal_right"
+      ],
+      "fillUnchanged": true,
+      "countsUnchanged": true
+    },
+    {
+      "key": "anatomy-c-dark",
+      "outlineMeshes": [
+        "pectoralis_major_clavicular_left",
+        "pectoralis_major_clavicular_right",
+        "pectoralis_major_sternocostal_left",
+        "pectoralis_major_sternocostal_right",
+        "pectoralis_major_abdominal_left",
+        "pectoralis_major_abdominal_right"
+      ],
+      "fillUnchanged": true,
+      "countsUnchanged": true
+    }
+  ],
+  "errors": [],
+  "scope": "Fresh Chromium source-gallery verification after final selection shader change; existing responsive matrix remains valid."
+}

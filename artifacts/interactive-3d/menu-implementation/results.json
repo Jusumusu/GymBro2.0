@@ -1,0 +1,1349 @@
+{
+  "checks": [
+    "Normal menu keyboard, close, pointer and touch dismissal retain the exact edited field and perform zero journal writes",
+    "Normal route/remount removes stale menu visibility and anchors",
+    "Focus menu keyboard, close, pointer and touch dismissal retain the exact edited field and perform zero journal writes",
+    "Focus route/remount removes stale menu visibility and anchors",
+    "Both themes and views keep every 44px menu action within six phone/desktop/keyboard viewports with vertical scrolling on short screens",
+    "All eight existing handlers execute through the actual normal and Focus menus, with capture-phase closure before dispatch and saved history preserved",
+    "Focus skip/full-workout and existing saved-session Save changes retain their original behavior",
+    "Application teardown closes the panel and removes the menu event listeners",
+    "No browser runtime exceptions"
+  ],
+  "handlers": [
+    {
+      "focus": false,
+      "action": "time-dialog",
+      "closedBeforeDispatch": true
+    },
+    {
+      "focus": false,
+      "action": "rest-settings",
+      "closedBeforeDispatch": true
+    },
+    {
+      "focus": false,
+      "action": "pick-exercise",
+      "closedBeforeDispatch": true
+    },
+    {
+      "focus": false,
+      "action": "session-details",
+      "closedBeforeDispatch": true
+    },
+    {
+      "focus": false,
+      "action": "recovery-dialog",
+      "closedBeforeDispatch": true
+    },
+    {
+      "focus": false,
+      "action": "plates-dialog",
+      "closedBeforeDispatch": true
+    },
+    {
+      "focus": false,
+      "action": "discard",
+      "closedBeforeDispatch": true
+    },
+    {
+      "focus": false,
+      "action": "finish",
+      "closedBeforeDispatch": true
+    },
+    {
+      "focus": true,
+      "action": "time-dialog",
+      "closedBeforeDispatch": true
+    },
+    {
+      "focus": true,
+      "action": "rest-settings",
+      "closedBeforeDispatch": true
+    },
+    {
+      "focus": true,
+      "action": "pick-exercise",
+      "closedBeforeDispatch": true
+    },
+    {
+      "focus": true,
+      "action": "session-details",
+      "closedBeforeDispatch": true
+    },
+    {
+      "focus": true,
+      "action": "recovery-dialog",
+      "closedBeforeDispatch": true
+    },
+    {
+      "focus": true,
+      "action": "plates-dialog",
+      "closedBeforeDispatch": true
+    },
+    {
+      "focus": true,
+      "action": "discard",
+      "closedBeforeDispatch": true
+    },
+    {
+      "focus": true,
+      "action": "finish",
+      "closedBeforeDispatch": true
+    }
+  ],
+  "geometry": [
+    {
+      "theme": "light",
+      "focus": false,
+      "width": 292,
+      "height": 256,
+      "x": 12,
+      "y": 108.92115020751953,
+      "right": 304,
+      "bottom": 364.92115020751953,
+      "client": 254,
+      "scroll": 504,
+      "horizontal": false,
+      "items": [
+        {
+          "action": "time-dialog",
+          "height": 44
+        },
+        {
+          "action": "rest-settings",
+          "height": 44
+        },
+        {
+          "action": "pick-exercise",
+          "height": 44
+        },
+        {
+          "action": "session-details",
+          "height": 44
+        },
+        {
+          "action": "recovery-dialog",
+          "height": 44
+        },
+        {
+          "action": "plates-dialog",
+          "height": 44
+        },
+        {
+          "action": "discard",
+          "height": 44
+        },
+        {
+          "action": "finish",
+          "height": 44
+        }
+      ],
+      "pageOverflow": false
+    },
+    {
+      "theme": "light",
+      "focus": false,
+      "width": 292,
+      "height": 330.703125,
+      "x": 61,
+      "y": 326.296875,
+      "right": 353,
+      "bottom": 657,
+      "client": 329,
+      "scroll": 504,
+      "horizontal": false,
+      "items": [
+        {
+          "action": "time-dialog",
+          "height": 44
+        },
+        {
+          "action": "rest-settings",
+          "height": 44
+        },
+        {
+          "action": "pick-exercise",
+          "height": 44
+        },
+        {
+          "action": "session-details",
+          "height": 44
+        },
+        {
+          "action": "recovery-dialog",
+          "height": 44
+        },
+        {
+          "action": "plates-dialog",
+          "height": 44
+        },
+        {
+          "action": "discard",
+          "height": 44
+        },
+        {
+          "action": "finish",
+          "height": 44
+        }
+      ],
+      "pageOverflow": false
+    },
+    {
+      "theme": "light",
+      "focus": false,
+      "width": 292,
+      "height": 505.78125,
+      "x": 76,
+      "y": 326.296875,
+      "right": 368,
+      "bottom": 832.078125,
+      "client": 504,
+      "scroll": 504,
+      "horizontal": false,
+      "items": [
+        {
+          "action": "time-dialog",
+          "height": 44
+        },
+        {
+          "action": "rest-settings",
+          "height": 44
+        },
+        {
+          "action": "pick-exercise",
+          "height": 44
+        },
+        {
+          "action": "session-details",
+          "height": 44
+        },
+        {
+          "action": "recovery-dialog",
+          "height": 44
+        },
+        {
+          "action": "plates-dialog",
+          "height": 44
+        },
+        {
+          "action": "discard",
+          "height": 44
+        },
+        {
+          "action": "finish",
+          "height": 44
+        }
+      ],
+      "pageOverflow": false
+    },
+    {
+      "theme": "light",
+      "focus": false,
+      "width": 292,
+      "height": 403.703125,
+      "x": 116,
+      "y": 326.296875,
+      "right": 408,
+      "bottom": 730,
+      "client": 402,
+      "scroll": 504,
+      "horizontal": false,
+      "items": [
+        {
+          "action": "time-dialog",
+          "height": 44
+        },
+        {
+          "action": "rest-settings",
+          "height": 44
+        },
+        {
+          "action": "pick-exercise",
+          "height": 44
+        },
+        {
+          "action": "session-details",
+          "height": 44
+        },
+        {
+          "action": "recovery-dialog",
+          "height": 44
+        },
+        {
+          "action": "plates-dialog",
+          "height": 44
+        },
+        {
+          "action": "discard",
+          "height": 44
+        },
+        {
+          "action": "finish",
+          "height": 44
+        }
+      ],
+      "pageOverflow": false
+    },
+    {
+      "theme": "light",
+      "focus": false,
+      "width": 292,
+      "height": 121.703125,
+      "x": 76,
+      "y": 188.296875,
+      "right": 368,
+      "bottom": 310,
+      "client": 120,
+      "scroll": 504,
+      "horizontal": false,
+      "items": [
+        {
+          "action": "time-dialog",
+          "height": 44
+        },
+        {
+          "action": "rest-settings",
+          "height": 44
+        },
+        {
+          "action": "pick-exercise",
+          "height": 44
+        },
+        {
+          "action": "session-details",
+          "height": 44
+        },
+        {
+          "action": "recovery-dialog",
+          "height": 44
+        },
+        {
+          "action": "plates-dialog",
+          "height": 44
+        },
+        {
+          "action": "discard",
+          "height": 44
+        },
+        {
+          "action": "finish",
+          "height": 44
+        }
+      ],
+      "pageOverflow": false
+    },
+    {
+      "theme": "light",
+      "focus": false,
+      "width": 292,
+      "height": 505.78125,
+      "x": 1071.5,
+      "y": 170.90625,
+      "right": 1363.5,
+      "bottom": 676.6875,
+      "client": 504,
+      "scroll": 504,
+      "horizontal": false,
+      "items": [
+        {
+          "action": "time-dialog",
+          "height": 44
+        },
+        {
+          "action": "rest-settings",
+          "height": 44
+        },
+        {
+          "action": "pick-exercise",
+          "height": 44
+        },
+        {
+          "action": "session-details",
+          "height": 44
+        },
+        {
+          "action": "recovery-dialog",
+          "height": 44
+        },
+        {
+          "action": "plates-dialog",
+          "height": 44
+        },
+        {
+          "action": "discard",
+          "height": 44
+        },
+        {
+          "action": "finish",
+          "height": 44
+        }
+      ],
+      "pageOverflow": false
+    },
+    {
+      "theme": "light",
+      "focus": true,
+      "width": 292,
+      "height": 466,
+      "x": 18,
+      "y": 92,
+      "right": 310,
+      "bottom": 558,
+      "client": 464,
+      "scroll": 620,
+      "horizontal": false,
+      "items": [
+        {
+          "action": "time-dialog",
+          "height": 44
+        },
+        {
+          "action": "rest-settings",
+          "height": 44
+        },
+        {
+          "action": "pick-exercise",
+          "height": 44
+        },
+        {
+          "action": "session-details",
+          "height": 44
+        },
+        {
+          "action": "recovery-dialog",
+          "height": 44
+        },
+        {
+          "action": "plates-dialog",
+          "height": 44
+        },
+        {
+          "action": "discard",
+          "height": 44
+        },
+        {
+          "action": "finish",
+          "height": 44
+        },
+        {
+          "action": "focus-skip",
+          "height": 44
+        },
+        {
+          "action": "focus-exit",
+          "height": 44
+        }
+      ],
+      "pageOverflow": false
+    },
+    {
+      "theme": "light",
+      "focus": true,
+      "width": 292,
+      "height": 565,
+      "x": 67,
+      "y": 92,
+      "right": 359,
+      "bottom": 657,
+      "client": 563,
+      "scroll": 620,
+      "horizontal": false,
+      "items": [
+        {
+          "action": "time-dialog",
+          "height": 44
+        },
+        {
+          "action": "rest-settings",
+          "height": 44
+        },
+        {
+          "action": "pick-exercise",
+          "height": 44
+        },
+        {
+          "action": "session-details",
+          "height": 44
+        },
+        {
+          "action": "recovery-dialog",
+          "height": 44
+        },
+        {
+          "action": "plates-dialog",
+          "height": 44
+        },
+        {
+          "action": "discard",
+          "height": 44
+        },
+        {
+          "action": "finish",
+          "height": 44
+        },
+        {
+          "action": "focus-skip",
+          "height": 44
+        },
+        {
+          "action": "focus-exit",
+          "height": 44
+        }
+      ],
+      "pageOverflow": false
+    },
+    {
+      "theme": "light",
+      "focus": true,
+      "width": 292,
+      "height": 622.375,
+      "x": 82,
+      "y": 92,
+      "right": 374,
+      "bottom": 714.375,
+      "client": 620,
+      "scroll": 620,
+      "horizontal": false,
+      "items": [
+        {
+          "action": "time-dialog",
+          "height": 44
+        },
+        {
+          "action": "rest-settings",
+          "height": 44
+        },
+        {
+          "action": "pick-exercise",
+          "height": 44
+        },
+        {
+          "action": "session-details",
+          "height": 44
+        },
+        {
+          "action": "recovery-dialog",
+          "height": 44
+        },
+        {
+          "action": "plates-dialog",
+          "height": 44
+        },
+        {
+          "action": "discard",
+          "height": 44
+        },
+        {
+          "action": "finish",
+          "height": 44
+        },
+        {
+          "action": "focus-skip",
+          "height": 44
+        },
+        {
+          "action": "focus-exit",
+          "height": 44
+        }
+      ],
+      "pageOverflow": false
+    },
+    {
+      "theme": "light",
+      "focus": true,
+      "width": 292,
+      "height": 622.375,
+      "x": 122,
+      "y": 92,
+      "right": 414,
+      "bottom": 714.375,
+      "client": 620,
+      "scroll": 620,
+      "horizontal": false,
+      "items": [
+        {
+          "action": "time-dialog",
+          "height": 44
+        },
+        {
+          "action": "rest-settings",
+          "height": 44
+        },
+        {
+          "action": "pick-exercise",
+          "height": 44
+        },
+        {
+          "action": "session-details",
+          "height": 44
+        },
+        {
+          "action": "recovery-dialog",
+          "height": 44
+        },
+        {
+          "action": "plates-dialog",
+          "height": 44
+        },
+        {
+          "action": "discard",
+          "height": 44
+        },
+        {
+          "action": "finish",
+          "height": 44
+        },
+        {
+          "action": "focus-skip",
+          "height": 44
+        },
+        {
+          "action": "focus-exit",
+          "height": 44
+        }
+      ],
+      "pageOverflow": false
+    },
+    {
+      "theme": "light",
+      "focus": true,
+      "width": 292,
+      "height": 218,
+      "x": 82,
+      "y": 92,
+      "right": 374,
+      "bottom": 310,
+      "client": 216,
+      "scroll": 620,
+      "horizontal": false,
+      "items": [
+        {
+          "action": "time-dialog",
+          "height": 44
+        },
+        {
+          "action": "rest-settings",
+          "height": 44
+        },
+        {
+          "action": "pick-exercise",
+          "height": 44
+        },
+        {
+          "action": "session-details",
+          "height": 44
+        },
+        {
+          "action": "recovery-dialog",
+          "height": 44
+        },
+        {
+          "action": "plates-dialog",
+          "height": 44
+        },
+        {
+          "action": "discard",
+          "height": 44
+        },
+        {
+          "action": "finish",
+          "height": 44
+        },
+        {
+          "action": "focus-skip",
+          "height": 44
+        },
+        {
+          "action": "focus-exit",
+          "height": 44
+        }
+      ],
+      "pageOverflow": false
+    },
+    {
+      "theme": "light",
+      "focus": true,
+      "width": 292,
+      "height": 622.375,
+      "x": 728,
+      "y": 92,
+      "right": 1020,
+      "bottom": 714.375,
+      "client": 620,
+      "scroll": 620,
+      "horizontal": false,
+      "items": [
+        {
+          "action": "time-dialog",
+          "height": 44
+        },
+        {
+          "action": "rest-settings",
+          "height": 44
+        },
+        {
+          "action": "pick-exercise",
+          "height": 44
+        },
+        {
+          "action": "session-details",
+          "height": 44
+        },
+        {
+          "action": "recovery-dialog",
+          "height": 44
+        },
+        {
+          "action": "plates-dialog",
+          "height": 44
+        },
+        {
+          "action": "discard",
+          "height": 44
+        },
+        {
+          "action": "finish",
+          "height": 44
+        },
+        {
+          "action": "focus-skip",
+          "height": 44
+        },
+        {
+          "action": "focus-exit",
+          "height": 44
+        }
+      ],
+      "pageOverflow": false
+    },
+    {
+      "theme": "dark",
+      "focus": false,
+      "width": 292,
+      "height": 254.671875,
+      "x": 12,
+      "y": 10,
+      "right": 304,
+      "bottom": 264.671875,
+      "client": 253,
+      "scroll": 504,
+      "horizontal": false,
+      "items": [
+        {
+          "action": "time-dialog",
+          "height": 44
+        },
+        {
+          "action": "rest-settings",
+          "height": 44
+        },
+        {
+          "action": "pick-exercise",
+          "height": 44
+        },
+        {
+          "action": "session-details",
+          "height": 44
+        },
+        {
+          "action": "recovery-dialog",
+          "height": 44
+        },
+        {
+          "action": "plates-dialog",
+          "height": 44
+        },
+        {
+          "action": "discard",
+          "height": 44
+        },
+        {
+          "action": "finish",
+          "height": 44
+        }
+      ],
+      "pageOverflow": false
+    },
+    {
+      "theme": "dark",
+      "focus": false,
+      "width": 292,
+      "height": 330.703125,
+      "x": 61,
+      "y": 326.296875,
+      "right": 353,
+      "bottom": 657,
+      "client": 329,
+      "scroll": 504,
+      "horizontal": false,
+      "items": [
+        {
+          "action": "time-dialog",
+          "height": 44
+        },
+        {
+          "action": "rest-settings",
+          "height": 44
+        },
+        {
+          "action": "pick-exercise",
+          "height": 44
+        },
+        {
+          "action": "session-details",
+          "height": 44
+        },
+        {
+          "action": "recovery-dialog",
+          "height": 44
+        },
+        {
+          "action": "plates-dialog",
+          "height": 44
+        },
+        {
+          "action": "discard",
+          "height": 44
+        },
+        {
+          "action": "finish",
+          "height": 44
+        }
+      ],
+      "pageOverflow": false
+    },
+    {
+      "theme": "dark",
+      "focus": false,
+      "width": 292,
+      "height": 505.78125,
+      "x": 76,
+      "y": 326.296875,
+      "right": 368,
+      "bottom": 832.078125,
+      "client": 504,
+      "scroll": 504,
+      "horizontal": false,
+      "items": [
+        {
+          "action": "time-dialog",
+          "height": 44
+        },
+        {
+          "action": "rest-settings",
+          "height": 44
+        },
+        {
+          "action": "pick-exercise",
+          "height": 44
+        },
+        {
+          "action": "session-details",
+          "height": 44
+        },
+        {
+          "action": "recovery-dialog",
+          "height": 44
+        },
+        {
+          "action": "plates-dialog",
+          "height": 44
+        },
+        {
+          "action": "discard",
+          "height": 44
+        },
+        {
+          "action": "finish",
+          "height": 44
+        }
+      ],
+      "pageOverflow": false
+    },
+    {
+      "theme": "dark",
+      "focus": false,
+      "width": 292,
+      "height": 403.703125,
+      "x": 116,
+      "y": 326.296875,
+      "right": 408,
+      "bottom": 730,
+      "client": 402,
+      "scroll": 504,
+      "horizontal": false,
+      "items": [
+        {
+          "action": "time-dialog",
+          "height": 44
+        },
+        {
+          "action": "rest-settings",
+          "height": 44
+        },
+        {
+          "action": "pick-exercise",
+          "height": 44
+        },
+        {
+          "action": "session-details",
+          "height": 44
+        },
+        {
+          "action": "recovery-dialog",
+          "height": 44
+        },
+        {
+          "action": "plates-dialog",
+          "height": 44
+        },
+        {
+          "action": "discard",
+          "height": 44
+        },
+        {
+          "action": "finish",
+          "height": 44
+        }
+      ],
+      "pageOverflow": false
+    },
+    {
+      "theme": "dark",
+      "focus": false,
+      "width": 292,
+      "height": 121.703125,
+      "x": 76,
+      "y": 188.296875,
+      "right": 368,
+      "bottom": 310,
+      "client": 120,
+      "scroll": 504,
+      "horizontal": false,
+      "items": [
+        {
+          "action": "time-dialog",
+          "height": 44
+        },
+        {
+          "action": "rest-settings",
+          "height": 44
+        },
+        {
+          "action": "pick-exercise",
+          "height": 44
+        },
+        {
+          "action": "session-details",
+          "height": 44
+        },
+        {
+          "action": "recovery-dialog",
+          "height": 44
+        },
+        {
+          "action": "plates-dialog",
+          "height": 44
+        },
+        {
+          "action": "discard",
+          "height": 44
+        },
+        {
+          "action": "finish",
+          "height": 44
+        }
+      ],
+      "pageOverflow": false
+    },
+    {
+      "theme": "dark",
+      "focus": false,
+      "width": 292,
+      "height": 505.78125,
+      "x": 1071.5,
+      "y": 170.90625,
+      "right": 1363.5,
+      "bottom": 676.6875,
+      "client": 504,
+      "scroll": 504,
+      "horizontal": false,
+      "items": [
+        {
+          "action": "time-dialog",
+          "height": 44
+        },
+        {
+          "action": "rest-settings",
+          "height": 44
+        },
+        {
+          "action": "pick-exercise",
+          "height": 44
+        },
+        {
+          "action": "session-details",
+          "height": 44
+        },
+        {
+          "action": "recovery-dialog",
+          "height": 44
+        },
+        {
+          "action": "plates-dialog",
+          "height": 44
+        },
+        {
+          "action": "discard",
+          "height": 44
+        },
+        {
+          "action": "finish",
+          "height": 44
+        }
+      ],
+      "pageOverflow": false
+    },
+    {
+      "theme": "dark",
+      "focus": true,
+      "width": 292,
+      "height": 466,
+      "x": 18,
+      "y": 92,
+      "right": 310,
+      "bottom": 558,
+      "client": 464,
+      "scroll": 620,
+      "horizontal": false,
+      "items": [
+        {
+          "action": "time-dialog",
+          "height": 44
+        },
+        {
+          "action": "rest-settings",
+          "height": 44
+        },
+        {
+          "action": "pick-exercise",
+          "height": 44
+        },
+        {
+          "action": "session-details",
+          "height": 44
+        },
+        {
+          "action": "recovery-dialog",
+          "height": 44
+        },
+        {
+          "action": "plates-dialog",
+          "height": 44
+        },
+        {
+          "action": "discard",
+          "height": 44
+        },
+        {
+          "action": "finish",
+          "height": 44
+        },
+        {
+          "action": "focus-skip",
+          "height": 44
+        },
+        {
+          "action": "focus-exit",
+          "height": 44
+        }
+      ],
+      "pageOverflow": false
+    },
+    {
+      "theme": "dark",
+      "focus": true,
+      "width": 292,
+      "height": 565,
+      "x": 67,
+      "y": 92,
+      "right": 359,
+      "bottom": 657,
+      "client": 563,
+      "scroll": 620,
+      "horizontal": false,
+      "items": [
+        {
+          "action": "time-dialog",
+          "height": 44
+        },
+        {
+          "action": "rest-settings",
+          "height": 44
+        },
+        {
+          "action": "pick-exercise",
+          "height": 44
+        },
+        {
+          "action": "session-details",
+          "height": 44
+        },
+        {
+          "action": "recovery-dialog",
+          "height": 44
+        },
+        {
+          "action": "plates-dialog",
+          "height": 44
+        },
+        {
+          "action": "discard",
+          "height": 44
+        },
+        {
+          "action": "finish",
+          "height": 44
+        },
+        {
+          "action": "focus-skip",
+          "height": 44
+        },
+        {
+          "action": "focus-exit",
+          "height": 44
+        }
+      ],
+      "pageOverflow": false
+    },
+    {
+      "theme": "dark",
+      "focus": true,
+      "width": 292,
+      "height": 622.375,
+      "x": 82,
+      "y": 92,
+      "right": 374,
+      "bottom": 714.375,
+      "client": 620,
+      "scroll": 620,
+      "horizontal": false,
+      "items": [
+        {
+          "action": "time-dialog",
+          "height": 44
+        },
+        {
+          "action": "rest-settings",
+          "height": 44
+        },
+        {
+          "action": "pick-exercise",
+          "height": 44
+        },
+        {
+          "action": "session-details",
+          "height": 44
+        },
+        {
+          "action": "recovery-dialog",
+          "height": 44
+        },
+        {
+          "action": "plates-dialog",
+          "height": 44
+        },
+        {
+          "action": "discard",
+          "height": 44
+        },
+        {
+          "action": "finish",
+          "height": 44
+        },
+        {
+          "action": "focus-skip",
+          "height": 44
+        },
+        {
+          "action": "focus-exit",
+          "height": 44
+        }
+      ],
+      "pageOverflow": false
+    },
+    {
+      "theme": "dark",
+      "focus": true,
+      "width": 292,
+      "height": 622.375,
+      "x": 122,
+      "y": 92,
+      "right": 414,
+      "bottom": 714.375,
+      "client": 620,
+      "scroll": 620,
+      "horizontal": false,
+      "items": [
+        {
+          "action": "time-dialog",
+          "height": 44
+        },
+        {
+          "action": "rest-settings",
+          "height": 44
+        },
+        {
+          "action": "pick-exercise",
+          "height": 44
+        },
+        {
+          "action": "session-details",
+          "height": 44
+        },
+        {
+          "action": "recovery-dialog",
+          "height": 44
+        },
+        {
+          "action": "plates-dialog",
+          "height": 44
+        },
+        {
+          "action": "discard",
+          "height": 44
+        },
+        {
+          "action": "finish",
+          "height": 44
+        },
+        {
+          "action": "focus-skip",
+          "height": 44
+        },
+        {
+          "action": "focus-exit",
+          "height": 44
+        }
+      ],
+      "pageOverflow": false
+    },
+    {
+      "theme": "dark",
+      "focus": true,
+      "width": 292,
+      "height": 218,
+      "x": 82,
+      "y": 92,
+      "right": 374,
+      "bottom": 310,
+      "client": 216,
+      "scroll": 620,
+      "horizontal": false,
+      "items": [
+        {
+          "action": "time-dialog",
+          "height": 44
+        },
+        {
+          "action": "rest-settings",
+          "height": 44
+        },
+        {
+          "action": "pick-exercise",
+          "height": 44
+        },
+        {
+          "action": "session-details",
+          "height": 44
+        },
+        {
+          "action": "recovery-dialog",
+          "height": 44
+        },
+        {
+          "action": "plates-dialog",
+          "height": 44
+        },
+        {
+          "action": "discard",
+          "height": 44
+        },
+        {
+          "action": "finish",
+          "height": 44
+        },
+        {
+          "action": "focus-skip",
+          "height": 44
+        },
+        {
+          "action": "focus-exit",
+          "height": 44
+        }
+      ],
+      "pageOverflow": false
+    },
+    {
+      "theme": "dark",
+      "focus": true,
+      "width": 292,
+      "height": 622.375,
+      "x": 728,
+      "y": 92,
+      "right": 1020,
+      "bottom": 714.375,
+      "client": 620,
+      "scroll": 620,
+      "horizontal": false,
+      "items": [
+        {
+          "action": "time-dialog",
+          "height": 44
+        },
+        {
+          "action": "rest-settings",
+          "height": 44
+        },
+        {
+          "action": "pick-exercise",
+          "height": 44
+        },
+        {
+          "action": "session-details",
+          "height": 44
+        },
+        {
+          "action": "recovery-dialog",
+          "height": 44
+        },
+        {
+          "action": "plates-dialog",
+          "height": 44
+        },
+        {
+          "action": "discard",
+          "height": 44
+        },
+        {
+          "action": "finish",
+          "height": 44
+        },
+        {
+          "action": "focus-skip",
+          "height": 44
+        },
+        {
+          "action": "focus-exit",
+          "height": 44
+        }
+      ],
+      "pageOverflow": false
+    }
+  ],
+  "errors": [],
+  "candidateDigest": "aed59dea0c64acb1f353f38ff70ece70fb363ba06e218fcdc6be3c940c11dbec",
+  "snapshot": "/tmp/gymbro-menu-candidate-ZStPBB",
+  "scope": "Fresh copied source candidate, isolated preview database, synthetic journal and fresh Chromium profile; actual app handlers and native keyboard/pointer/touch events."
+}

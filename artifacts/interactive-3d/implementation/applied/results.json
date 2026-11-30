@@ -1,0 +1,79 @@
+{
+  "release": {
+    "version": "0.10.0",
+    "build": "04e82e2e713c"
+  },
+  "checks": [
+    "Actual Focus C exposes logging, previous context and navigation within the mobile viewport",
+    "Native Motion C swipe navigates the saved draft while retaining the Focus shell, stage and every entered value",
+    "Native set completion persists exactly one set without remounting the Focus shell or changing history",
+    "Both themes render selected Anatomy B, Focus C, Menu A and Timer B with exact real controls and no menu/selection journal writes",
+    "Gains retains corrected distribution and the dedicated Weekly Review remains available after the visual integration",
+    "The verified installed app loads real 3D anatomy offline while retaining the complete journal and active workout"
+  ],
+  "captures": [
+    "focus-light",
+    "menu-light",
+    "timer-light",
+    "anatomy-light",
+    "focus-dark",
+    "menu-dark",
+    "timer-dark",
+    "anatomy-dark"
+  ],
+  "geometry": {
+    "overflow": false,
+    "items": [
+      {
+        "left": 16,
+        "top": 205,
+        "right": 364,
+        "bottom": 237.1875,
+        "width": 348,
+        "height": 32.1875
+      },
+      {
+        "left": 31,
+        "top": 383.15625,
+        "right": 152.609375,
+        "bottom": 441.15625,
+        "width": 121.609375,
+        "height": 58
+      },
+      {
+        "left": 160.609375,
+        "top": 383.15625,
+        "right": 261.9375,
+        "bottom": 441.15625,
+        "width": 101.328125,
+        "height": 58
+      },
+      {
+        "left": 269.9375,
+        "top": 383.15625,
+        "right": 348.984375,
+        "bottom": 441.15625,
+        "width": 79.046875,
+        "height": 58
+      },
+      {
+        "left": 31,
+        "top": 453.15625,
+        "right": 349,
+        "bottom": 501.15625,
+        "width": 318,
+        "height": 48
+      },
+      {
+        "left": 16,
+        "top": 790,
+        "right": 374,
+        "bottom": 834,
+        "width": 358,
+        "height": 44
+      }
+    ]
+  },
+  "errors": [],
+  "scope": "Actual integrated app in Chromium with trusted touch, one real worker, fresh synthetic preview journal and both themes; physical iPhone/WebKit not certified."
+}

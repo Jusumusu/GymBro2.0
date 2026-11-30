@@ -1,0 +1,17 @@
+{
+  "checks": [
+    "Native touch dragging survives pointer-capture transfer, selects recorded dates, and formats readouts without rounding source records",
+    "An outside finger tap dismisses the tooltip immediately and leaves the intended control’s pointer events unconsumed",
+    "Inspecting another graph leaves one active tooltip across shared chart instances",
+    "Touching a chart caption outside its plot dismisses the pinned plot readout",
+    "Scrolling the page removes the tooltip and cancels any pending overlay render",
+    "Keyboard inspection remains available and Escape dismisses its active selection",
+    "Moving keyboard focus to a different control dismisses the tooltip without consuming focus",
+    "Mouse hover leaves naturally while clicked selections remain pinned until an outside click",
+    "Route changes remove stale overlays; returning creates a working new inspector",
+    "Thirty mount/select/pending-frame/destroy cycles clean up safely without disabling remaining charts",
+    "Both themes retain one-decimal chart displays and every source workout/body record through all interactions"
+  ],
+  "errors": [],
+  "scope": "Fresh Chromium source application, native CDP touch/mouse/key input, synthetic records, lifecycle and exact stored-data assertions; physical iOS/Android not certified."
+}

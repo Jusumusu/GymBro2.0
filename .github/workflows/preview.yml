@@ -1,14 +1,14 @@
-name: Deploy isolated mobile polish preview
+name: Deploy isolated interactive anatomy preview
 on:
   push:
-    branches: [feature/mobile-polish-muscle-map-refresh]
+    branches: [feature/interactive-3d-muscle-map-focus-refinement]
     paths:
       - 'src/**'
       - 'public/**'
       - 'server/**'
       - 'scripts/**'
       - 'tests/**'
-      - 'docs/mobile-polish/**'
+      - 'docs/interactive-3d/**'
       - 'index.html'
       - 'package.json'
       - '.github/workflows/preview.yml'
@@ -22,7 +22,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   build:
-    if: github.ref == 'refs/heads/feature/mobile-polish-muscle-map-refresh'
+    if: github.ref == 'refs/heads/feature/interactive-3d-muscle-map-focus-refinement'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -58,19 +58,19 @@ jobs:
           const stable=JSON.parse(readFileSync('site/version.json','utf8'));
           const preview=JSON.parse(readFileSync('site/preview/version.json','utf8'));
           appendFileSync(process.env.GITHUB_STEP_SUMMARY,[
-            '## Mobile polish branch preview',
+            '## Interactive anatomy branch preview',
             `Branch: ${process.env.GITHUB_REF_NAME}; commit: ${process.env.GITHUB_SHA}`,
             `Production root: ${stable.version} (${stable.build}), byte-identical to main.`,
             `Isolated /preview/: ${preview.version} (${preview.build}).`,
             '',
             'Deployment uses the existing protected github-pages environment.',
-            'If GitHub rejects the branch before the deploy job starts, a repository owner must allow feature/mobile-polish-muscle-map-refresh in Settings → Environments → github-pages → Deployment branches and tags.',
-            'Re-running an older workflow run reuses its original commit and branch; use this mobile polish run or dispatch this workflow on the mobile polish branch.',
+            'If GitHub rejects the branch before the deploy job starts, a repository owner must allow feature/interactive-3d-muscle-map-focus-refinement in Settings → Environments → github-pages → Deployment branches and tags.',
+            'Re-running an older workflow run reuses its original commit and branch; use this interactive anatomy run or dispatch this workflow on the mobile polish branch.',
             '',
           ].join('\n\n'));
           NODE
   deploy:
-    if: github.ref == 'refs/heads/feature/mobile-polish-muscle-map-refresh'
+    if: github.ref == 'refs/heads/feature/interactive-3d-muscle-map-focus-refinement'
     needs: build
     runs-on: ubuntu-latest
     timeout-minutes: 15

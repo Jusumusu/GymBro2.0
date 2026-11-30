@@ -1,0 +1,117 @@
+/* Approved Focus C — Balanced Training Panel and Timer B — Compact Floating Alert. */
+html[data-theme] body.focus-mode{overflow:hidden}
+html[data-theme] body.focus-mode .workspace{margin:0}
+html[data-theme] body.focus-mode #main{padding:8px 16px 10px;max-width:800px;animation:none}
+html[data-theme] body.focus-mode .focus-workout{display:flex;flex-direction:column;gap:10px;height:var(--focus-viewport-height,calc(100dvh - 50px));min-height:0;max-width:600px;padding:0;margin:auto;overflow:visible}
+.focus-session-header{display:flex;align-items:center;justify-content:space-between;gap:10px;flex:none;min-height:44px;position:relative;z-index:20}
+.focus-session-title{min-width:0;flex:1}
+html[data-theme] .focus-session-title h1{font:600 .8125rem/1.35 var(--sans);letter-spacing:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.focus-session-title .saved-status{display:block;font-size:.625rem;margin-top:3px;color:var(--muted)}
+html[data-theme] .focus-workout .focus-session-tools{position:relative;inset:auto;padding:0;margin:0;flex:none;z-index:2}
+html[data-theme] .focus-session-tools .workout-navigation{margin:0;padding:0}
+html[data-theme] .focus-session-tools .exercise-jump-nav{padding:3px;gap:4px}
+html[data-theme] .focus-session-tools .exercise-jump-nav button{min-height:44px;padding:8px 10px}
+.focus-session-tools .workout-progress-copy{margin:7px 0 5px;font-size:.6875rem}
+.focus-session-tools .workout-progress-copy>span:first-child{font-size:.625rem}
+.focus-viewport-scroll{flex:1;min-height:0;overflow:auto;overscroll-behavior-y:contain;scrollbar-width:thin;scroll-padding:8px;outline:none}
+html[data-theme] .focus-workout .focus-carousel{overflow:hidden;padding:0 2px 2px 0;touch-action:pan-y pinch-zoom}
+html[data-theme] .focus-workout .focus-carousel .focus-card{display:flex;flex-direction:column;gap:12px;width:100%;border:0;border-radius:0;background:transparent;box-shadow:none;padding:0;margin:0;overflow:visible}
+html[data-theme] .focus-workout .focus-carousel.has-next .focus-card{width:calc(100% - 8px)}
+.focus-exercise-heading{min-width:0}
+.focus-exercise-context{font-size:.625rem!important;letter-spacing:.1em;line-height:1.4!important;margin:0!important;color:var(--muted)}
+html[data-theme] .focus-card h2{font-size:1.75rem;line-height:1.15;letter-spacing:-.04em;margin:6px 0}
+html[data-theme] .focus-card .focus-guidance{font-size:.75rem;line-height:1.4;margin:0}
+html[data-theme] .focus-card .focus-previous{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:10px 12px;margin:0;background:var(--soft);border-radius:9px;font-size:.6875rem;line-height:1.4}
+.focus-previous strong{font-family:var(--numerals);color:var(--ink);font-weight:550}
+html[data-theme] .focus-card .focus-training-panel{display:flex;flex-direction:column;gap:12px;padding:14px;border:1px solid var(--line);border-radius:14px;background:var(--surface);margin:0}
+.focus-set-meta{display:flex;justify-content:space-between;align-items:center;gap:8px;line-height:1.4;font-size:.6875rem}
+.focus-set-meta>strong{color:var(--accent)}
+.focus-set-meta .badge{font-size:.625rem;padding:0;background:none;letter-spacing:0;color:var(--muted);white-space:nowrap}
+html[data-theme] .focus-workout .focus-inputs.set-row{display:grid;grid-template-columns:1.2fr 1fr .78fr;gap:8px;margin:0;padding:0;border:0;border-radius:0;background:none;box-shadow:none}
+html[data-theme] .focus-workout .focus-inputs label{display:block;min-width:0;font-size:.6875rem;line-height:1.4;color:var(--muted)}
+html[data-theme] .focus-workout .focus-inputs input{margin-top:6px;width:100%;min-width:0;min-height:max(58px,3.625rem);height:max(58px,3.625rem);padding:8px 4px;font:500 1.75rem/1.1 var(--numerals);text-align:center;background:var(--paper);border:1px solid var(--control-border);border-radius:9px}
+html[data-theme] .focus-card .focus-training-panel .primary{min-height:48px;margin:0;font-size:.8125rem;padding:10px}
+html[data-theme] .focus-card .focus-skipped-status{font-size:.6875rem;line-height:1.4;margin:0;color:var(--muted)}
+html[data-theme] .focus-card .focus-skipped-status[hidden]{display:none}
+html[data-theme] .focus-card .focus-set-picker{display:flex;flex-direction:column;gap:0;margin:0;max-height:150px;overflow:auto;overscroll-behavior:contain;flex-wrap:nowrap;border-top:1px solid var(--line);padding-top:4px}
+html[data-theme] .focus-card .focus-set-picker .chip{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px;flex:none;width:100%;border:0;border-radius:7px;padding:7px 10px;background:transparent;box-shadow:none;text-align:left;font-size:.6875rem}
+html[data-theme] .focus-card .focus-set-picker .chip.selected{background:var(--accent-soft);color:var(--accent)}
+.focus-queue-label{display:flex;align-items:baseline;gap:6px;color:var(--muted)}
+.focus-queue-label small{font-size:.625rem;color:var(--muted)}
+.focus-set-picker .chip>strong{font:500 .75rem var(--numerals);white-space:nowrap}
+html[data-theme] .focus-workout .focus-adjacent-peek{top:8px;bottom:8px;left:calc(100% + 5px);width:24px;border-radius:10px;padding:0;background:var(--soft)}
+.focus-adjacent-peek span{display:none}
+.focus-session-context{font-size:.75rem;line-height:1.5}
+.focus-session-context .workout-complete-note{font-size:.75rem;line-height:1.5;margin:8px 0;padding:9px 10px}
+.focus-session-context .advanced-note{margin:8px 0;padding:10px;font-size:.75rem}
+.focus-session-context .focus-block-target{margin:8px 0;color:var(--muted);font-size:.6875rem;line-height:1.5}
+.focus-memory summary{min-height:44px;display:flex;align-items:center;cursor:pointer;color:var(--muted);font-size:.6875rem}
+.focus-memory summary:after{content:'+';margin-left:auto;font-size:18px;padding-right:10px}
+.focus-memory[open] summary:after{content:'−'}
+.focus-memory .exercise-memory{margin:0 0 8px}
+.focus-superset{display:flex;align-items:center;flex-wrap:wrap;gap:4px;margin-top:8px;color:var(--muted);font-size:.6875rem}
+.focus-superset .actions{gap:3px}
+.focus-superset button{padding:8px;font-size:.6875rem}
+.focus-rest-slot{flex:none;min-height:44px}
+.focus-rest-idle{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:10px;background:var(--surface);font-size:.6875rem;color:var(--muted)}
+.focus-rest-idle small{font-size:inherit;margin-left:8px}
+.focus-rest-idle button{font-size:.6875rem;white-space:nowrap}
+html[data-theme] .focus-workout .focus-carousel-controls{flex:none;min-height:44px;gap:8px;margin:0;padding:0}
+html[data-theme] .focus-carousel-controls button{min-height:44px;min-width:88px;font-size:.75rem;padding:8px}
+.focus-position{min-width:0}
+.rest-running{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%}
+.rest-time-label{display:flex;align-items:baseline;gap:6px;font-size:.6875rem}
+.rest-complete{display:none}
+html[data-theme] body.focus-mode .focus-rest-slot .advanced-rest{position:relative;inset:auto;margin:0;width:100%;max-width:none;padding:2px 8px;border-radius:10px;display:block}
+html[data-theme] .focus-rest-slot .advanced-rest strong{font-size:1.25rem}
+html[data-theme] .focus-rest-slot .advanced-rest .actions{flex-wrap:nowrap;gap:0}
+html[data-theme] .focus-rest-slot .advanced-rest .quiet{min-height:44px;min-width:40px;padding:7px;font-size:.6875rem}
+/* The same timer changes presentation at expiry; it never creates another clock or alert. */
+html[data-theme] #rest-timer[data-phase=complete]{display:block;position:fixed;left:50%;right:auto;bottom:calc(88px + env(safe-area-inset-bottom));width:min(430px,calc(100vw - 28px));max-width:none;padding:14px;border:1px solid var(--success);border-radius:16px;background:var(--surface);color:var(--ink);box-shadow:0 10px 36px #0002;transform:translateX(-50%);text-shadow:none;z-index:39}
+html[data-theme] #rest-timer[data-phase=complete]>.liquid-surface{display:none}
+html[data-theme] #rest-timer[data-phase=complete] .rest-running{display:none}
+html[data-theme] #rest-timer[data-phase=complete] .rest-complete{display:flex;flex-direction:column;gap:8px}
+html[data-theme] #rest-timer .rest-complete-title{font:600 .875rem/1.4 var(--sans);color:var(--success);display:flex;align-items:center;gap:10px}
+#rest-timer .rest-complete p{font-size:.75rem;line-height:1.4;color:var(--muted);margin:0}
+html[data-theme] #rest-timer .rest-alert-dismiss{min-height:56px;width:100%;font-size:.875rem;padding:12px;background:var(--success);color:var(--surface);border:1px solid var(--success);border-radius:9px}
+html:has(body:not(.focus-mode) #rest-timer[data-phase=complete]){scroll-padding-bottom:calc(var(--rest-reserved,166px) + 90px)}
+html[data-theme] body:not(.focus-mode):has(#rest-timer[data-phase=complete]) #main{padding-bottom:calc(var(--rest-reserved,166px) + 96px)}
+html[data-theme] body.focus-mode .focus-rest-slot:has(#rest-timer[data-phase=complete]){height:var(--focus-rest-clearance,154px)}
+html[data-theme] body.focus-mode .focus-rest-slot #rest-timer[data-phase=complete]{position:fixed;inset:auto auto var(--focus-alert-bottom,62px) 50%;margin:0;width:min(540px,calc(100vw - 28px));padding:12px;border-radius:14px;transform:translateX(-50%)}
+html[data-theme] body.focus-mode .focus-workout[data-short=true]{gap:5px}
+html[data-theme] .focus-workout[data-short=true] .exercise-glass-frame{display:none}
+.focus-workout[data-short=true] .workout-progress-copy{margin:0 0 5px}
+html[data-theme] .focus-workout[data-short=true] .focus-card{gap:7px}
+html[data-theme] .focus-workout[data-short=true] .focus-card h2{font-size:1.375rem;margin:4px 0}
+.focus-workout[data-short=true] .focus-exercise-context{font-size:.5625rem!important}
+html[data-theme] .focus-workout[data-short=true] .focus-guidance{font-size:.6875rem}
+html[data-theme] .focus-workout[data-short=true] .focus-previous{padding:2px 0;background:none;font-size:.625rem}
+html[data-theme] .focus-workout[data-short=true] .focus-training-panel{padding:10px;gap:8px}
+html[data-theme] .focus-workout[data-short=true] .focus-inputs input{min-height:max(50px,3.125rem);height:max(50px,3.125rem);font-size:1.5rem;margin-top:4px}
+html[data-theme] .focus-workout[data-short=true] .focus-training-panel .primary{min-height:44px}
+html[data-theme] .focus-workout[data-short=true] .focus-set-picker{flex-direction:row;max-height:none;overflow-x:auto;overflow-y:hidden;gap:4px;padding-top:4px}
+html[data-theme] .focus-workout[data-short=true] .focus-set-picker .chip{width:auto;min-width:72px;flex:1;flex-direction:column;align-items:flex-start;gap:1px;min-height:44px;padding:5px 8px}
+.focus-workout[data-short=true] .focus-queue-label small{display:none}
+.focus-workout[data-short=true] .focus-set-picker .chip>strong{font-size:.625rem}
+.focus-workout[data-short=true] .focus-rest-idle small{display:none}
+html[data-theme] .focus-workout[data-short=true] #rest-timer[data-phase=complete]{padding:10px}
+html[data-theme] .focus-workout[data-short=true] #rest-timer .rest-complete{gap:6px}
+html[data-theme] .focus-workout[data-short=true] #rest-timer .rest-alert-dismiss{min-height:52px}
+.focus-workout[data-short=true][data-rest-complete=true] .workout-progress-copy{line-height:1;margin:0 0 3px;font-size:.5625rem}
+.focus-workout[data-short=true][data-rest-complete=true] .workout-progress-copy>span:first-child{font-size:.5625rem}
+html[data-theme] .focus-workout[data-short=true][data-rest-complete=true] .focus-card{gap:5px}
+html[data-theme] .focus-workout[data-short=true][data-rest-complete=true] .focus-card h2{margin:3px 0}
+html[data-theme] .focus-workout[data-short=true][data-rest-complete=true] .focus-training-panel{gap:6px}
+html[data-theme] .focus-workout[data-short=true][data-rest-complete=true] .focus-inputs input{height:max(44px,2.75rem);min-height:max(44px,2.75rem)}
+html[data-theme] .focus-workout[data-short=true][data-rest-complete=true] .focus-set-picker{padding-top:0;border-top:0}
+html[data-theme] .focus-workout[data-rest-complete=true] .focus-set-picker{flex-direction:row;max-height:none;overflow-x:auto;overflow-y:hidden;gap:4px}
+html[data-theme] .focus-workout[data-rest-complete=true] .focus-set-picker .chip{width:auto;min-width:72px;flex:1;flex-direction:column;align-items:flex-start;gap:1px;min-height:44px;padding:5px 8px}
+.focus-workout[data-rest-complete=true] .focus-queue-label small{display:none}
+.focus-workout[data-rest-complete=true] .focus-set-picker .chip>strong{font-size:.625rem}
+/* The alert's title carries the short-screen message; retain its live status for assistive tech. */
+.focus-workout[data-short=true][data-rest-complete=true] #rest-finished{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.focus-workout[data-keyboard=true] .focus-session-tools{display:none}
+.focus-workout[data-keyboard=true] .focus-session-title .saved-status{display:none}
+@media(max-width:340px){html[data-theme] body.focus-mode #main{padding-inline:10px}.focus-set-meta{font-size:.625rem}.focus-set-meta .badge{font-size:.5625rem}.focus-session-title .saved-status{font-size:.5625rem}.focus-workout .focus-position{gap:4px}html[data-theme] .focus-workout .focus-inputs label{font-size:.625rem}}
+@media(min-width:651px){html[data-theme] #rest-timer[data-phase=complete]{bottom:24px}}
+@media(prefers-reduced-motion:reduce){.focus-viewport-scroll{scroll-behavior:auto}}

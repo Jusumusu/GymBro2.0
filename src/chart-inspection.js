@@ -1,6 +1,7 @@
 // Shared exact-point inspector. The model is immutable; pointer moves only update an overlay.
+import {formatChartNumber} from './chart-format.js';
 const escape=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-export const pointValue=(value,unit='')=>`${String(value)}${unit?' '+unit:''}`;
+export const pointValue=(value,unit='')=>`${formatChartNumber(value)}${unit?' '+unit:''}`;
 const time=date=>/^\d{4}-\d{2}-\d{2}$/.test(date)?Date.parse(date+'T12:00:00Z'):NaN;
 export function inspectionModel(input,{label='Progress',unit=''}={}){
  const series=Array.isArray(input[0]?.points)?input:[{label,unit,points:input}];
@@ -41,18 +42,48 @@ export function inspectionFigure(input,options={}){
  const model=inspectionModel(input,options),variant=options.variant||'a';
  if(!model.records.length)return '<div class="inspection-empty" role="status">No recorded values in this period.</div>';
  const latest=model.records.at(-1),payload=JSON.stringify({input,options}).replace(/[<&]/g,c=>c==='<'?'\\u003c':'\\u0026');
- return `<figure class="inspection-chart" data-inspector data-variant="${escape(variant)}"><figcaption>${escape(model.label)}</figcaption><div class="inspection-readout" data-readout aria-hidden="true"><span data-point-date>${escape(latest.date)}</span><strong data-point-value>${escape(pointValue(latest.value,latest.unit))}</strong><small data-point-series>${escape(latest.label)}</small></div><div class="inspection-plot" data-plot tabindex="0" role="slider" aria-label="Inspect ${escape(model.label)} recorded points" aria-valuemin="1" aria-valuemax="${model.records.length}" aria-valuenow="${model.records.length}" aria-valuetext="${escape(latest.date+' · '+pointValue(latest.value,latest.unit)+' · '+latest.label)}"><svg viewBox="0 0 640 224" aria-hidden="true">${[0,1,2].map(i=>`<path class="inspection-grid" d="M46 ${31+i*72.5}H616"/><text x="2" y="${35+i*72.5}">${escape(Number((model.hi-i*(model.hi-model.lo)/2).toFixed(1)))}</text>`).join('')}${model.series.map((s,i)=>s.segments.map(segment=>`<path class="inspection-series" data-series="${i}" d="M${drawPoints(segment).map(p=>p.x+','+p.y).join(' L')}"/>${segment.length===1?`<circle class="inspection-dot" cx="${segment[0].x}" cy="${segment[0].y}" r="4"/>`:''}`).join('')).join('')}<text x="46" y="213">${escape(model.records[0].date)}</text><text x="616" y="213" text-anchor="end">${escape(latest.date)}</text><g data-guide hidden><path class="inspection-guide"/><circle class="inspection-dot" r="5"/></g></svg></div><p class="inspection-help">Drag to inspect · Use arrow keys when focused</p><template data-chart-model>${payload}</template><details class="inspection-table"><summary>Recorded values${model.records.length>12?' · latest 12':''}</summary><table><thead><tr><th>Date</th><th>Series</th><th>Value</th></tr></thead><tbody>${model.records.slice(-12).map(p=>`<tr><td>${escape(p.date)}</td><td>${escape(p.label)}</td><td>${escape(pointValue(p.value,p.unit))}</td></tr>`).join('')}</tbody></table></details></figure>`;
+ return `<figure class="inspection-chart" data-inspector data-variant="${escape(variant)}"><figcaption>${escape(model.label)}</figcaption><div class="inspection-readout" data-readout aria-hidden="true"><span data-point-date>${escape(latest.date)}</span><strong data-point-value>${escape(pointValue(latest.value,latest.unit))}</strong><small data-point-series>${escape(latest.label)}</small></div><div class="inspection-plot" data-plot tabindex="0" role="slider" aria-label="Inspect ${escape(model.label)} recorded points" aria-valuemin="1" aria-valuemax="${model.records.length}" aria-valuenow="${model.records.length}" aria-valuetext="${escape(latest.date+' · '+pointValue(latest.value,latest.unit)+' · '+latest.label)}"><svg viewBox="0 0 640 224" aria-hidden="true">${[0,1,2].map(i=>`<path class="inspection-grid" d="M46 ${31+i*72.5}H616"/><text x="2" y="${35+i*72.5}">${escape(formatChartNumber(model.hi-i*(model.hi-model.lo)/2))}</text>`).join('')}${model.series.map((s,i)=>s.segments.map(segment=>`<path class="inspection-series" data-series="${i}" d="M${drawPoints(segment).map(p=>p.x+','+p.y).join(' L')}"/>${segment.length===1?`<circle class="inspection-dot" cx="${segment[0].x}" cy="${segment[0].y}" r="4"/>`:''}`).join('')).join('')}<text x="46" y="213">${escape(model.records[0].date)}</text><text x="616" y="213" text-anchor="end">${escape(latest.date)}</text><g data-guide hidden><path class="inspection-guide"/><circle class="inspection-dot" r="5"/></g></svg></div><p class="inspection-help">Drag to inspect · Use arrow keys when focused</p><template data-chart-model>${payload}</template><details class="inspection-table"><summary>Recorded values${model.records.length>12?' · latest 12':''}</summary><table><thead><tr><th>Date</th><th>Series</th><th>Value</th></tr></thead><tbody>${model.records.slice(-12).map(p=>`<tr><td>${escape(p.date)}</td><td>${escape(p.label)}</td><td>${escape(pointValue(p.value,p.unit))}</td></tr>`).join('')}</tbody></table></details></figure>`;
 }
 const instances=new WeakMap();
+// One passive lifecycle coordinator per document; every inspector also works
+// outside the app's route manager (for example, lazily opened analytics).
+const coordinators=new WeakMap();
+function coordinatorFor(doc){
+ if(coordinators.has(doc))return coordinators.get(doc);
+ const entries=new Set(),abort=new AbortController(),events={capture:true,passive:true,signal:abort.signal};
+ let selected=null;
+ const dismiss=()=>selected?.dismiss();
+ const outside=event=>{if(selected&&!selected.plot.contains(event.target))dismiss();};
+ for(const name of ['pointerdown','touchstart','focusin'])doc.addEventListener(name,outside,events);
+ doc.addEventListener('scroll',dismiss,events);
+ doc.addEventListener('keydown',event=>{if(event.key==='Escape')dismiss();},{capture:true,signal:abort.signal});
+ doc.addEventListener('visibilitychange',()=>{if(doc.visibilityState!=='visible')dismiss();},{signal:abort.signal});
+ for(const name of ['hashchange','popstate','pagehide'])doc.defaultView?.addEventListener(name,dismiss,{signal:abort.signal});
+ const coordinator={
+  register(api){entries.add(api);},
+  select(api){if(selected!==api){dismiss();selected=api;}},
+  clear(api){if(selected===api)selected=null;},
+  unregister(api){if(selected===api)dismiss();entries.delete(api);if(!entries.size){abort.abort();coordinators.delete(doc);}}
+ };
+ coordinators.set(doc,coordinator);return coordinator;
+}
 export function hydrateInspector(figure){
  if(instances.has(figure))return instances.get(figure);
  const {input,options}=JSON.parse(figure.querySelector('[data-chart-model]').content.textContent),model=inspectionModel(input,options),plot=figure.querySelector('[data-plot]'),svg=plot.querySelector('svg'),guide=plot.querySelector('[data-guide]'),readout=figure.querySelector('[data-readout]'),abort=new AbortController(),events={signal:abort.signal};
- let current=model.records.length-1,down=null,frame=0,pending=null;
- function show(index){
+ const coordinator=coordinatorFor(figure.ownerDocument);
+ let current=model.records.length-1,down=null,frame=0,pending=null,pinned=false,destroyed=false;
+ function show(index,{pin=false}={}){
+  if(destroyed)return;
+  coordinator.select(api);pinned||=pin;
   current=Math.max(0,Math.min(model.records.length-1,index));const p=model.records[current];figure.dataset.inspecting='true';guide.hidden=false;guide.removeAttribute('hidden');guide.querySelector('path').setAttribute('d',`M${p.x} 26V181`);const dot=guide.querySelector('circle');dot.setAttribute('cx',p.x);dot.setAttribute('cy',p.y);
   readout.querySelector('[data-point-date]').textContent=p.date;readout.querySelector('[data-point-value]').textContent=pointValue(p.value,p.unit);readout.querySelector('[data-point-series]').textContent=p.label;
   plot.setAttribute('aria-valuenow',current+1);plot.setAttribute('aria-valuetext',`${p.date} · ${pointValue(p.value,p.unit)} · ${p.label}`);
   if(figure.dataset.variant==='a'){const r=plot.getBoundingClientRect(),w=readout.getBoundingClientRect().width;readout.style.left=Math.max(8,Math.min(r.width-w-8,p.x/640*r.width-w/2))+'px';}
+ }
+ function dismiss(){
+  if(frame)cancelAnimationFrame(frame);frame=0;pending=null;pinned=false;
+  const previous=down;down=null;if(previous&&plot.hasPointerCapture?.(previous.id))plot.releasePointerCapture(previous.id);
+  figure.dataset.inspecting='false';guide.setAttribute('hidden','');coordinator.clear(api);
  }
  function point(event){const r=svg.getBoundingClientRect();return nearestPoint(model,(event.clientX-r.left)/r.width*640,(event.clientY-r.top)/r.height*224);}
  function request(event){pending={clientX:event.clientX,clientY:event.clientY};if(!frame)frame=requestAnimationFrame(()=>{frame=0;show(point(pending));});}
@@ -60,20 +91,20 @@ export function hydrateInspector(figure){
   // Touch starts on an SVG child with implicit capture. Transferring capture to
   // the plot emits a bubbling child lostpointercapture, not the end of our drag.
   if(event?.type==='lostpointercapture'&&event.target!==plot)return;
-  const previous=down;down=null;if(previous&&plot.hasPointerCapture?.(previous.id))plot.releasePointerCapture(previous.id);if(event?.type==='pointercancel'){if(frame)cancelAnimationFrame(frame);frame=0;figure.dataset.inspecting='false';guide.setAttribute('hidden','');}
+  const previous=down;down=null;if(previous&&plot.hasPointerCapture?.(previous.id))plot.releasePointerCapture(previous.id);if(event?.type==='pointercancel')dismiss();
  }
- plot.addEventListener('pointerdown',event=>{if(!event.isPrimary||event.button>0)return;down={id:event.pointerId,x:event.clientX,y:event.clientY,drag:false};show(point(event));if(event.pointerType==='mouse')plot.focus({preventScroll:true});},events);
+ plot.addEventListener('pointerdown',event=>{if(!event.isPrimary||event.button>0)return;down={id:event.pointerId,x:event.clientX,y:event.clientY,drag:false};show(point(event),{pin:true});if(event.pointerType==='mouse')plot.focus({preventScroll:true});},events);
  plot.addEventListener('pointermove',event=>{
   if(event.pointerType==='mouse'&&!down){request(event);return;}if(!down||event.pointerId!==down.id)return;
   const dx=Math.abs(event.clientX-down.x),dy=Math.abs(event.clientY-down.y);if(!down.drag){if(dy>8&&dy>dx){end({type:'pointercancel'});return;}if(dx<6||dx<dy)return;down.drag=true;plot.setPointerCapture(event.pointerId);}
   request(event);
  },events);
  for(const type of ['pointerup','pointercancel','lostpointercapture'])plot.addEventListener(type,end,events);
- plot.addEventListener('pointerleave',event=>{if(event.pointerType==='mouse'&&!down){figure.dataset.inspecting='false';guide.setAttribute('hidden','');}},events);
- plot.addEventListener('keydown',event=>{const next={ArrowLeft:current-1,ArrowDown:current-1,ArrowRight:current+1,ArrowUp:current+1,Home:0,End:model.records.length-1,PageDown:current-10,PageUp:current+10}[event.key];if(next===undefined)return;event.preventDefault();show(next);},events);
- plot.addEventListener('focus',()=>show(current),events);
+ plot.addEventListener('pointerleave',event=>{if(event.pointerType==='mouse'&&!down&&!pinned)dismiss();},events);
+ plot.addEventListener('keydown',event=>{const next={ArrowLeft:current-1,ArrowDown:current-1,ArrowRight:current+1,ArrowUp:current+1,Home:0,End:model.records.length-1,PageDown:current-10,PageUp:current+10}[event.key];if(next===undefined)return;event.preventDefault();show(next,{pin:true});},events);
+ plot.addEventListener('focus',()=>show(current,{pin:true}),events);
  const resize=new ResizeObserver(()=>{if(figure.dataset.inspecting==='true')show(current);});resize.observe(plot);
- const api={model,select:show,destroy(){abort.abort();resize.disconnect();if(frame)cancelAnimationFrame(frame);instances.delete(figure);}};instances.set(figure,api);return api;
+ const api={model,plot,select:index=>show(index,{pin:true}),dismiss,destroy(){dismiss();destroyed=true;abort.abort();resize.disconnect();coordinator.unregister(api);instances.delete(figure);}};instances.set(figure,api);coordinator.register(api);return api;
 }
 // The app remounts chart markup on route/filter changes; release old observers/listeners.
 export function createChartInspectors(root=document){

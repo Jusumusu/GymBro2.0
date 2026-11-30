@@ -1,0 +1,13 @@
+{
+  "checks": [
+    "The complete 3D review caches only its dependency closure and preserves the independent production cache",
+    "An offline reload reconstructs all three real geometry viewers without an external asset request",
+    "All fifteen interactive studies remain navigable offline with no uncaught browser error",
+    "Returning offline to production retains its released 0.9 shell and unchanged journal"
+  ],
+  "reviewBuild": "d42e94579a15",
+  "assets": 35,
+  "bytes": 5519529,
+  "errors": [],
+  "scope": "Actual Chromium verified gallery-worker install, offline reload and separate production worker/journal. Synthetic fresh browser profile; not physical-device certification."
+}

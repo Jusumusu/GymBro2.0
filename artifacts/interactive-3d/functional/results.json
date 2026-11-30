@@ -1,0 +1,127 @@
+{
+  "checks": [
+    "Gains no longer duplicates the full Weekly Review and retains strength controls, analytics and milestones",
+    "Every canonical distribution row includes the same weighted direct, secondary and stabilizing work as the central engine",
+    "Dedicated Weekly Review, historical navigation and goal context remain available without changing saved records",
+    "The approved Focus and toolbar remain functional while replacement visual concepts await selection",
+    "The corrected fourteen-row distribution stays readable at eight widths in both themes without adding a new layout",
+    "The current 2D fallback uses the same contribution totals and remains the application anatomy until design approval",
+    "The installed technical preview reopens offline with the complete synthetic journal and active workout intact"
+  ],
+  "layouts": [
+    {
+      "theme": "light",
+      "width": 320,
+      "overflow": false,
+      "rows": 14,
+      "invalid": 0
+    },
+    {
+      "theme": "light",
+      "width": 360,
+      "overflow": false,
+      "rows": 14,
+      "invalid": 0
+    },
+    {
+      "theme": "light",
+      "width": 375,
+      "overflow": false,
+      "rows": 14,
+      "invalid": 0
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "overflow": false,
+      "rows": 14,
+      "invalid": 0
+    },
+    {
+      "theme": "light",
+      "width": 414,
+      "overflow": false,
+      "rows": 14,
+      "invalid": 0
+    },
+    {
+      "theme": "light",
+      "width": 430,
+      "overflow": false,
+      "rows": 14,
+      "invalid": 0
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "overflow": false,
+      "rows": 14,
+      "invalid": 0
+    },
+    {
+      "theme": "light",
+      "width": 1024,
+      "overflow": false,
+      "rows": 14,
+      "invalid": 0
+    },
+    {
+      "theme": "dark",
+      "width": 320,
+      "overflow": false,
+      "rows": 14,
+      "invalid": 0
+    },
+    {
+      "theme": "dark",
+      "width": 360,
+      "overflow": false,
+      "rows": 14,
+      "invalid": 0
+    },
+    {
+      "theme": "dark",
+      "width": 375,
+      "overflow": false,
+      "rows": 14,
+      "invalid": 0
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "overflow": false,
+      "rows": 14,
+      "invalid": 0
+    },
+    {
+      "theme": "dark",
+      "width": 414,
+      "overflow": false,
+      "rows": 14,
+      "invalid": 0
+    },
+    {
+      "theme": "dark",
+      "width": 430,
+      "overflow": false,
+      "rows": 14,
+      "invalid": 0
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "overflow": false,
+      "rows": 14,
+      "invalid": 0
+    },
+    {
+      "theme": "dark",
+      "width": 1024,
+      "overflow": false,
+      "rows": 14,
+      "invalid": 0
+    }
+  ],
+  "errors": [],
+  "scope": "Actual Chromium source-browser interaction with fresh synthetic preview storage. Physical iPhone/WebKit and external-player behavior are unverified."
+}

@@ -1,0 +1,428 @@
+{
+  "checks": [
+    "Actual app renders verified 189-mesh Anatomy B from saved weekly work with exact canonical counts and conservative bench/shrug regional extents",
+    "Native taps select both sides of a familiar group; tapping another head or the other side retains selection, and explicit clearing and name choices preserve camera, canvas and precise history",
+    "All 14 groups include both sides with unchanged totals; native left/right calf taps visibly select the whole untrained calf group in both themes and direct-only filtering",
+    "Actual native mobile gestures orbit indexed 3D geometry and pinch the camera without accidental selection",
+    "The minimal map has no camera toolbar or angle buttons; keyboard rotation/zoom/reset and direct-only contribution filtering remain accessible",
+    "Theme changes retain the live camera; eight responsive widths preserve full-size controls and render density remains capped at 1.65",
+    "Loaded anatomy remains interactive offline; selection, camera, filters and theme produce zero journal writes and preserve the active draft",
+    "Leaving the route disposes all GPU buffers and pending frames; returning creates a fresh working viewer",
+    "Denied WebGL and first-load asset failure expose the original selectable Atlas and accurate shared history without data changes or runtime errors"
+  ],
+  "layouts": [
+    {
+      "width": 320,
+      "overflow": false,
+      "canvasWidth": 242,
+      "canvasHeight": 430,
+      "controls": [
+        46,
+        46
+      ]
+    },
+    {
+      "width": 360,
+      "overflow": false,
+      "canvasWidth": 270,
+      "canvasHeight": 430,
+      "controls": [
+        46,
+        46
+      ]
+    },
+    {
+      "width": 375,
+      "overflow": false,
+      "canvasWidth": 285,
+      "canvasHeight": 470,
+      "controls": [
+        46,
+        46
+      ]
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "canvasWidth": 300,
+      "canvasHeight": 470,
+      "controls": [
+        46,
+        46
+      ]
+    },
+    {
+      "width": 414,
+      "overflow": false,
+      "canvasWidth": 324,
+      "canvasHeight": 470,
+      "controls": [
+        46,
+        46
+      ]
+    },
+    {
+      "width": 430,
+      "overflow": false,
+      "canvasWidth": 340,
+      "canvasHeight": 470,
+      "controls": [
+        46,
+        46
+      ]
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "canvasWidth": 477,
+      "canvasHeight": 510,
+      "controls": [
+        46,
+        46
+      ]
+    },
+    {
+      "width": 1280,
+      "overflow": false,
+      "canvasWidth": 484.09375,
+      "canvasHeight": 530,
+      "controls": [
+        46,
+        46
+      ]
+    }
+  ],
+  "groupCoverage": [
+    {
+      "muscle": "Chest",
+      "ids": [
+        "pectoralis_major_clavicular_left",
+        "pectoralis_major_clavicular_right",
+        "pectoralis_major_sternocostal_left",
+        "pectoralis_major_sternocostal_right",
+        "pectoralis_major_abdominal_left",
+        "pectoralis_major_abdominal_right"
+      ]
+    },
+    {
+      "muscle": "Back",
+      "ids": [
+        "teres_major_left",
+        "teres_major_right",
+        "trapezius_upper_left",
+        "trapezius_upper_right",
+        "trapezius_middle_left",
+        "trapezius_middle_right",
+        "trapezius_lower_left",
+        "trapezius_lower_right",
+        "latissimus_dorsi_left",
+        "latissimus_dorsi_right",
+        "rhomboid_major_left",
+        "rhomboid_major_right",
+        "rhomboid_minor_left",
+        "rhomboid_minor_right"
+      ]
+    },
+    {
+      "muscle": "Quads",
+      "ids": [
+        "rectus_femoris_left",
+        "rectus_femoris_right",
+        "vastus_lateralis_left",
+        "vastus_lateralis_right",
+        "vastus_medialis_left",
+        "vastus_medialis_right",
+        "vastus_intermedius_left",
+        "vastus_intermedius_right"
+      ]
+    },
+    {
+      "muscle": "Hamstrings",
+      "ids": [
+        "biceps_femoris_long_left",
+        "biceps_femoris_long_right",
+        "biceps_femoris_short_left",
+        "biceps_femoris_short_right",
+        "semitendinosus_left",
+        "semitendinosus_right",
+        "semimembranosus_left",
+        "semimembranosus_right"
+      ]
+    },
+    {
+      "muscle": "Glutes",
+      "ids": [
+        "gluteus_maximus_left",
+        "gluteus_maximus_right",
+        "gluteus_medius_left",
+        "gluteus_medius_right",
+        "gluteus_minimus_left",
+        "gluteus_minimus_right"
+      ]
+    },
+    {
+      "muscle": "Shoulders",
+      "ids": [
+        "deltoid_anterior_left",
+        "deltoid_anterior_right",
+        "deltoid_lateral_left",
+        "deltoid_lateral_right",
+        "deltoid_posterior_left",
+        "deltoid_posterior_right"
+      ]
+    },
+    {
+      "muscle": "Biceps",
+      "ids": [
+        "biceps_brachii_long_left",
+        "biceps_brachii_long_right",
+        "biceps_brachii_short_left",
+        "biceps_brachii_short_right",
+        "brachialis_left",
+        "brachialis_right"
+      ]
+    },
+    {
+      "muscle": "Triceps",
+      "ids": [
+        "triceps_long_left",
+        "triceps_long_right",
+        "triceps_lateral_left",
+        "triceps_lateral_right",
+        "triceps_medial_left",
+        "triceps_medial_right"
+      ]
+    },
+    {
+      "muscle": "Calves",
+      "ids": [
+        "gastrocnemius_lateral_left",
+        "gastrocnemius_lateral_right",
+        "gastrocnemius_medial_left",
+        "gastrocnemius_medial_right",
+        "soleus_left",
+        "soleus_right"
+      ]
+    },
+    {
+      "muscle": "Core",
+      "ids": [
+        "rectus_abdominis_left",
+        "rectus_abdominis_right",
+        "transversus_abdominis_left",
+        "transversus_abdominis_right"
+      ]
+    },
+    {
+      "muscle": "Adductors",
+      "ids": [
+        "adductor_magnus_left",
+        "adductor_magnus_right",
+        "adductor_longus_left",
+        "adductor_longus_right",
+        "adductor_brevis_left",
+        "adductor_brevis_right",
+        "gracilis_left",
+        "gracilis_right",
+        "pectineus_left",
+        "pectineus_right"
+      ]
+    },
+    {
+      "muscle": "Spinal erectors",
+      "ids": [
+        "iliocostalis_lumborum_left",
+        "iliocostalis_lumborum_right",
+        "iliocostalis_thoracis_left",
+        "iliocostalis_thoracis_right",
+        "longissimus_thoracis_left",
+        "longissimus_thoracis_right",
+        "spinalis_thoracis_left",
+        "spinalis_thoracis_right",
+        "multifidus_lumborum_left",
+        "multifidus_lumborum_right"
+      ]
+    },
+    {
+      "muscle": "Forearms",
+      "ids": [
+        "brachioradialis_muscle_left",
+        "brachioradialis_muscle_right",
+        "flexor_carpi_radialis_left",
+        "flexor_carpi_radialis_right",
+        "palmaris_longus_muscle_left",
+        "palmaris_longus_muscle_right",
+        "humeral_head_of_flexor_carpi_ulnaris_left",
+        "humeral_head_of_flexor_carpi_ulnaris_right",
+        "ulnar_head_of_flexor_carpi_ulnaris_left",
+        "ulnar_head_of_flexor_carpi_ulnaris_right",
+        "humero_ulnar_head_of_flexor_digitorum_superficialis_left",
+        "humero_ulnar_head_of_flexor_digitorum_superficialis_right",
+        "radial_head_of_flexor_digitorum_superficialis_left",
+        "radial_head_of_flexor_digitorum_superficialis_right",
+        "flexor_digitorum_profundus_left",
+        "flexor_digitorum_profundus_right",
+        "flexor_pollicis_longus_left",
+        "flexor_pollicis_longus_right",
+        "pronator_quadratus_left",
+        "pronator_quadratus_right",
+        "superficial_head_of_pronator_teres_left",
+        "superficial_head_of_pronator_teres_right",
+        "deep_head_of_pronator_teres_left",
+        "deep_head_of_pronator_teres_right",
+        "supinator_left",
+        "supinator_right",
+        "extensor_digitorum_left",
+        "extensor_digitorum_right",
+        "ulnar_head_of_extensor_carpi_ulnaris_left",
+        "ulnar_head_of_extensor_carpi_ulnaris_right",
+        "humeral_head_of_extensor_carpi_ulnaris_left",
+        "humeral_head_of_extensor_carpi_ulnaris_right",
+        "extensor_carpi_radialis_longus_left",
+        "extensor_carpi_radialis_longus_right",
+        "extensor_carpi_radialis_brevis_left",
+        "extensor_carpi_radialis_brevis_right",
+        "extensor_digiti_minimi_left",
+        "extensor_digiti_minimi_right",
+        "abductor_pollicis_longus_left",
+        "abductor_pollicis_longus_right",
+        "extensor_indicis_left",
+        "extensor_indicis_right",
+        "extensor_pollicis_brevis_left",
+        "extensor_pollicis_brevis_right",
+        "extensor_pollicis_longus_left",
+        "extensor_pollicis_longus_right"
+      ]
+    },
+    {
+      "muscle": "Obliques",
+      "ids": [
+        "external_oblique_left",
+        "external_oblique_right",
+        "internal_oblique_left",
+        "internal_oblique_right"
+      ]
+    }
+  ],
+  "diagnostics": {
+    "renderer": "webgl",
+    "concept": "b",
+    "theme": "dark",
+    "camera": {
+      "yaw": 0,
+      "pitch": 0,
+      "distance": 3.8,
+      "target": [
+        0,
+        1.02,
+        0
+      ]
+    },
+    "selected": null,
+    "selectionOutlineIds": [],
+    "exampleScenario": null,
+    "filter": "all",
+    "counts": {
+      "Chest": {
+        "direct": 3,
+        "indirect": 0,
+        "stabilizing": 0,
+        "weighted": 3
+      },
+      "Triceps": {
+        "direct": 0,
+        "indirect": 1.5,
+        "stabilizing": 0,
+        "weighted": 1.5
+      },
+      "Shoulders": {
+        "direct": 0,
+        "indirect": 1.5,
+        "stabilizing": 0,
+        "weighted": 1.5
+      },
+      "Quads": {
+        "direct": 3,
+        "indirect": 0,
+        "stabilizing": 0,
+        "weighted": 3
+      },
+      "Glutes": {
+        "direct": 0,
+        "indirect": 2.25,
+        "stabilizing": 0,
+        "weighted": 2.25
+      },
+      "Adductors": {
+        "direct": 0,
+        "indirect": 1.5,
+        "stabilizing": 0,
+        "weighted": 1.5
+      },
+      "Spinal erectors": {
+        "direct": 0,
+        "indirect": 0,
+        "stabilizing": 0.3,
+        "weighted": 0.3
+      },
+      "Core": {
+        "direct": 0,
+        "indirect": 0,
+        "stabilizing": 0.3,
+        "weighted": 0.3
+      },
+      "Back": {
+        "direct": 3,
+        "indirect": 0,
+        "stabilizing": 0,
+        "weighted": 3
+      },
+      "Forearms": {
+        "direct": 0,
+        "indirect": 0,
+        "stabilizing": 0.3,
+        "weighted": 0.3
+      }
+    },
+    "modelStats": {
+      "meshes": 189,
+      "muscleMeshes": 140,
+      "vertices": 70074,
+      "triangles": 121328,
+      "source": "Fit Mit With adaptation of Z-Anatomy / BodyParts3D, CC BY-SA 4.0",
+      "assetBytes": 2545068,
+      "license": "CC-BY-SA-4.0",
+      "canonicalGroups": 14,
+      "presentation": "Supported muscle layers and refined satin boundaries"
+    },
+    "modelFallback": false,
+    "modelLoadMs": 209.10000000149012,
+    "loading": false,
+    "loadError": null,
+    "meshCount": 189,
+    "triangles": 121328,
+    "vertices": 70074,
+    "frames": 1,
+    "drawCalls": 376,
+    "drawCallsPerFrame": 376,
+    "lastFrameMs": 24.899999998509884,
+    "lastDraw": 527.062,
+    "framePending": false,
+    "gpuBuffers": 756,
+    "visible": true,
+    "intersecting": true,
+    "destroyed": false,
+    "contextLost": false,
+    "pointers": 0,
+    "performanceSamples": [
+      {
+        "at": 527.062,
+        "cpuMs": 24.899999998509884,
+        "dragging": false
+      }
+    ],
+    "elapsedMs": 606.1999999992549
+  },
+  "errors": [],
+  "scope": "Fresh disposable source snapshot; actual app, synthetic saved journal and active draft, Chromium mobile touch emulation. Physical iPhone/WebKit/GPU performance are not certified."
+}

@@ -19,3 +19,8 @@ html[data-theme] .settings-group label.toggle{min-height:44px;align-items:center
  html[data-theme] .review-date{width:100%;min-width:0;max-width:none;align-items:center}
  html[data-theme] .review-date input{width:100%}
 }
+
+/* Weighted distribution retains the existing rows with theme-readable labels. */
+.muscle-bars[data-muscle-distribution]>div{color:var(--muted);grid-template-columns:minmax(78px,92px) minmax(0,1fr) minmax(3.8ch,max-content)}
+.muscle-bars[data-muscle-distribution] progress{width:100%;min-width:0}
+.muscle-bars[data-muscle-distribution] strong{color:var(--ink)}
