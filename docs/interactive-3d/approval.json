@@ -11,5 +11,12 @@
   "material": "Calm neutral non-flesh colors, clear individual-muscle borders, blue contribution fills and a separate cyan selection contour.",
   "branch": "feature/interactive-3d-muscle-map-focus-refinement",
   "pullRequest": "https://github.com/Jusumusu/GymBro2.0/pull/8",
-  "mainMergeAuthorized": false
+  "mainMergeAuthorized": true,
+  "releaseAuthorization": {
+    "date": "2026-11-30",
+    "userQuote": "merge to main",
+    "approvedPreviewCommit": "f4dc633dc86b7d54d4023b48fc94952d0642b3d6",
+    "approvedPreviewBuild": "712d4f21afad",
+    "scope": "All selected interfaces and requested bilateral/simple anatomy, minimal camera and liquid-glass Gains refinements."
+  }
 }

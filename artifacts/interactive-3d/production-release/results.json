@@ -1,0 +1,30 @@
+{
+  "from": {
+    "version": "0.9.0",
+    "build": "2be4050f23d5"
+  },
+  "fromPreview": {
+    "version": "0.10.0",
+    "build": "712d4f21afad"
+  },
+  "to": {
+    "version": "0.10.0",
+    "build": "f9a1b49abb18"
+  },
+  "previewBuild": "1356c7c95c7a",
+  "checks": [
+    "Exact released 0.9 production and published 0.10 preview have distinct full journals, active drafts/timers, custom collisions and photos",
+    "Publishing 0.10 offers an update without interrupting the production workout",
+    "Explicit production update installs the exact new shell with released notes and preserves every record and photo byte",
+    "Released workout controls and approved Focus panel reopen offline with the saved workout",
+    "First-use offline production Anatomy B loads the pinned licensed GLB, simple bilateral groups and minimal camera from the verified release shell",
+    "Released Gains navigation retains its responsive liquid-glass rail and all seven visible sections offline",
+    "Production activation preserves the preceding preview worker/cache and its distinct complete journal",
+    "Preview independently updates to the release preview build without moving either journal or photo",
+    "The independently updated preview opens offline with all saved data",
+    "Returning to production retains its exact release, journal and private media after both updates",
+    "Implementation and historical review links always open the isolated preview from both root and preview documentation"
+  ],
+  "errors": [],
+  "scope": "Exact archived production and current preview bundles; real verified worker updates and offline checks in Chromium with synthetic journals. Physical iPhone/WebKit not certified."
+}

@@ -6,7 +6,7 @@ The rail uses the shared lightly frosted surface (4px/light, 5px/dark), localize
 
 The layout retains four aligned links above three on phones and a single row above 650 pixels, with at least 44px touch height and wrapping text. Reduced Motion suppresses animation. Reduced Transparency uses the opaque theme surface, and browsers without backdrop filtering retain a readable fallback. Chrome on iOS uses the existing fluid CSS interaction path; the proprietary native Apple renderer is not claimed.
 
-Preview: 0.10.0 / 712d4f21afad. Production composition remains byte-identical to 0.9.0 / 2be4050f23d5. The grouped anatomy, minimal gesture camera, approved workout interfaces, database schema and journal scopes remain intact. No main merge is authorized.
+Preview: 0.10.0 / 712d4f21afad. Production composition remains byte-identical to 0.9.0 / 2be4050f23d5. The grouped anatomy, minimal gesture camera, approved workout interfaces, database schema and journal scopes remain intact. The user authorized the main release on November 30, 2026; see RELEASE.md.
 
 Verification:
 
