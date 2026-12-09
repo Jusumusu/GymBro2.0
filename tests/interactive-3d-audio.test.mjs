@@ -1,10 +1,10 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {createRestAlerts} from '../src/rest-alerts.js';
-import {startRest,pauseRest} from '../src/focus-timer.js';
+import {startRest,pauseRest,resumeRest,resetRest,adjustRest} from '../src/focus-timer.js';
 
 function harness({initial='running',resume=null,session=true}={}){
- const doc=new EventTarget();doc.visibilityState='visible';
+ const doc=new EventTarget(),win=new EventTarget();doc.visibilityState='visible';
  const evidence={contexts:[],oscillators:[],primes:0,resumes:0,closes:0,session:[]};let now=0,type='ambient';
  const nav=session?{audioSession:{get type(){return type;},set type(value){type=value;evidence.session.push(value);}}}:{};
  class Audio extends EventTarget{
@@ -18,9 +18,10 @@ function harness({initial='running',resume=null,session=true}={}){
   close(){evidence.closes++;this.state='closed';return Promise.resolve();}
  }
  const state={profile:{restCountdownSound:true,restCompletionSound:true},draft:{id:'workout',restTimer:startRest(5,0)},upgrade:{haptics:true}},before=structuredClone(state),statuses=[];
- const controller=createRestAlerts({getState:()=>state,window:{AudioContext:Audio},document:doc,navigator:nav,onStatus:value=>statuses.push(value),now:()=>now});
+ win.AudioContext=Audio;
+ const controller=createRestAlerts({getState:()=>state,window:win,document:doc,navigator:nav,onStatus:value=>statuses.push(value),now:()=>now});
  const tick=at=>{now=at;for(const c of evidence.contexts)c.currentTime=at/1000;return controller.tick();};
- return {state,before,doc,nav,evidence,statuses,controller,tick,setNow:at=>now=at,get type(){return type;}};
+ return {state,before,doc,win,nav,evidence,statuses,controller,tick,setNow:at=>now=at,get type(){return type;}};
 }
 
 test('completion remains audible through an intervening autosave tick and stops immediately on dismissal',()=>{
@@ -57,4 +58,32 @@ test('a pending automatic resume does not block the next real gesture retry',asy
 test('permission refusal and absent Web Audio leave the timer authoritative and unchanged',async()=>{
  const h=harness({initial:'suspended',resume:()=>Promise.reject(Error('autoplay denied'))});await h.controller.arm();h.tick(0);h.tick(1000);await Promise.resolve();assert.equal(h.controller.getStatus(),'blocked');assert.deepEqual(h.state,h.before);assert.equal(h.evidence.oscillators.length,0);h.controller.stop();
  const statuses=[],doc=new EventTarget();doc.visibilityState='visible';const s={profile:{restCompletionSound:true},draft:{restTimer:startRest(5,0)}};const c=createRestAlerts({getState:()=>s,window:{},document:doc,navigator:{},onStatus:x=>statuses.push(x)});c.arm();assert.deepEqual(statuses,['unsupported']);c.stop();
+});
+
+test('adding rest time rearms the final countdown only for the extended deadline',()=>{
+ const h=harness();h.controller.arm();h.tick(0);h.tick(1000);
+ const old=h.evidence.oscillators.at(-1);h.state.draft.restTimer=adjustRest(h.state.draft.restTimer,15,1050);h.tick(1050);assert.equal(old.cancelled,1);assert.equal(h.evidence.oscillators.length,2);
+ for(let at=15000;at<=21000;at+=1000){h.tick(at);h.tick(at+1);}
+ assert.equal(h.evidence.oscillators.length,8);assert.deepEqual(h.evidence.oscillators.slice(2).map(v=>Math.round((v.scheduled*1000)%1000)),[140,140,140,140,140,580]);h.controller.stop();
+});
+test('a rapid reduction replaces the current cue instead of overlapping it',()=>{
+ const h=harness();h.controller.arm();h.tick(0);const first=h.evidence.oscillators[0];h.state.draft.restTimer=adjustRest(h.state.draft.restTimer,-15,50);h.tick(50);assert.equal(first.cancelled,1);assert.equal(h.evidence.oscillators.length,2);h.tick(60);assert.equal(h.evidence.oscillators.length,2);h.controller.stop();
+});
+test('pause and resume do not reprise a second, while reset cancels the old timer and starts a new sequence',()=>{
+ const h=harness();h.controller.arm();h.tick(0);const first=h.evidence.oscillators[0];h.state.draft.restTimer=pauseRest(h.state.draft.restTimer,50);h.tick(50);assert.equal(first.cancelled,1);h.state.draft.restTimer=resumeRest(h.state.draft.restTimer,10000);h.tick(10000);assert.equal(h.evidence.oscillators.length,1);h.state.draft.restTimer=resetRest(h.state.draft.restTimer,5,10050);h.tick(10050);assert.equal(h.evidence.oscillators.length,2);h.tick(11050);assert.equal(h.evidence.oscillators.length,3);h.controller.stop();
+});
+test('reset replaces an asynchronously pending old cue with the current new timer',async()=>{
+ let resolve;const h=harness({initial:'suspended',resume:context=>new Promise(r=>resolve=()=>{context.running();r();})});const ready=h.controller.arm();h.tick(1000);h.state.draft.restTimer=resetRest(h.state.draft.restTimer,5,1100);h.tick(1100);h.setNow(1200);resolve();await ready;assert.equal(h.evidence.oscillators.length,1);h.tick(1200);assert.equal(h.evidence.oscillators.length,1);h.controller.stop();
+});
+test('natural cue completion restores its session between sounds without render-driven interruptions',()=>{
+ const h=harness();h.controller.arm();h.tick(0);h.tick(50);assert.deepEqual(h.evidence.session,['transient']);h.evidence.oscillators[0].onended();assert.equal(h.type,'ambient');h.tick(100);assert.equal(h.evidence.oscillators.length,1);h.tick(1000);h.evidence.oscillators[1].onended();assert.deepEqual(h.evidence.session,['transient','ambient','transient','ambient']);h.controller.stop();
+});
+test('an older automatic resume refusal cannot overwrite a newer successful gesture',async()=>{
+ let reject;const h=harness({initial:'suspended',resume:(context,n)=>n===1?new Promise((_,r)=>reject=r):(context.running(),Promise.resolve())});const old=h.controller.arm({gesture:false});await h.controller.arm();assert.equal(h.controller.getStatus(),'ready');reject(Error('old autoplay refusal'));await old;assert.equal(h.controller.getStatus(),'ready');h.controller.stop();
+});
+test('pagehide releases an alert before a cached page freezes and pageshow never replays its expiry',()=>{
+ const h=harness();h.controller.arm();h.tick(0);const first=h.evidence.oscillators[0];h.setNow(50);h.win.dispatchEvent(new Event('pagehide'));assert.equal(first.cancelled,1);assert.equal(h.type,'ambient');h.tick(1000);assert.equal(h.evidence.oscillators.length,1);h.setNow(6000);h.win.dispatchEvent(new Event('pageshow'));assert.equal(h.evidence.oscillators.length,1);h.state.draft.restTimer=startRest(5,6000);h.tick(6000);assert.equal(h.evidence.oscillators.length,2);h.controller.stop();
+});
+test('vibration has independent opt-in and capability gates and fires once without requiring audio',()=>{
+ for(const allowed of [true,false]){const h=harness(),calls=[];h.nav.vibrate=pattern=>calls.push(pattern);h.state.profile.restCountdownSound=false;h.state.profile.restCompletionSound=false;h.state.profile.restVibration=true;h.state.upgrade.haptics=allowed;for(let at=0;at<=7000;at+=100)h.tick(at);assert.deepEqual(calls,allowed?[[100,60,180]]:[]);assert.equal(h.evidence.contexts.length,0);h.controller.stop();}
 });
