@@ -1,0 +1,99 @@
+{
+  "checks": [
+    "Production and preview initial light metadata resolves correctly before app rendering; Chromium parses manifests with distinct scope-relative identities",
+    "Both real app workers independently cache digest-verified icon/manifest assets; appearance changes leave synthetic journals and active workouts unchanged without navigation",
+    "Production and preview restart offline with their own journals, active workouts, private photo bytes, manifests, Apple icon and all PWA icon variants intact"
+  ],
+  "metadata": [
+    {
+      "scope": "/GymBro2.0/",
+      "theme": "light",
+      "manifest": {
+        "id": "./",
+        "name": "Gym Bro — Training journal",
+        "short_name": "Gym Bro",
+        "description": "Private strength training, meaningful progress.",
+        "start_url": "./",
+        "scope": "./",
+        "display": "standalone",
+        "background_color": "#f4f6f7",
+        "theme_color": "#f4f6f7",
+        "icons": [
+          {
+            "src": "aperture-light-v2-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+          },
+          {
+            "src": "aperture-light-v2-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+          },
+          {
+            "src": "aperture-light-v2-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+          },
+          {
+            "src": "aperture-light-v2-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+          }
+        ]
+      },
+      "svg": "http://127.0.0.1:5377/GymBro2.0/aperture-light-v2.svg",
+      "png": "http://127.0.0.1:5377/GymBro2.0/aperture-light-v2-favicon-32.png",
+      "apple": "http://127.0.0.1:5377/GymBro2.0/aperture-light-v2-apple-180.png"
+    },
+    {
+      "scope": "/GymBro2.0/preview/",
+      "theme": "light",
+      "manifest": {
+        "id": "./",
+        "name": "Gym Bro Preview",
+        "short_name": "GB Preview",
+        "description": "Private strength training, meaningful progress.",
+        "start_url": "./",
+        "scope": "./",
+        "display": "standalone",
+        "background_color": "#f4f6f7",
+        "theme_color": "#f4f6f7",
+        "icons": [
+          {
+            "src": "aperture-light-v2-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+          },
+          {
+            "src": "aperture-light-v2-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+          },
+          {
+            "src": "aperture-light-v2-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+          },
+          {
+            "src": "aperture-light-v2-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+          }
+        ]
+      },
+      "svg": "http://127.0.0.1:5377/GymBro2.0/preview/aperture-light-v2.svg",
+      "png": "http://127.0.0.1:5377/GymBro2.0/preview/aperture-light-v2-favicon-32.png",
+      "apple": "http://127.0.0.1:5377/GymBro2.0/preview/aperture-light-v2-apple-180.png"
+    }
+  ],
+  "errors": [],
+  "scope": "Synthetic fresh-profile desktop Chromium at Pages-shaped /GymBro2.0/ and /GymBro2.0/preview/. Includes actual manifest parser, verified workers/offline startup, synthetic saved journals and media. No Android/iOS physical installation or existing OS icon-refresh certification."
+}
