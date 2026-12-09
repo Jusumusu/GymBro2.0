@@ -1,12 +1,9 @@
 {
-  "version": "0.10.0",
+  "version": "0.11.0",
   "notes": [
-    "Gym Bro 0.10.0 brings interactive 3D anatomy, a clearer Focus workout and refined liquid-glass navigation.",
-    "Rotate and zoom the real 3D anatomy, select 14 familiar muscle groups and review your saved training. A stronger teal highlight selects both sides together, while smaller muscles share a simple group name. Drag to rotate and pinch to zoom in a minimal view.",
-    "The Balanced Training Panel keeps current-set logging, previous performance, progress and navigation within the mobile Focus view. Large text and the keyboard retain an accessible scrolling fallback.",
-    "Focus swipes follow your finger and settle with the selected expressive motion. Reduced Motion keeps transitions immediate.",
-    "Focus stays visible beside a compact workout menu. Existing workout tools remain available, and completed rest alerts have a large Dismiss Alert action.",
-    "Chart precision, outside-touch dismissal, weighted muscle distribution and rest-audio repairs remain included. Your history, photos, preferences and active workout are preserved.",
-    "Gains navigation now uses touch-responsive liquid glass, a softer floating selection and cleaner spacing. All seven sections stay visible without scrolling."
+    "Development preview for smart progression and mobile refinement. Production stays on the approved 0.10.0 release.",
+    "Three concepts each for simpler Focus, the optional Progression Map, button interactions and daily workout suggestions are available for review. Their final app presentation awaits your selections.",
+    "Independent audio reliability, approved-logo icon configuration and confirmed consistency fixes are being verified. Progression and daily recommendation logic is prepared without automatically changing plans or starting workouts.",
+    "Your saved history, active workouts, custom exercise IDs, body records, photos and existing preferences remain protected. The preview keeps a separate journal."
   ]
 }
