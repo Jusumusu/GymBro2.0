@@ -1,0 +1,41 @@
+{
+  "releasedCommit": "5bb99b1f76896256b080a302c0be532feb2d76b9",
+  "fromProduction": {
+    "version": "0.10.0",
+    "build": "f9a1b49abb18"
+  },
+  "fromPreview": {
+    "version": "0.10.0",
+    "build": "1356c7c95c7a"
+  },
+  "toPreview": {
+    "version": "0.11.0",
+    "build": "eb6f343104a8"
+  },
+  "runtimeInputDigest": "88726786ec0c050c02eabd19b530c1aab2bc30ed10ec982063772dd850508055",
+  "inputManifest": "inputs.json",
+  "releaseManifest": "candidate-release.json",
+  "changedRuntimeInputs": [],
+  "journal": {
+    "sessions": 13,
+    "plans": 3,
+    "customExercises": 2,
+    "photos": 1,
+    "priorFieldDigest": "1f506ffa64aca24430059962baed78339d1fbc3a6656b70a67a61db4859a64b5",
+    "preservedFieldDigest": "1f506ffa64aca24430059962baed78339d1fbc3a6656b70a67a61db4859a64b5",
+    "photoSHA256": "52a47a3f389e0ba3eba0fc65c85a080775e6b8159b5de71cd7087c237731ed1f"
+  },
+  "checks": [
+    "Exact released main builds 0.10 production f9a1b49abb18 and preview 1356c7c95c7a run beside distinct complete synthetic journals and private photos",
+    "Publishing candidate 0.11 offers an update while preserving the old document, paused rest timer and exact preview journal without automatic reload",
+    "Actual updater displays 0.11 preview notes and waits for the explicit install button with the entire old journal unchanged",
+    "Explicit installation plus a normal app save adds only inert opt-out defaults; all prior preferences, IDs, separate variation records, draft and photo bytes remain exact",
+    "Updated preview restarts offline with its exact complete journal and private media",
+    "First offline Anatomy visit renders WebGL using the exact licensed GLB from the new verified shell",
+    "All revision v2 light/dark installation assets load offline with release-matching SHA-256 and the parsed manifest retains the separate preview identity",
+    "Actual browser photo-inclusive old backup migrates safely and new opt-in preferences round-trip without mutating the stored journal, history or media",
+    "Returning offline to production retains its exact 0.10 build, separate journal, photo bytes, active worker and every cached and served production byte"
+  ],
+  "errors": [],
+  "scope": "Fresh synthetic mobile-size Chromium profile at Pages-shaped production and preview paths. Exact archived released 0.10 bundles, real explicit worker update to a privately copied 0.11 candidate, verified offline shell/model/icons, native photo-inclusive backups. No deployed production access or physical iPhone/WebKit/Android installation claim."
+}
