@@ -3,6 +3,7 @@
     "The exact released 0.10 preview worker controls an older complete synthetic journal and active draft",
     "New gallery opens under the still-active old worker without updating or migrating the app journal",
     "Every concept module and in-memory opt-in work with isolated current logic, while the old app state remains exact",
+    "Direct HTML review entry loads all concepts with correct assets, self-link and working-app destination without changing the installed preview journal",
     "Returning to the app retains the original installed 0.10 build and its active workout until explicit update"
   ],
   "errors": [],

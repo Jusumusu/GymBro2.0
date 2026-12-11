@@ -37,6 +37,10 @@ Both themes and 568/740/844px phone heights are selectable. Shortlists last only
 | Buttons | [Three options](review/previews/buttons-light-overview.png) | [Three options](review/previews/buttons-dark-overview.png) |
 | For today | [Three options](review/previews/daily-light-overview.png) | [Three options](review/previews/daily-dark-overview.png) |
 
+## Direct gallery link
+
+The private Site provides `/smart-progression-review.html`, a real HTML asset with an explicit base for the gallery resources and an explicit self-link. This avoids depending on a host resolving a nested folder URL. The original Pages-compatible gallery remains in place; no app entry, service worker, cache or journal is changed. Actual hosting directory behavior was not reproduced in this environment.
+
 ## Rendering, isolation and evidence
 
 `tests/browser-smart-design-review.mjs` exercises the built review with native Chromium touch/mouse/keyboard and media emulation. Captures show actual rendered states, not generated illustrations. Retained evidence and exact check groups are in `artifacts/smart-progression/design-review/results.json`; paired-theme images are beside it. The separate application consistency sweep is in AUDIT.md.

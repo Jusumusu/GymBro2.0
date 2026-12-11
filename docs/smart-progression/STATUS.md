@@ -4,7 +4,7 @@ Prepared December 11, 2026. Branch: `feature/smart-progression-mobile-refinement
 
 ## Review
 
-Twelve interactive concepts: three each for Focus, optional progression maps, buttons and daily recommendations, in paired light/dark themes. [Open the private design review](https://gym-bro-design-review.jesse03sousa.chatgpt.site/preview/docs/smart-progression/review/). Publication receipts and the draft PR link are maintained in the PR description. This link is handed off only after a successful native deployment receipt.
+Twelve interactive concepts: three each for Focus, optional progression maps, buttons and daily recommendations, in paired light/dark themes. [Open the private design review](https://gym-bro-design-review.jesse03sousa.chatgpt.site/smart-progression-review.html). Publication receipts and the draft PR link are maintained in the PR description. This link is handed off only after a successful native deployment receipt.
 
 Recommended: **Focus A · Map B · Buttons A · Today B**. [Design reasoning and actual captures](DESIGN_NOTES.md) explain each alternative and tradeoff. Final visual integration waits for the user's explicit selections, as required in [BRIEF.md](BRIEF.md). Shortlisting in the gallery is not approval. The gallery uses fictional in-memory journals and writes no storage.
 
@@ -24,7 +24,7 @@ Recommended: **Focus A · Map B · Buttons A · Today B**. [Design reasoning and
 - New gallery: **9 groups passed**, including 96 paired-theme viewport/height combinations; all Focus states; actual touch/mouse/keyboard interactions; confirmation and accessibility-media behavior; daily scenarios A–H plus rest; 32 actual captures; zero storage writes and runtime exceptions.
 - Existing app consistency: **9 groups passed** across 176 route layouts, 160 header/Focus states and eight dialog states, both themes.
 - Archived 0.10 → exact 0.11 preview update: **9 groups passed**, including explicit update, preserved records/draft/preferences/photos, first offline anatomy/icons, photo-inclusive backups and unchanged offline production.
-- Gallery under an old installed 0.10 worker: **4 groups passed**, without app update or journal changes.
+- Gallery under an old installed 0.10 worker and direct HTML entry: **5 groups passed**, without app update or journal changes.
 - Audio: **42 targeted unit checks**, **6 retained native-browser groups**, **4 new native-browser groups** passed. Icon generation: **32 assets/manifests** reproduced byte-for-byte; browser metadata/offline checks retained in ICONS.md.
 - Pure review-runtime dependency/digest check passed. Final review composition verifies every stable production file byte-for-byte. CI repeats units/backend/runtime and composition without publishing to GitHub Pages.
 
