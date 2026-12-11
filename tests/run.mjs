@@ -43,3 +43,15 @@ import './interactive-3d-scenario-regions.test.mjs';
 import './anatomy-3d-integration.test.mjs';
 
 import './workout-menu.test.mjs';
+
+import './smart-preferences.test.mjs';
+
+import './smart-icons.test.mjs';
+
+import './variation-progression.test.mjs';
+
+import './variation-review.test.mjs';
+
+import './daily-workout.test.mjs';
+
+import './schedule-identity.test.mjs';

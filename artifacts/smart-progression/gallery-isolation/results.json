@@ -1,0 +1,11 @@
+{
+  "checks": [
+    "The exact released 0.10 preview worker controls an older complete synthetic journal and active draft",
+    "New gallery opens under the still-active old worker without updating or migrating the app journal",
+    "Every concept module and in-memory opt-in work with isolated current logic, while the old app state remains exact",
+    "Returning to the app retains the original installed 0.10 build and its active workout until explicit update"
+  ],
+  "errors": [],
+  "oldController": "http://127.0.0.1:5782/preview/sw.js",
+  "scope": "Actual released worker and synthetic journal with the current network gallery. No app update/activation or journal writes; source Chromium only."
+}
