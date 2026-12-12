@@ -1,31 +1,38 @@
-# Smart progression — ready for design selection
+# Approved smart progression UI — implemented and verified
 
-Prepared December 11, 2026. Branch: `feature/smart-progression-mobile-refinement`, based on released main `5bb99b1f76896256b080a302c0be532feb2d76b9` / 0.10.0. Main has not changed or been merged. Current candidate preview: **0.11.0 / `eb6f343104a8`**. Composed production root remains **0.10.0 / `f9a1b49abb18`**, byte-identical to main.
+The user selected **Focus B · Progression Tree A · Button Interactions A · For Today B**. These designs are integrated in the actual app on `feature/smart-progression-mobile-refinement` / [draft PR #9](https://github.com/Jusumusu/GymBro2.0/pull/9). Main has not been merged or changed.
 
-## Review
+Candidate preview: **0.11.0 / `d323377a3109`**. Composed production root: **0.10.0 / `f9a1b49abb18`**, byte-identical to released main `5bb99b1f76896256b080a302c0be532feb2d76b9`.
 
-Twelve interactive concepts: three each for Focus, optional progression maps, buttons and daily recommendations, in paired light/dark themes. [Open the private design review](https://gym-bro-design-review.jesse03sousa.chatgpt.site/smart-progression-review.html). Publication receipts and the draft PR link are maintained in the PR description. This link is handed off only after a successful native deployment receipt.
+## Result
 
-Recommended: **Focus A · Map B · Buttons A · Today B**. [Design reasoning and actual captures](DESIGN_NOTES.md) explain each alternative and tradeoff. Final visual integration waits for the user's explicit selections, as required in [BRIEF.md](BRIEF.md). Shortlisting in the gallery is not approval. The gallery uses fictional in-memory journals and writes no storage.
+- **Focus B:** real current-set card, last performance, vertical set list and bottom exercise chooser. Exact loads, optional RIR, warm-up/drop/failure/superset behavior, menu tools and shared rest/audio remain. Fields stay reachable with small/keyboard-height viewports and large text.
+- **Tree A:** open from supported library movements or a saved program’s Progression map. Global/per-exercise opt-out, real separate histories, reviewed evidence, preferred pathways and dismissals remain optional. A future plan changes only after an exact-row review, new target prescription and explicit confirmation. Current drafts/history stay exact.
+- **Buttons A:** restrained press scale, visible keyboard focus, actual busy states, reduced-motion fallback and repeated-submit guards.
+- **Today B:** actual local schedule/block/habit recommendation, reason, alternate plans, temporary override, explicit pin/clear and decline. Starts are deliberate and atomically preserve an unambiguous schedule link and existing block targets. Completed/rest/new-journal states stay honest; active drafts retain the existing direct workout view.
+- Retained audio repairs, approved Aperture icon assets, additive backup-safe preferences and stable calendar identity correction are documented in AUDIO.md, ICONS.md, DATA_SAFETY.md and AUDIT.md. Persistent foreground blur did not reproduce; approved header appearance was retained.
 
-## Completed independent work
+[Actual selected-screen PDF](selected-ui.pdf), [implementation details](IMPLEMENTED.md), [Focus preservation](FOCUS_APPLIED.md), [daily integration](DAILY_UI.md) and [original review](DESIGN_NOTES.md) record behavior and limits.
 
-- [Audio](AUDIO.md): four reproduced countdown/resume/navigation defects repaired. Existing normal/Focus player and settings retained. Short feature-detected transient sessions remain a hint, with ordinary Web Audio fallback; external music control is not promised.
-- [Icons](ICONS.md): existing approved Aperture / Identity D artwork retained, versioned standard/Apple/maskable/favicon assets and corrected metadata/theme initialization. Physical installed-shortcut refresh remains OS-controlled.
-- [Variation logic](VARIATION.md): branched relationships on stable existing IDs, separate histories, conservative opt-in suggestions and explicit reviewed-plan replacement. Pure engine prepared; new app interface is not integrated.
-- [Daily logic](DAILY.md): local deterministic draft/selection/schedule/block/habit/rotation/fallback order, completion/rest guards and explainable evidence. Pure engine prepared; released home presentation remains unchanged.
-- [Compatibility](DATA_SAFETY.md): additive inert preferences, existing schema/backup formats, no record rewriting or storage resets. Real archived-release update and backup/photo checks passed.
-- [Consistency](AUDIT.md): stable plan IDs replace incorrect name-only calendar completion. Ambiguous legacy occurrence keys are not automatically linked; structural key migration is deferred. [Header investigation](HEADER_BLUR.md) reproduced no persistent foreground blur, so approved header appearance was retained.
-- Self-contained gallery dependency bundle fixes a reproduced mixed-module failure under the old installed app worker. The old app remains usable without installing the new preview to view the review.
+## Executed checks
 
-## Executed validation
+| Check | Actual result |
+| --- | --- |
+| Full project unit suite | **521 passed**, zero failed |
+| Backend suite | **9 passed**, zero failed |
+| Actual integrated app | **11 groups passed**: schedules/blocks, daily controls, paired-theme mobile card/tree layouts, native press/reduced-motion, rapid starts, Focus logging, exact plan replacement, focus return, library entry, backups and completed/rest/new-journal states; zero runtime errors and no concurrent runtime input changes |
+| Actual Focus B | **7 groups passed**, 48 paired-theme layouts across 320–1440px and 568/740/844px; real logging/timer/navigation, large text at 360px visual height, distinct set types/supersets and native expiry; zero errors |
+| Native audio with integrated Focus | **6 groups passed**: real PCM, trusted normal/Focus activation, all countdowns/completion, autosave continuity, suspension recovery and opt-out |
+| Exact archived 0.10 → selected 0.11 update | **9 groups passed**: explicit update, exact old records/draft/preferences/photo bytes, first offline anatomy/icons, photo-inclusive backups and unchanged offline production; candidate `d323377a3109`, concurrent runtime changes `[]` |
+| Old installed worker / direct gallery entry | **5 groups passed**, with no app update or journal changes |
+| Checked review runtime and composed build | Pure dependency/digest check passed; every stable production file verified byte-identical |
 
-- Full project unit suite: **490 passed**, zero failed. Backend: **9 passed**, zero failed.
-- New gallery: **9 groups passed**, including 96 paired-theme viewport/height combinations; all Focus states; actual touch/mouse/keyboard interactions; confirmation and accessibility-media behavior; daily scenarios A–H plus rest; 32 actual captures; zero storage writes and runtime exceptions.
-- Existing app consistency: **9 groups passed** across 176 route layouts, 160 header/Focus states and eight dialog states, both themes.
-- Archived 0.10 → exact 0.11 preview update: **9 groups passed**, including explicit update, preserved records/draft/preferences/photos, first offline anatomy/icons, photo-inclusive backups and unchanged offline production.
-- Gallery under an old installed 0.10 worker and direct HTML entry: **5 groups passed**, without app update or journal changes.
-- Audio: **42 targeted unit checks**, **6 retained native-browser groups**, **4 new native-browser groups** passed. Icon generation: **32 assets/manifests** reproduced byte-for-byte; browser metadata/offline checks retained in ICONS.md.
-- Pure review-runtime dependency/digest check passed. Final review composition verifies every stable production file byte-for-byte. CI repeats units/backend/runtime and composition without publishing to GitHub Pages.
+New retained evidence lives under `artifacts/smart-progression/applied/`, `focus-applied/`, `audio-applied/` and `upgrade/`. Additional scoped daily UI evidence covers 42 card and 28 dialog states. Earlier pre-selection gallery/audit receipts remain historical evidence, not a claim that the selected UI was integrated at that time.
 
-All records and screenshots are synthetic. Browser evidence uses Chromium with mobile viewport/touch/media emulation and real IndexedDB, service workers, Web Audio and WebGL. Physical iOS/Android, WebKit, real mobile keyboards, music ducking/Bluetooth and OS Home Screen caching are not certified. No new UI selection, final UI integration or main merge is claimed.
+The integration checks found and fixed dialog focus return after plan redraw, legacy Focus input scroll margins and a traveling highlight briefly covering set labels. A test selector was corrected to choose visible library results rather than hidden recent rows. The upgrade test now validates the actual candidate release notes rather than the superseded development-review copy.
+
+## Preview and boundaries
+
+The composed preview and actual captures are available locally. The earlier private Site reports native deployment success, but the user’s Chrome shows ERR_FAILED at its root. The Cloud environment’s published policy rejected access to that hostname; live reachability remains unresolved. Do not treat a publication receipt alone as proof this user can open that Site. No audience or protection-rule changes were made.
+
+All journals/captures are synthetic. Chromium exercised actual IndexedDB, workers, Web Audio, WebGL, native touch/mouse and media emulation. Physical iOS/Android, WebKit, mobile keyboards, OS shortcut refresh and external music/Bluetooth remain unverified. Different variation records, custom IDs, historical data, preferences, backup formats and production/preview scopes are preserved. **Nothing merged into main.**

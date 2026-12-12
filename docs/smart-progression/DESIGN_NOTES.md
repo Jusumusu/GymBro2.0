@@ -1,10 +1,10 @@
 # Smart progression design review
 
-Prepared December 11, 2026 on `feature/smart-progression-mobile-refinement`. These are interactive proposals, not selected app UI. All review journals are fictional and held in memory. The approved 0.10 Aero identity, fonts, color tokens and lightly frosted material remain the starting point.
+Prepared December 11, 2026 on `feature/smart-progression-mobile-refinement`. The user selected Focus B, Progression Tree A, Button Interactions A and For Today B on December 11, 2026. The unselected studies remain here as review history. All review journals are fictional and held in memory. The approved 0.10 Aero identity, fonts, color tokens and lightly frosted material remain the starting point.
 
 ## Recommended combination
 
-**Focus A · Map B · Buttons A · Today B**. This keeps the logging surface quiet, uses a compact journey instead of a complex map, gives actions subtle immediate feedback and keeps the recommendation with its reason and override. Choose any combination or request a refinement before integration.
+**Focus A · Map B · Buttons A · Today B**. This keeps the logging surface quiet, uses a compact journey instead of a complex map, gives actions subtle immediate feedback and keeps the recommendation with its reason and override. This was the initial recommendation. The user instead chose **Focus B · Tree A · Buttons A · Today B**, which now controls implementation.
 
 | Area | A | B | C |
 | --- | --- | --- | --- |
@@ -49,6 +49,6 @@ An actual old 0.10 preview service worker initially caused a mixed-module import
 
 The gallery also preserves a scrolled journey across node selection, traps dialog focus and restores its opener, validates numeric inputs without replacing the active editor and honors reduced motion/transparency. Physical iOS/Android, WebKit, OS keyboards, music ducking and installed shortcut-cache refresh remain unverified. AUDIO.md and ICONS.md record platform-specific evidence and limits.
 
-## Approval boundary
+## Approved implementation
 
-The feature branch already contains independent audio repairs, approved-icon metadata/assets, inert additive preferences and a narrow schedule-identity correction. Variation and daily engines are prepared and tested; their new app controls and routing are not wired into the released screens. Final Focus, map, button system and daily presentation wait for explicit selections. Nothing has merged into main.
+The selected **Focus B · Tree A · Buttons A · Today B** interfaces are integrated in the actual 0.11 development app. Independent audio repairs, approved-icon assets, inert additive preferences and the narrow schedule-identity correction are retained. See IMPLEMENTED.md and STATUS.md for behavior and executed verification. Nothing has merged into main.

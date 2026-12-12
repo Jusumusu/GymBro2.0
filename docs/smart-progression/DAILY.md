@@ -2,7 +2,7 @@
 
 `src/daily-workout.js` exports `recommendDailyWorkout(state, date, options?)`. It reads existing local journal data and returns an advisory value. It never starts a workout, changes a plan or schedule, migrates state, writes storage, contacts a service, or reads the system clock.
 
-The real home screen retains its released presentation until a daily recommendation concept is selected. The isolated review uses fictional data and this same function.
+The real home screen now uses the selected Quiet Workout Card B through daily-ui.js and the shared app start transaction. Existing active drafts still open directly in their workout. The isolated review retains fictional data and this same pure function. See DAILY_UI.md and IMPLEMENTED.md for the actual integration.
 
 ## API
 

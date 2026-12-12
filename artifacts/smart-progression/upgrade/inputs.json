@@ -1,16 +1,16 @@
 {
   "releasedCommit": "5bb99b1f76896256b080a302c0be532feb2d76b9",
-  "copiedAt": "2026-12-11T20:13:32.860Z",
-  "copiedInputDigest": "2885b85fb8a94062edd342661b9c64132d0802555758130225711803ad9d1bcf",
-  "runtimeInputDigest": "88726786ec0c050c02eabd19b530c1aab2bc30ed10ec982063772dd850508055",
+  "copiedAt": "2026-12-12T14:57:51.721Z",
+  "copiedInputDigest": "9f4bc6d1fa98de67711671fa794eda755bd39e60bae6d6a13cdc70ce026f9a42",
+  "runtimeInputDigest": "2912a6d779940f3bf1b4218b72ec82882a636919332eff38ae9c76a01ff8c282",
   "files": {
     "src/active-workout.js": {
       "bytes": 1889,
       "sha256": "fe4a3b8b4d8c26940c3e785ae9335daefd7227d0aff839328e77fb06901d6a65"
     },
     "src/advanced-controller.js": {
-      "bytes": 30833,
-      "sha256": "1af12d2af2030b3fb7d79407baaa6e0fbb8476f25a42f9f546aa83706e41e1bb"
+      "bytes": 31609,
+      "sha256": "351d0374c6229aa0c3f119ef6472435d3af76319391454e4c7020a7dadc3e0b7"
     },
     "src/advanced-data.js": {
       "bytes": 9329,
@@ -21,8 +21,8 @@
       "sha256": "3699977a997a270a2215d7f2e5a12f7435785fe18d4d0d8a15d349f3ef82d969"
     },
     "src/advanced-ui.js": {
-      "bytes": 15705,
-      "sha256": "d6f05b8f7f46eee59d614e10a736bce93b329a52e20f5be5eba406b15c27f8c1"
+      "bytes": 15769,
+      "sha256": "78fb9389ecf2d4af720b27943630e04c5011fbac7c8a60047f9a699407d6098d"
     },
     "src/analytics.js": {
       "bytes": 6218,
@@ -69,8 +69,8 @@
       "sha256": "bdc85caa1fb0778ec56f99fc0efdf4ed3518f6580929286fe7d08afa32ff1a23"
     },
     "src/app.js": {
-      "bytes": 95687,
-      "sha256": "bb9a8ced36acdce60b8453738114965b2d98e7b850e3df4ebe4cc5449ca171d3"
+      "bytes": 99652,
+      "sha256": "f41b2716223338055d753c30f21cca7ad8d2c774499a8cb335a3f390b7418596"
     },
     "src/appearance-init.js": {
       "bytes": 2117,
@@ -120,6 +120,14 @@
       "bytes": 5258,
       "sha256": "428f6ec6c594b733d9c35405bebb1c844188006ac7758e9ffd1d438c0fe8c55f"
     },
+    "src/daily-ui.css": {
+      "bytes": 4543,
+      "sha256": "eeedb7521e728ec2561cfdc7b75f75d80cafed91e0c3cdb35625be7b3b8f3154"
+    },
+    "src/daily-ui.js": {
+      "bytes": 12401,
+      "sha256": "e49af1b9d1442cc35e30d21e32b0ae01ad48c517c813bc23c5c15a2de08b9969"
+    },
     "src/daily-workout.js": {
       "bytes": 12879,
       "sha256": "1c72099d3e4506a744a370c20c44a1daa5d3cc98236831bc5e82c892fffa76fe"
@@ -145,8 +153,8 @@
       "sha256": "d15a6f24b16f41b0429ec05471243789d2ab6f26f844ca0b9828c3563458330d"
     },
     "src/exercise-browser-ui.js": {
-      "bytes": 8036,
-      "sha256": "e57dd4e8e1f6c0d4f5e5b419ca62310fc62c8aaa321e79ba2d9033d89d703988"
+      "bytes": 8121,
+      "sha256": "951db456758518405afaa3903c048062d088b62682b64d2bbd77cd37e215a9ca"
     },
     "src/exercise-browser.js": {
       "bytes": 5667,
@@ -268,6 +276,14 @@
       "bytes": 6009,
       "sha256": "e893ef4a8effe4b27b87cff713203355986137f1e91923c87ea0652c5cba74ec"
     },
+    "src/smart-focus.css": {
+      "bytes": 8026,
+      "sha256": "84e042f40287f1f0ae49ce2c422bca48e2dcefad40ba03f55860f4d8084bb736"
+    },
+    "src/smart-interactions.css": {
+      "bytes": 1220,
+      "sha256": "7a21ca64c778ea13e4b62ca03542004098ab0b098cbde44906ca7f4255811696"
+    },
     "src/smart-preferences.js": {
       "bytes": 4315,
       "sha256": "e4cb0b63bc1b34cf76e2685e604a0ae431ee5c75d42bf2a180a6f150cc918e37"
@@ -308,9 +324,21 @@
       "bytes": 13350,
       "sha256": "b003ddee309e466b4f7040a7df097dc9b5f95ee19f5473aea8772fa77fb96f84"
     },
+    "src/variation-controller.js": {
+      "bytes": 12126,
+      "sha256": "47ead471069160cf2977ba414e8ab7989193b23475487ee52955b928c0649f64"
+    },
     "src/variation-progression.js": {
       "bytes": 17518,
       "sha256": "e94458511b33c119892e86cc613bfb802e0a362c3b13272a22ced0cf36b700d9"
+    },
+    "src/variation-ui.css": {
+      "bytes": 7244,
+      "sha256": "4c6e28619e9b0e9ac550d0bfa90b1ff253752d5669bf43d75460ddcd9e311698"
+    },
+    "src/variation-ui.js": {
+      "bytes": 17191,
+      "sha256": "76da916fc8b3001b0a197d2c98c6804b1c539a9486aac95e8b741f2721088bf2"
     },
     "src/weekly-review-ui.js": {
       "bytes": 11633,
@@ -341,8 +369,8 @@
       "sha256": "39ef60b0ff0dfd6434c3258dc8cce7509683b6771ed4a6f9893d315248479d69"
     },
     "src/workout-motion.js": {
-      "bytes": 8822,
-      "sha256": "2a84d4762e9d0e602ff367fcda77b01a4c0a8ab3e8b6ae71eb1e56e282b67066"
+      "bytes": 8864,
+      "sha256": "96585266fdd1160bd9db6ed950b3d3ffba063331ae714e410f752660f8ea20a8"
     },
     "src/workout-navigation.js": {
       "bytes": 5007,
@@ -525,8 +553,8 @@
       "sha256": "424ba29f223f26294adc454d8e30908d288fd8815e54cc0eae45e887e42c720b"
     },
     "public/release-notes.json": {
-      "bytes": 773,
-      "sha256": "acbb68abad98772af2686d8362d213a9979209d827aca5f2f749eb026a20d03f"
+      "bytes": 875,
+      "sha256": "a1b1e20bb297230351878af4cc548c97a925f0a7ce27000fab04a989f1e95a12"
     },
     "public/sw.js": {
       "bytes": 3077,
@@ -577,12 +605,16 @@
       "sha256": "36ca04576b0c7b9ce2a4f580e0850f624022a24f74fa70229dc38f8b335d285c"
     },
     "scripts/build-review.mjs": {
-      "bytes": 1206,
-      "sha256": "125df5749dc83fbc1b37ca152bfd0012b811a7088f3d6e5fc26063f78f0d4c6d"
+      "bytes": 1758,
+      "sha256": "a4d1047e9fa79ba7179f98c402ea47c7bd5ef2bdce0759b5f6392c1923b02b71"
     },
     "scripts/build-site.mjs": {
       "bytes": 918,
       "sha256": "f9573cb27203547fcf0d10f9c00f6bbffc4bd2b36f357015cd5f965cfc68bfc3"
+    },
+    "scripts/build-smart-review-runtime.mjs": {
+      "bytes": 2797,
+      "sha256": "b42e3d627125a74e0fc8a9e4a1480b606afd136eeb7b8a1162486b9592b68d3a"
     },
     "scripts/build-visual-review.mjs": {
       "bytes": 1336,
@@ -1285,20 +1317,32 @@
       "sha256": "86e2dd79f1f266a9958bd238848279953e6fb296c35f2bc338fc9b3d360e325b"
     },
     "docs/smart-progression/AUDIT.md": {
-      "bytes": 5772,
-      "sha256": "81068d3a3751b425c697e263d23861171f3e534617a6874c27bccae31cd9c1f8"
+      "bytes": 6525,
+      "sha256": "5fc5f67b2f989cedb0fdfa53dbe0555b82328be655298e53fecb0e6d171ef034"
     },
     "docs/smart-progression/BRIEF.md": {
       "bytes": 46498,
       "sha256": "f97e5f75cac685644a4f306cc4b475d94f8198b22793119a3018785ca7316def"
     },
     "docs/smart-progression/DAILY.md": {
-      "bytes": 8663,
-      "sha256": "2b58c506c0d20102b35d5557cc5a7d3712e1df8a46fc6ebc69ff7c182d984611"
+      "bytes": 8808,
+      "sha256": "69cb55629f9bb84e9356f74b68fddf1e2ca09f54840be2fa5d4e73c29a3039e5"
+    },
+    "docs/smart-progression/DAILY_UI.md": {
+      "bytes": 2866,
+      "sha256": "86f5a7839e58936defad1ed7d99ca5435997c0c5bb897fcc4077e74962455356"
     },
     "docs/smart-progression/DATA_SAFETY.md": {
       "bytes": 7137,
-      "sha256": "1517f60d505ed65f5f65e0fc9a31b3c12caf58aaccadb458fc55aab737097045"
+      "sha256": "101e1366c2074b33c75d1f84f1cadedb484e5486be963ba86cbf37ed403f7fea"
+    },
+    "docs/smart-progression/DESIGN_NOTES.md": {
+      "bytes": 7118,
+      "sha256": "b7afb33ee90268aaa80f575b43973b7ae5ec72321f541219e1b5a5ee3f826806"
+    },
+    "docs/smart-progression/FOCUS_APPLIED.md": {
+      "bytes": 4063,
+      "sha256": "7295b63d633c49d3b59835b82ecb789df946d5b469b410e5afa3d962eddd40e5"
     },
     "docs/smart-progression/HEADER_BLUR.md": {
       "bytes": 5824,
@@ -1308,9 +1352,13 @@
       "bytes": 8996,
       "sha256": "0653ab4d060113e59ef2dc473cc31815e5e675ad4a9ed3fcb4b94f02389a6029"
     },
+    "docs/smart-progression/IMPLEMENTED.md": {
+      "bytes": 5783,
+      "sha256": "7998fa71591a98d9e126bdb4529c904e47a851d04eecfd486b9cda95d7bfb4a2"
+    },
     "docs/smart-progression/STATUS.md": {
-      "bytes": 1010,
-      "sha256": "b3390ea3d5d81249836a702e6875e70a8aafcbf96b33136d531c731bf88ec985"
+      "bytes": 4621,
+      "sha256": "1bc6bae970eba3a22cdbfdb32435872dc261089fb4b051bd6b371bf91d8957ff"
     },
     "docs/smart-progression/VARIATION.md": {
       "bytes": 15123,
@@ -1329,8 +1377,8 @@
       "sha256": "0feb0296849109be8bb322e2c3fa7201fc8a222c0a9056a85952cef9f52d637c"
     },
     "docs/smart-progression/review/daily.js": {
-      "bytes": 16944,
-      "sha256": "a4ce4a22d49ac3b1a7a66054311b506d3cabd9cb49da0ea997632be25c7a4662"
+      "bytes": 16929,
+      "sha256": "99425649159dfee6b8425b08b1208088ca0be8f363fb6e4f145bfbac8623b7e5"
     },
     "docs/smart-progression/review/focus.css": {
       "bytes": 7459,
@@ -1341,24 +1389,240 @@
       "sha256": "39467673c3e06292d02b0853bc0684eaf3c2a2ac252e9fe70369b6a6b9d09002"
     },
     "docs/smart-progression/review/index.html": {
-      "bytes": 4873,
-      "sha256": "a074c122166d9021cef5bc5241ee43631cdc2965b62c540becac658dd8ff9d48"
+      "bytes": 4864,
+      "sha256": "70af8b1085e5edc959f3cfdc48434ccd96465b578df2625458dfec421884d2cd"
+    },
+    "docs/smart-progression/review/previews/approved-icons.png": {
+      "bytes": 64711,
+      "sha256": "2c1813d975d3a586d4f597d005ee4cbc0feba993e57fcda409443169a46ef77d"
+    },
+    "docs/smart-progression/review/previews/buttons-a-dark.png": {
+      "bytes": 38962,
+      "sha256": "4d5ac828f0f0563f520eb229f3bc8998884ad7ad183dc36477527515c94255bf"
+    },
+    "docs/smart-progression/review/previews/buttons-a-light.png": {
+      "bytes": 38512,
+      "sha256": "6b27e1be25a157af2ec9c8b2504db2bf88d0219294a0d6f399294035e49d443f"
+    },
+    "docs/smart-progression/review/previews/buttons-b-dark.png": {
+      "bytes": 40555,
+      "sha256": "6a0c7675285734c11989efa4c8210d94f0be1bf6f05b4411d8693da73c749194"
+    },
+    "docs/smart-progression/review/previews/buttons-b-light.png": {
+      "bytes": 40481,
+      "sha256": "9b2a5481c26d2d709f627b26c63b3383d255df6c8bf48de5b46f84447f3e9705"
+    },
+    "docs/smart-progression/review/previews/buttons-c-dark.png": {
+      "bytes": 64093,
+      "sha256": "e1fc44a51b293bcdba8fb71c8f2a54e5f21f8b45b80799dcf5536338e6886246"
+    },
+    "docs/smart-progression/review/previews/buttons-c-light.png": {
+      "bytes": 56070,
+      "sha256": "fa86267a7a029a4aef62f0ba7f5ad5a7cad6e765a065394617bad29dae34ce9c"
+    },
+    "docs/smart-progression/review/previews/buttons-dark-overview.png": {
+      "bytes": 194788,
+      "sha256": "bc825c69c4003150c1f0876cad53c749f9c97bc7d05aaa227d39563f1ca4d5ce"
+    },
+    "docs/smart-progression/review/previews/buttons-light-overview.png": {
+      "bytes": 185444,
+      "sha256": "355f5b8e228bae0c2f33aafbe0eac486c30563a844b8cc173f74e5b813bc862c"
+    },
+    "docs/smart-progression/review/previews/daily-a-dark.png": {
+      "bytes": 33727,
+      "sha256": "abd57e55353ebea9a62ed2709b4ffe465897cf6322a42f51d4e5536804cf799e"
+    },
+    "docs/smart-progression/review/previews/daily-a-light.png": {
+      "bytes": 33370,
+      "sha256": "f9a8ac2728f9512d0c92dfb5c42dcac31db0fdb05b04bd9a5f4813fee0429456"
+    },
+    "docs/smart-progression/review/previews/daily-b-dark.png": {
+      "bytes": 34821,
+      "sha256": "e511ec85ec770a2d86afa82c43e60b04527a3e59c4e922e49baeec07e2ac17ea"
+    },
+    "docs/smart-progression/review/previews/daily-b-light.png": {
+      "bytes": 34480,
+      "sha256": "5f536449725a31f5aaa19e78d3e05acf303276fac96bb65eb19803860bbf53ca"
+    },
+    "docs/smart-progression/review/previews/daily-c-dark.png": {
+      "bytes": 32367,
+      "sha256": "4441f21b60623256f6df1becee64ad7bfc9774e530548ff6acc48d977d1832a7"
+    },
+    "docs/smart-progression/review/previews/daily-c-light.png": {
+      "bytes": 32274,
+      "sha256": "25c3bad887beb7079fca97d08bee1e1755d1ca3e24b1b936bd04c715f75c2859"
+    },
+    "docs/smart-progression/review/previews/daily-dark-overview.png": {
+      "bytes": 166168,
+      "sha256": "becfb71e54d623796f757b91e06db4dd39be721354cd7c51a17aa2cf9f56db69"
+    },
+    "docs/smart-progression/review/previews/daily-light-overview.png": {
+      "bytes": 166163,
+      "sha256": "c58d22545cca2ebe48e09481ccc077516369cd15d170317e8b1b6d684b22593c"
+    },
+    "docs/smart-progression/review/previews/focus-a-dark.png": {
+      "bytes": 28938,
+      "sha256": "0c2114d7f6acf6f17dd5adc70ab36dc141fbb16ad7ae3645cea60bb3e9b0c2ed"
+    },
+    "docs/smart-progression/review/previews/focus-a-light.png": {
+      "bytes": 28736,
+      "sha256": "4492cdb3466f626cded6c81d32285760daf85f5a365104641c7a3a9d601aac29"
+    },
+    "docs/smart-progression/review/previews/focus-b-dark.png": {
+      "bytes": 30788,
+      "sha256": "b519c28500838af857fae7ec20177a4c6dc0e7e6ce25714d72fbede2a7b3eed6"
+    },
+    "docs/smart-progression/review/previews/focus-b-light.png": {
+      "bytes": 30519,
+      "sha256": "e32ec94c8c50ccbf76b77ebaa5e642883b64f840cef288fb5f44df430c288d16"
+    },
+    "docs/smart-progression/review/previews/focus-c-dark.png": {
+      "bytes": 25530,
+      "sha256": "e9ed13a1c8ede2d8c857c09f99c8d47e3667b9ba244508f8f531e646b3a942be"
+    },
+    "docs/smart-progression/review/previews/focus-c-light.png": {
+      "bytes": 25389,
+      "sha256": "c1bfd1b323086af83b67937802ae30458bf9d34a3deb88a68fd7393cd1fbdd72"
+    },
+    "docs/smart-progression/review/previews/focus-dark-overview.png": {
+      "bytes": 156591,
+      "sha256": "866d136d248487db9ee6c732a93b9af56e0376acf5d9a9681eafe38699d8af10"
+    },
+    "docs/smart-progression/review/previews/focus-light-overview.png": {
+      "bytes": 155932,
+      "sha256": "bfcf8e69f147579b3ba30ef362a5bb11f517642191bfd593516421e577036cb9"
+    },
+    "docs/smart-progression/review/previews/progression-a-dark.png": {
+      "bytes": 41360,
+      "sha256": "e739ad88072ee1d9b7d4d3976b41468ec81ab07934bc2e496ef29d681cf51683"
+    },
+    "docs/smart-progression/review/previews/progression-a-light.png": {
+      "bytes": 40885,
+      "sha256": "f6b40a2f0921789adfc973c0d0b66aee4004475fc6bd79998bde375dfbfc29a0"
+    },
+    "docs/smart-progression/review/previews/progression-b-dark.png": {
+      "bytes": 43349,
+      "sha256": "b0901265744829bbbec156f0cfb9e78a0e75bcd35a3702a0409aed780882aa91"
+    },
+    "docs/smart-progression/review/previews/progression-b-light.png": {
+      "bytes": 42769,
+      "sha256": "dacf2b12a485fdd4fb213abf510ac584fb4bcdd964f5c56f614250ff53fe6e46"
+    },
+    "docs/smart-progression/review/previews/progression-c-dark.png": {
+      "bytes": 42777,
+      "sha256": "363a22447c4a2011bb5e36929e5b70b634cf5c1ac8b77c540719afaa6ecd4ab6"
+    },
+    "docs/smart-progression/review/previews/progression-c-light.png": {
+      "bytes": 42305,
+      "sha256": "56b450958987caf5ce8a89b613830e520c52f38e13e46e41e9611c15c7e33b08"
+    },
+    "docs/smart-progression/review/previews/progression-dark-overview.png": {
+      "bytes": 188324,
+      "sha256": "7610afc164dd1f0ff29b6b7547ca0b222181103448bf3d35a5c847282c12a433"
+    },
+    "docs/smart-progression/review/previews/progression-light-overview.png": {
+      "bytes": 187684,
+      "sha256": "c3f9010aafe44a7a24f9f39673977987d58a582cbbd9774a74940c88dccf4df9"
     },
     "docs/smart-progression/review/progression.css": {
       "bytes": 11023,
       "sha256": "30daba5ff1b233d01189a5051c458eed1c225bcf2bf8a224c21cf97cf052a7b7"
     },
     "docs/smart-progression/review/progression.js": {
-      "bytes": 16845,
-      "sha256": "c64b8e4c4baa12c3db956a576ee704a26a811781bfa32939f02351abf4dd5795"
+      "bytes": 16962,
+      "sha256": "44aaa0d805fa89e3474478ea12d38d57b957ffccefad44091a55c70a8bfb713b"
     },
     "docs/smart-progression/review/review.css": {
-      "bytes": 11769,
-      "sha256": "9493d1f8362c09b5bdf681f7e9d224ef3c8e16ce88ca2ebb1e22a0a1f5cd5e6f"
+      "bytes": 12636,
+      "sha256": "b707b06e678110e8a971fab3e94b4de2a32fd56bb949670e97ec573d274efbe1"
     },
     "docs/smart-progression/review/review.js": {
-      "bytes": 10914,
-      "sha256": "8aa886863ebec5b313801757150c1f01a0a7c91b2bfcf286844009c66eccb622"
+      "bytes": 11327,
+      "sha256": "de12540b0fb42d49cbdf990c882788f361146c24dfc9b63b43f7410ae8feca93"
+    },
+    "docs/smart-progression/review/runtime/active-workout.js": {
+      "bytes": 1889,
+      "sha256": "fe4a3b8b4d8c26940c3e785ae9335daefd7227d0aff839328e77fb06901d6a65"
+    },
+    "docs/smart-progression/review/runtime/advanced-data.js": {
+      "bytes": 9329,
+      "sha256": "1b32c76eec060b8ea539c1d327fdb6b4f40923613c660041431508550064557e"
+    },
+    "docs/smart-progression/review/runtime/calendar.js": {
+      "bytes": 1173,
+      "sha256": "204ea604e44c957c86c577258fc168d02946ec2c7e87de9dcfc56fd5e17959eb"
+    },
+    "docs/smart-progression/review/runtime/daily-workout.js": {
+      "bytes": 12879,
+      "sha256": "1c72099d3e4506a744a370c20c44a1daa5d3cc98236831bc5e82c892fffa76fe"
+    },
+    "docs/smart-progression/review/runtime/dm-sans.woff": {
+      "bytes": 90512,
+      "sha256": "13885c5bc6d37c46b31d996f2566b1cff06fca0a1e0f7c3698a58c4062d95951"
+    },
+    "docs/smart-progression/review/runtime/exercise-catalog-weekly.js": {
+      "bytes": 17034,
+      "sha256": "89ed050a29837f1a6918c962d2ac12d111d71697d78eeb88be1fa3bb803af0f3"
+    },
+    "docs/smart-progression/review/runtime/exercise-catalog.js": {
+      "bytes": 44801,
+      "sha256": "7da8613bad8cc2f62e71fb56359efcd21bbc56205d73198ed28314b4330718af"
+    },
+    "docs/smart-progression/review/runtime/exercise-definition.js": {
+      "bytes": 1159,
+      "sha256": "a9e5757b1e22ee4e5070daffc46fb3ee8cc6f2a27a346e242fa31329d318cf68"
+    },
+    "docs/smart-progression/review/runtime/exercise-equipment.js": {
+      "bytes": 792,
+      "sha256": "31eb88387367b995fbaf70ea6c7da7488505986ffdf5a7577de14a3f82cc091a"
+    },
+    "docs/smart-progression/review/runtime/exercise-variation-graph.js": {
+      "bytes": 8188,
+      "sha256": "62a07a7e818bd476dcb1cec52c26583c2f85fc014e67f1a6f3b2405212011c76"
+    },
+    "docs/smart-progression/review/runtime/exercises.js": {
+      "bytes": 10953,
+      "sha256": "ae19b4c9625507eb40393b8b5f00271268879358af82122e577ec2a1938c33f9"
+    },
+    "docs/smart-progression/review/runtime/extensions.js": {
+      "bytes": 7840,
+      "sha256": "92fc9b92c7758edab7e33ccd01a05eac89156614dda79ecb6d083ea952adcdc1"
+    },
+    "docs/smart-progression/review/runtime/manrope.woff": {
+      "bytes": 34868,
+      "sha256": "424ba29f223f26294adc454d8e30908d288fd8815e54cc0eae45e887e42c720b"
+    },
+    "docs/smart-progression/review/runtime/model.js": {
+      "bytes": 6923,
+      "sha256": "36cb5889607256358c2ad9534a0e93d61a1027554cba8136fcf0c3a80f6ccd8e"
+    },
+    "docs/smart-progression/review/runtime/muscle-contributions.js": {
+      "bytes": 6040,
+      "sha256": "e69bc345d31ee67ab562fe3fa610089234e6df28d4d015151371ac10311c15ef"
+    },
+    "docs/smart-progression/review/runtime/recurrence.js": {
+      "bytes": 10354,
+      "sha256": "c3c50241c2ba9218ed842bf2af2f77c2834cadd1ca7373854c763bc5be088af5"
+    },
+    "docs/smart-progression/review/runtime/smart-preferences.js": {
+      "bytes": 4315,
+      "sha256": "e4cb0b63bc1b34cf76e2685e604a0ae431ee5c75d42bf2a180a6f150cc918e37"
+    },
+    "docs/smart-progression/review/runtime/theme.css": {
+      "bytes": 3490,
+      "sha256": "23ee3eeb59c366450464c2c58447a3d153461d86745db3010df873327cccc343"
+    },
+    "docs/smart-progression/review/runtime/variation-progression.js": {
+      "bytes": 17518,
+      "sha256": "e94458511b33c119892e86cc613bfb802e0a362c3b13272a22ced0cf36b700d9"
+    },
+    "docs/smart-progression/review/runtime/workout-plan-identity.js": {
+      "bytes": 920,
+      "sha256": "335d09759507717faaba445ac7c394baa26061421876578fd26214784fc4eb75"
+    },
+    "docs/smart-progression/review/runtime-manifest.json": {
+      "bytes": 3707,
+      "sha256": "3365f25ee0e1e247f90f966c3db3d5f744d8bc2a73539e452d5da988c0433077"
     },
     "docs/training-refinement/AUDIT.md": {
       "bytes": 4464,
@@ -2069,8 +2333,8 @@
       "sha256": "5bc38bc9395aaa9c4f0573e046729c0de3ba3c55894c5cc63f447f5858e08038"
     },
     "index.html": {
-      "bytes": 2133,
-      "sha256": "650a437be0e6a2e93942583917b0a9999ffb30687f56fadae3f06bbb4684ef22"
+      "bytes": 2346,
+      "sha256": "5ec612276ad952a52a8161d20009c58b115388a9e177b5d9f52d91c8b95c5896"
     }
   }
 }

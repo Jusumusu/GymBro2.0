@@ -1,6 +1,6 @@
 # Application consistency audit
 
-Audit target: the actual Gym Bro 0.10 application on `feature/smart-progression-mobile-refinement`. New meaningful visual concepts remain separate until the user selects them. All browser records and screenshots are synthetic; no existing user's storage was opened.
+Baseline audit target: the actual released Gym Bro 0.10 application before design selection. The user subsequently selected B/A/A/B; its 0.11 integration and new rendered checks are recorded separately in IMPLEMENTED.md and STATUS.md. All browser records and screenshots are synthetic; no existing user's storage was opened.
 
 ## Findings and disposition
 

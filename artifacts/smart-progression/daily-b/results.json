@@ -1,0 +1,1187 @@
+{
+  "checks": [
+    "Daily B card, rest and empty states fit seven widths in both themes with no horizontal overflow and 44px controls",
+    "Actual themed choose/why dialogs fit each required width",
+    "Zero browser runtime exceptions"
+  ],
+  "layouts": [
+    {
+      "theme": "light",
+      "width": 320,
+      "status": "suggested",
+      "page": 320,
+      "buttons": [
+        {
+          "label": "Start workout",
+          "height": 46,
+          "left": 34,
+          "right": 286
+        },
+        {
+          "label": "Choose another",
+          "height": 44,
+          "left": 28,
+          "right": 129.703125
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 148.8125,
+          "right": 215.21875
+        },
+        {
+          "label": "Not now",
+          "height": 44,
+          "left": 234.3125,
+          "right": 292
+        },
+        {
+          "label": "Keep this choice for today",
+          "height": 44,
+          "left": 18,
+          "right": 160.234375
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 320,
+      "status": "rest",
+      "page": 320,
+      "buttons": [
+        {
+          "label": "Choose a workout",
+          "height": 46,
+          "left": 34,
+          "right": 286
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 28,
+          "right": 94.40625
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 320,
+      "status": "empty",
+      "page": 320,
+      "buttons": [
+        {
+          "label": "Start empty workout",
+          "height": 46,
+          "left": 34,
+          "right": 286
+        },
+        {
+          "label": "Create a program",
+          "height": 44,
+          "left": 28,
+          "right": 135.84375
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 225.59375,
+          "right": 292
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 360,
+      "status": "suggested",
+      "page": 360,
+      "buttons": [
+        {
+          "label": "Start workout",
+          "height": 46,
+          "left": 40,
+          "right": 320
+        },
+        {
+          "label": "Choose another",
+          "height": 44,
+          "left": 34,
+          "right": 135.703125
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 168.8125,
+          "right": 235.21875
+        },
+        {
+          "label": "Not now",
+          "height": 44,
+          "left": 268.3125,
+          "right": 326
+        },
+        {
+          "label": "Keep this choice for today",
+          "height": 44,
+          "left": 24,
+          "right": 166.234375
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 360,
+      "status": "rest",
+      "page": 360,
+      "buttons": [
+        {
+          "label": "Choose a workout",
+          "height": 46,
+          "left": 40,
+          "right": 320
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 34,
+          "right": 100.40625
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 360,
+      "status": "empty",
+      "page": 360,
+      "buttons": [
+        {
+          "label": "Start empty workout",
+          "height": 46,
+          "left": 40,
+          "right": 320
+        },
+        {
+          "label": "Create a program",
+          "height": 44,
+          "left": 34,
+          "right": 141.84375
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 259.59375,
+          "right": 326
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 375,
+      "status": "suggested",
+      "page": 375,
+      "buttons": [
+        {
+          "label": "Start workout",
+          "height": 46,
+          "left": 41,
+          "right": 334
+        },
+        {
+          "label": "Choose another",
+          "height": 44,
+          "left": 35,
+          "right": 136.703125
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 176.3125,
+          "right": 242.71875
+        },
+        {
+          "label": "Not now",
+          "height": 44,
+          "left": 282.3125,
+          "right": 340
+        },
+        {
+          "label": "Keep this choice for today",
+          "height": 44,
+          "left": 24,
+          "right": 166.234375
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 375,
+      "status": "rest",
+      "page": 375,
+      "buttons": [
+        {
+          "label": "Choose a workout",
+          "height": 46,
+          "left": 41,
+          "right": 334
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 35,
+          "right": 101.40625
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 375,
+      "status": "empty",
+      "page": 375,
+      "buttons": [
+        {
+          "label": "Start empty workout",
+          "height": 46,
+          "left": 41,
+          "right": 334
+        },
+        {
+          "label": "Create a program",
+          "height": 44,
+          "left": 35,
+          "right": 142.84375
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 273.59375,
+          "right": 340
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "status": "suggested",
+      "page": 390,
+      "buttons": [
+        {
+          "label": "Start workout",
+          "height": 46,
+          "left": 41,
+          "right": 349
+        },
+        {
+          "label": "Choose another",
+          "height": 44,
+          "left": 35,
+          "right": 136.703125
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 183.8125,
+          "right": 250.21875
+        },
+        {
+          "label": "Not now",
+          "height": 44,
+          "left": 297.3125,
+          "right": 355
+        },
+        {
+          "label": "Keep this choice for today",
+          "height": 44,
+          "left": 24,
+          "right": 166.234375
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "status": "rest",
+      "page": 390,
+      "buttons": [
+        {
+          "label": "Choose a workout",
+          "height": 46,
+          "left": 41,
+          "right": 349
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 35,
+          "right": 101.40625
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "status": "empty",
+      "page": 390,
+      "buttons": [
+        {
+          "label": "Start empty workout",
+          "height": 46,
+          "left": 41,
+          "right": 349
+        },
+        {
+          "label": "Create a program",
+          "height": 44,
+          "left": 35,
+          "right": 142.84375
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 288.59375,
+          "right": 355
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 414,
+      "status": "suggested",
+      "page": 414,
+      "buttons": [
+        {
+          "label": "Start workout",
+          "height": 46,
+          "left": 41,
+          "right": 373
+        },
+        {
+          "label": "Choose another",
+          "height": 44,
+          "left": 35,
+          "right": 136.703125
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 195.8125,
+          "right": 262.21875
+        },
+        {
+          "label": "Not now",
+          "height": 44,
+          "left": 321.3125,
+          "right": 379
+        },
+        {
+          "label": "Keep this choice for today",
+          "height": 44,
+          "left": 24,
+          "right": 166.234375
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 414,
+      "status": "rest",
+      "page": 414,
+      "buttons": [
+        {
+          "label": "Choose a workout",
+          "height": 46,
+          "left": 41,
+          "right": 373
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 35,
+          "right": 101.40625
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 414,
+      "status": "empty",
+      "page": 414,
+      "buttons": [
+        {
+          "label": "Start empty workout",
+          "height": 46,
+          "left": 41,
+          "right": 373
+        },
+        {
+          "label": "Create a program",
+          "height": 44,
+          "left": 35,
+          "right": 142.84375
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 312.59375,
+          "right": 379
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 430,
+      "status": "suggested",
+      "page": 430,
+      "buttons": [
+        {
+          "label": "Start workout",
+          "height": 46,
+          "left": 41,
+          "right": 389
+        },
+        {
+          "label": "Choose another",
+          "height": 44,
+          "left": 35,
+          "right": 136.703125
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 203.8125,
+          "right": 270.21875
+        },
+        {
+          "label": "Not now",
+          "height": 44,
+          "left": 337.3125,
+          "right": 395
+        },
+        {
+          "label": "Keep this choice for today",
+          "height": 44,
+          "left": 24,
+          "right": 166.234375
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 430,
+      "status": "rest",
+      "page": 430,
+      "buttons": [
+        {
+          "label": "Choose a workout",
+          "height": 46,
+          "left": 41,
+          "right": 389
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 35,
+          "right": 101.40625
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 430,
+      "status": "empty",
+      "page": 430,
+      "buttons": [
+        {
+          "label": "Start empty workout",
+          "height": 46,
+          "left": 41,
+          "right": 389
+        },
+        {
+          "label": "Create a program",
+          "height": 44,
+          "left": 35,
+          "right": 142.84375
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 328.59375,
+          "right": 395
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "status": "suggested",
+      "page": 768,
+      "buttons": [
+        {
+          "label": "Start workout",
+          "height": 46,
+          "left": 56.03125,
+          "right": 711.96875
+        },
+        {
+          "label": "Choose another",
+          "height": 44,
+          "left": 50.03125,
+          "right": 151.734375
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 372.8125,
+          "right": 439.21875
+        },
+        {
+          "label": "Not now",
+          "height": 44,
+          "left": 660.28125,
+          "right": 717.96875
+        },
+        {
+          "label": "Keep this choice for today",
+          "height": 44,
+          "left": 34,
+          "right": 176.234375
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "status": "rest",
+      "page": 768,
+      "buttons": [
+        {
+          "label": "Choose a workout",
+          "height": 46,
+          "left": 56.03125,
+          "right": 711.96875
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 50.03125,
+          "right": 116.4375
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "status": "empty",
+      "page": 768,
+      "buttons": [
+        {
+          "label": "Start empty workout",
+          "height": 46,
+          "left": 56.03125,
+          "right": 711.96875
+        },
+        {
+          "label": "Create a program",
+          "height": 44,
+          "left": 50.03125,
+          "right": 157.875
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 651.5625,
+          "right": 717.96875
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 320,
+      "status": "suggested",
+      "page": 320,
+      "buttons": [
+        {
+          "label": "Start workout",
+          "height": 46,
+          "left": 34,
+          "right": 286
+        },
+        {
+          "label": "Choose another",
+          "height": 44,
+          "left": 28,
+          "right": 129.703125
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 148.8125,
+          "right": 215.21875
+        },
+        {
+          "label": "Not now",
+          "height": 44,
+          "left": 234.3125,
+          "right": 292
+        },
+        {
+          "label": "Keep this choice for today",
+          "height": 44,
+          "left": 18,
+          "right": 160.234375
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 320,
+      "status": "rest",
+      "page": 320,
+      "buttons": [
+        {
+          "label": "Choose a workout",
+          "height": 46,
+          "left": 34,
+          "right": 286
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 28,
+          "right": 94.40625
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 320,
+      "status": "empty",
+      "page": 320,
+      "buttons": [
+        {
+          "label": "Start empty workout",
+          "height": 46,
+          "left": 34,
+          "right": 286
+        },
+        {
+          "label": "Create a program",
+          "height": 44,
+          "left": 28,
+          "right": 135.84375
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 225.59375,
+          "right": 292
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 360,
+      "status": "suggested",
+      "page": 360,
+      "buttons": [
+        {
+          "label": "Start workout",
+          "height": 46,
+          "left": 40,
+          "right": 320
+        },
+        {
+          "label": "Choose another",
+          "height": 44,
+          "left": 34,
+          "right": 135.703125
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 168.8125,
+          "right": 235.21875
+        },
+        {
+          "label": "Not now",
+          "height": 44,
+          "left": 268.3125,
+          "right": 326
+        },
+        {
+          "label": "Keep this choice for today",
+          "height": 44,
+          "left": 24,
+          "right": 166.234375
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 360,
+      "status": "rest",
+      "page": 360,
+      "buttons": [
+        {
+          "label": "Choose a workout",
+          "height": 46,
+          "left": 40,
+          "right": 320
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 34,
+          "right": 100.40625
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 360,
+      "status": "empty",
+      "page": 360,
+      "buttons": [
+        {
+          "label": "Start empty workout",
+          "height": 46,
+          "left": 40,
+          "right": 320
+        },
+        {
+          "label": "Create a program",
+          "height": 44,
+          "left": 34,
+          "right": 141.84375
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 259.59375,
+          "right": 326
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 375,
+      "status": "suggested",
+      "page": 375,
+      "buttons": [
+        {
+          "label": "Start workout",
+          "height": 46,
+          "left": 41,
+          "right": 334
+        },
+        {
+          "label": "Choose another",
+          "height": 44,
+          "left": 35,
+          "right": 136.703125
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 176.3125,
+          "right": 242.71875
+        },
+        {
+          "label": "Not now",
+          "height": 44,
+          "left": 282.3125,
+          "right": 340
+        },
+        {
+          "label": "Keep this choice for today",
+          "height": 44,
+          "left": 24,
+          "right": 166.234375
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 375,
+      "status": "rest",
+      "page": 375,
+      "buttons": [
+        {
+          "label": "Choose a workout",
+          "height": 46,
+          "left": 41,
+          "right": 334
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 35,
+          "right": 101.40625
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 375,
+      "status": "empty",
+      "page": 375,
+      "buttons": [
+        {
+          "label": "Start empty workout",
+          "height": 46,
+          "left": 41,
+          "right": 334
+        },
+        {
+          "label": "Create a program",
+          "height": 44,
+          "left": 35,
+          "right": 142.84375
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 273.59375,
+          "right": 340
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "status": "suggested",
+      "page": 390,
+      "buttons": [
+        {
+          "label": "Start workout",
+          "height": 46,
+          "left": 41,
+          "right": 349
+        },
+        {
+          "label": "Choose another",
+          "height": 44,
+          "left": 35,
+          "right": 136.703125
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 183.8125,
+          "right": 250.21875
+        },
+        {
+          "label": "Not now",
+          "height": 44,
+          "left": 297.3125,
+          "right": 355
+        },
+        {
+          "label": "Keep this choice for today",
+          "height": 44,
+          "left": 24,
+          "right": 166.234375
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "status": "rest",
+      "page": 390,
+      "buttons": [
+        {
+          "label": "Choose a workout",
+          "height": 46,
+          "left": 41,
+          "right": 349
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 35,
+          "right": 101.40625
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "status": "empty",
+      "page": 390,
+      "buttons": [
+        {
+          "label": "Start empty workout",
+          "height": 46,
+          "left": 41,
+          "right": 349
+        },
+        {
+          "label": "Create a program",
+          "height": 44,
+          "left": 35,
+          "right": 142.84375
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 288.59375,
+          "right": 355
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 414,
+      "status": "suggested",
+      "page": 414,
+      "buttons": [
+        {
+          "label": "Start workout",
+          "height": 46,
+          "left": 41,
+          "right": 373
+        },
+        {
+          "label": "Choose another",
+          "height": 44,
+          "left": 35,
+          "right": 136.703125
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 195.8125,
+          "right": 262.21875
+        },
+        {
+          "label": "Not now",
+          "height": 44,
+          "left": 321.3125,
+          "right": 379
+        },
+        {
+          "label": "Keep this choice for today",
+          "height": 44,
+          "left": 24,
+          "right": 166.234375
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 414,
+      "status": "rest",
+      "page": 414,
+      "buttons": [
+        {
+          "label": "Choose a workout",
+          "height": 46,
+          "left": 41,
+          "right": 373
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 35,
+          "right": 101.40625
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 414,
+      "status": "empty",
+      "page": 414,
+      "buttons": [
+        {
+          "label": "Start empty workout",
+          "height": 46,
+          "left": 41,
+          "right": 373
+        },
+        {
+          "label": "Create a program",
+          "height": 44,
+          "left": 35,
+          "right": 142.84375
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 312.59375,
+          "right": 379
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 430,
+      "status": "suggested",
+      "page": 430,
+      "buttons": [
+        {
+          "label": "Start workout",
+          "height": 46,
+          "left": 41,
+          "right": 389
+        },
+        {
+          "label": "Choose another",
+          "height": 44,
+          "left": 35,
+          "right": 136.703125
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 203.8125,
+          "right": 270.21875
+        },
+        {
+          "label": "Not now",
+          "height": 44,
+          "left": 337.3125,
+          "right": 395
+        },
+        {
+          "label": "Keep this choice for today",
+          "height": 44,
+          "left": 24,
+          "right": 166.234375
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 430,
+      "status": "rest",
+      "page": 430,
+      "buttons": [
+        {
+          "label": "Choose a workout",
+          "height": 46,
+          "left": 41,
+          "right": 389
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 35,
+          "right": 101.40625
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 430,
+      "status": "empty",
+      "page": 430,
+      "buttons": [
+        {
+          "label": "Start empty workout",
+          "height": 46,
+          "left": 41,
+          "right": 389
+        },
+        {
+          "label": "Create a program",
+          "height": 44,
+          "left": 35,
+          "right": 142.84375
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 328.59375,
+          "right": 395
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "status": "suggested",
+      "page": 768,
+      "buttons": [
+        {
+          "label": "Start workout",
+          "height": 46,
+          "left": 56.03125,
+          "right": 711.96875
+        },
+        {
+          "label": "Choose another",
+          "height": 44,
+          "left": 50.03125,
+          "right": 151.734375
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 372.8125,
+          "right": 439.21875
+        },
+        {
+          "label": "Not now",
+          "height": 44,
+          "left": 660.28125,
+          "right": 717.96875
+        },
+        {
+          "label": "Keep this choice for today",
+          "height": 44,
+          "left": 34,
+          "right": 176.234375
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "status": "rest",
+      "page": 768,
+      "buttons": [
+        {
+          "label": "Choose a workout",
+          "height": 46,
+          "left": 56.03125,
+          "right": 711.96875
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 50.03125,
+          "right": 116.4375
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "status": "empty",
+      "page": 768,
+      "buttons": [
+        {
+          "label": "Start empty workout",
+          "height": 46,
+          "left": 56.03125,
+          "right": 711.96875
+        },
+        {
+          "label": "Create a program",
+          "height": 44,
+          "left": 50.03125,
+          "right": 157.875
+        },
+        {
+          "label": "Why this?",
+          "height": 44,
+          "left": 651.5625,
+          "right": 717.96875
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "scope": "Scoped component harness with full current app styles and synthetic state. No app-controller flow certification, real-device testing or deployed-site access."
+}

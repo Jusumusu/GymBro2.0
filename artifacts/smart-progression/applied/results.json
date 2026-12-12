@@ -1,0 +1,479 @@
+{
+  "checks": [
+    "Actual Today B prioritizes a scheduled second plan, keeps its matching movement preview, and leaves plans/history unchanged with variation suggestions off",
+    "Why/choose/pin/reload/clear/decline controls operate against actual journal preferences, with no implicit workout start",
+    "Today B retains unclipped 44px controls in both themes at all seven required phone/tablet widths",
+    "Minimal A has real restrained press feedback and a reduced-motion fallback; rapid start is guarded and atomically retains schedule linkage plus existing block targets",
+    "Actual Focus B shares precise logging, optional RIR, completion and rest with the normal workout view",
+    "Tree A presents actual separate variation records while off and fits both themes across all seven required widths",
+    "Six explicit reviews and valid own targets are required; cancel preserves plans and only one confirmed exact-row replacement changes the future program, leaving draft/history/custom IDs intact",
+    "Multi-step Tree A dialog returns keyboard focus to the saved-plan entry",
+    "The actual exercise library exposes supported variation maps without shadowing custom identities",
+    "The actual native backup round-trips the integrated preferences, unchanged active workout and separate records with zero runtime exceptions",
+    "Completed/rest/new-journal actual home states avoid repeated prompts or invented routine confidence"
+  ],
+  "layouts": [
+    {
+      "area": "daily",
+      "theme": "light",
+      "width": 320,
+      "page": 320,
+      "card": {
+        "x": 16,
+        "right": 304,
+        "width": 288
+      },
+      "clipped": []
+    },
+    {
+      "area": "daily",
+      "theme": "light",
+      "width": 360,
+      "page": 360,
+      "card": {
+        "x": 22,
+        "right": 338,
+        "width": 316
+      },
+      "clipped": []
+    },
+    {
+      "area": "daily",
+      "theme": "light",
+      "width": 375,
+      "page": 375,
+      "card": {
+        "x": 22,
+        "right": 353,
+        "width": 331
+      },
+      "clipped": []
+    },
+    {
+      "area": "daily",
+      "theme": "light",
+      "width": 390,
+      "page": 390,
+      "card": {
+        "x": 22,
+        "right": 368,
+        "width": 346
+      },
+      "clipped": []
+    },
+    {
+      "area": "daily",
+      "theme": "light",
+      "width": 414,
+      "page": 414,
+      "card": {
+        "x": 22,
+        "right": 392,
+        "width": 370
+      },
+      "clipped": []
+    },
+    {
+      "area": "daily",
+      "theme": "light",
+      "width": 430,
+      "page": 430,
+      "card": {
+        "x": 22,
+        "right": 408,
+        "width": 386
+      },
+      "clipped": []
+    },
+    {
+      "area": "daily",
+      "theme": "light",
+      "width": 768,
+      "page": 767,
+      "card": {
+        "x": 198,
+        "right": 721,
+        "width": 523
+      },
+      "clipped": []
+    },
+    {
+      "area": "daily",
+      "theme": "dark",
+      "width": 320,
+      "page": 320,
+      "card": {
+        "x": 16,
+        "right": 304,
+        "width": 288
+      },
+      "clipped": []
+    },
+    {
+      "area": "daily",
+      "theme": "dark",
+      "width": 360,
+      "page": 360,
+      "card": {
+        "x": 22,
+        "right": 338,
+        "width": 316
+      },
+      "clipped": []
+    },
+    {
+      "area": "daily",
+      "theme": "dark",
+      "width": 375,
+      "page": 375,
+      "card": {
+        "x": 22,
+        "right": 353,
+        "width": 331
+      },
+      "clipped": []
+    },
+    {
+      "area": "daily",
+      "theme": "dark",
+      "width": 390,
+      "page": 390,
+      "card": {
+        "x": 22,
+        "right": 368,
+        "width": 346
+      },
+      "clipped": []
+    },
+    {
+      "area": "daily",
+      "theme": "dark",
+      "width": 414,
+      "page": 414,
+      "card": {
+        "x": 22,
+        "right": 392,
+        "width": 370
+      },
+      "clipped": []
+    },
+    {
+      "area": "daily",
+      "theme": "dark",
+      "width": 430,
+      "page": 430,
+      "card": {
+        "x": 22,
+        "right": 408,
+        "width": 386
+      },
+      "clipped": []
+    },
+    {
+      "area": "daily",
+      "theme": "dark",
+      "width": 768,
+      "page": 767,
+      "card": {
+        "x": 198,
+        "right": 721,
+        "width": 523
+      },
+      "clipped": []
+    },
+    {
+      "area": "tree",
+      "theme": "light",
+      "width": 320,
+      "page": 320,
+      "dialog": {
+        "left": 12,
+        "right": 308,
+        "scroll": 294,
+        "client": 294
+      },
+      "clipped": []
+    },
+    {
+      "area": "tree",
+      "theme": "light",
+      "width": 360,
+      "page": 360,
+      "dialog": {
+        "left": 12,
+        "right": 348,
+        "scroll": 334,
+        "client": 334
+      },
+      "clipped": []
+    },
+    {
+      "area": "tree",
+      "theme": "light",
+      "width": 375,
+      "page": 375,
+      "dialog": {
+        "left": 12,
+        "right": 363,
+        "scroll": 349,
+        "client": 349
+      },
+      "clipped": []
+    },
+    {
+      "area": "tree",
+      "theme": "light",
+      "width": 390,
+      "page": 390,
+      "dialog": {
+        "left": 12,
+        "right": 378,
+        "scroll": 364,
+        "client": 364
+      },
+      "clipped": []
+    },
+    {
+      "area": "tree",
+      "theme": "light",
+      "width": 414,
+      "page": 414,
+      "dialog": {
+        "left": 12,
+        "right": 402,
+        "scroll": 388,
+        "client": 388
+      },
+      "clipped": []
+    },
+    {
+      "area": "tree",
+      "theme": "light",
+      "width": 430,
+      "page": 430,
+      "dialog": {
+        "left": 12,
+        "right": 418,
+        "scroll": 404,
+        "client": 404
+      },
+      "clipped": []
+    },
+    {
+      "area": "tree",
+      "theme": "light",
+      "width": 768,
+      "page": 767,
+      "dialog": {
+        "left": 96.5,
+        "right": 656.5,
+        "scroll": 543,
+        "client": 543
+      },
+      "clipped": []
+    },
+    {
+      "area": "tree",
+      "theme": "dark",
+      "width": 320,
+      "page": 320,
+      "dialog": {
+        "left": 12,
+        "right": 308,
+        "scroll": 294,
+        "client": 294
+      },
+      "clipped": []
+    },
+    {
+      "area": "tree",
+      "theme": "dark",
+      "width": 360,
+      "page": 360,
+      "dialog": {
+        "left": 12,
+        "right": 348,
+        "scroll": 334,
+        "client": 334
+      },
+      "clipped": []
+    },
+    {
+      "area": "tree",
+      "theme": "dark",
+      "width": 375,
+      "page": 375,
+      "dialog": {
+        "left": 12,
+        "right": 363,
+        "scroll": 349,
+        "client": 349
+      },
+      "clipped": []
+    },
+    {
+      "area": "tree",
+      "theme": "dark",
+      "width": 390,
+      "page": 390,
+      "dialog": {
+        "left": 12,
+        "right": 378,
+        "scroll": 364,
+        "client": 364
+      },
+      "clipped": []
+    },
+    {
+      "area": "tree",
+      "theme": "dark",
+      "width": 414,
+      "page": 414,
+      "dialog": {
+        "left": 12,
+        "right": 402,
+        "scroll": 388,
+        "client": 388
+      },
+      "clipped": []
+    },
+    {
+      "area": "tree",
+      "theme": "dark",
+      "width": 430,
+      "page": 430,
+      "dialog": {
+        "left": 12,
+        "right": 418,
+        "scroll": 404,
+        "client": 404
+      },
+      "clipped": []
+    },
+    {
+      "area": "tree",
+      "theme": "dark",
+      "width": 768,
+      "page": 767,
+      "dialog": {
+        "left": 96.5,
+        "right": 656.5,
+        "scroll": 543,
+        "client": 543
+      },
+      "clipped": []
+    }
+  ],
+  "captures": [
+    "light-today-b.png",
+    "dark-today-b.png",
+    "light-focus-b-integrated.png",
+    "light-tree-a.png",
+    "dark-tree-a.png",
+    "tree-a-confirmation.png"
+  ],
+  "errors": [],
+  "inputHashes": {
+    "index.html": "5ec612276ad952a52a8161d20009c58b115388a9e177b5d9f52d91c8b95c5896",
+    "src/active-workout.js": "fe4a3b8b4d8c26940c3e785ae9335daefd7227d0aff839328e77fb06901d6a65",
+    "src/advanced-controller.js": "351d0374c6229aa0c3f119ef6472435d3af76319391454e4c7020a7dadc3e0b7",
+    "src/advanced-data.js": "1b32c76eec060b8ea539c1d327fdb6b4f40923613c660041431508550064557e",
+    "src/advanced-training.css": "3699977a997a270a2215d7f2e5a12f7435785fe18d4d0d8a15d349f3ef82d969",
+    "src/advanced-ui.js": "78fb9389ecf2d4af720b27943630e04c5011fbac7c8a60047f9a699407d6098d",
+    "src/analytics.js": "25db6ed2d3bca1a6365085898a28d261f0cca16ab922b80968d44d3b1b99987a",
+    "src/anatomy-3d-groups.js": "ae49c698d65ee01bbc07a01dff7f38c6f5acb2088d0e0cc08143bd8969592d60",
+    "src/anatomy-3d-map.js": "bc86a1e9724bba4af62fbf9f779faa513a796a49891caaa9d218409d7ea481e1",
+    "src/anatomy-3d-model.js": "cc4d2eb3657d3d0c2ac724ebdf6bdc3f5ccfd82479f9dac05dcb7227619d71bb",
+    "src/anatomy-3d-regions.js": "773885bb68db7b7e1dc81e704f57744eacd48d3d88b85502650deab03362746d",
+    "src/anatomy-3d-renderer.js": "14d4437e9bdab31b5616434d1764d7e4ccc2265706458dc4d43b71ce0509bf06",
+    "src/anatomy-3d.css": "4c64f729c04a77fb326239396ace93068397832f19150d1365e5ee3f2c52d35f",
+    "src/anatomy-atlas.css": "914033ce75cfb4cd0aa290bebcfdc301aa65fa0ced1914bdcfce1c8d466d755f",
+    "src/anatomy.js": "03d2f285a7c281487995fde8c7daae20ff06d9e8ba0702f7f0c86bdfd3bf0363",
+    "src/app-updates.css": "bff8197e1b06126924fb08e7bb03abfa56e579a6f0a4e257276d3f2afb6f14f1",
+    "src/app-updates.js": "bdc85caa1fb0778ec56f99fc0efdf4ed3518f6580929286fe7d08afa32ff1a23",
+    "src/app.js": "f41b2716223338055d753c30f21cca7ad8d2c774499a8cb335a3f390b7418596",
+    "src/appearance-init.js": "7f403dec97cbe6158c2a623196e15ead0c2905074bc01b710184f1955a86c735",
+    "src/backup-crypto.js": "b26a74313f6e3035b657c6a00e1ca6056453ac07cd50fe187d0e49c8898dd1f3",
+    "src/backup.js": "7baddba0c8f7493a5057fecdcf8669f61194259fd1bce35f4bf4c1cd9254aa64",
+    "src/calendar-export.js": "5c83310119ae87271a1c7c6677e96e411519cd5908f4ef5e9ab0be83f37b2816",
+    "src/calendar.js": "204ea604e44c957c86c577258fc168d02946ec2c7e87de9dcfc56fd5e17959eb",
+    "src/chart-format.js": "c9b5c25152f6595f02e29d2813ebddbfaa9bf09a066a5f5632d3ca5403840517",
+    "src/chart-inspection.js": "85fde399cd373367e97e8da8f886d399ce81278087f1d6418c20b438e951f710",
+    "src/coach-contract.js": "0f84c56f24ff220074a56c00a396dacb068132ce5d374e921b9724c111d8b192",
+    "src/coach-local.js": "0147d0189c8971040202118a15256098faa70245195325e09ebcc084d68c80ab",
+    "src/coach-session.js": "b44e3fa15cb016130c826139cbba41008e1bfaae9749fc5ab357c38d92e743ab",
+    "src/coach.js": "b2cee5aaea2bed60646a7c37884c0313b3b1a45de292a3901f7899cfc83615be",
+    "src/continuity-ui.js": "428f6ec6c594b733d9c35405bebb1c844188006ac7758e9ffd1d438c0fe8c55f",
+    "src/daily-ui.css": "eeedb7521e728ec2561cfdc7b75f75d80cafed91e0c3cdb35625be7b3b8f3154",
+    "src/daily-ui.js": "e49af1b9d1442cc35e30d21e32b0ae01ad48c517c813bc23c5c15a2de08b9969",
+    "src/daily-workout.js": "1c72099d3e4506a744a370c20c44a1daa5d3cc98236831bc5e82c892fffa76fe",
+    "src/design-system.css": "6635872531dd9d27c5be17d8b1c91c5aa56e0ca960d98dd87f907e9213a319a2",
+    "src/design-tokens.css": "8e582c04491764713cccce7333bf850f5739fd194e0384ab9afda092611d0910",
+    "src/engine.js": "752e94a7a78adf316ba6688d2b13006587293bb95bd9bdd34de4250c98d1f7d4",
+    "src/environment.js": "939d1403491493c0b75ac086acb657c99e7a81921590805c14a8a13d09b87d8f",
+    "src/exercise-browser-controller.js": "d15a6f24b16f41b0429ec05471243789d2ab6f26f844ca0b9828c3563458330d",
+    "src/exercise-browser-ui.js": "951db456758518405afaa3903c048062d088b62682b64d2bbd77cd37e215a9ca",
+    "src/exercise-browser.js": "8681fb9f80fab5e52ddcb3d0a4956ba0d5a84f6bd5d2b56ec8ce1fb8f39092b4",
+    "src/exercise-catalog-weekly.js": "89ed050a29837f1a6918c962d2ac12d111d71697d78eeb88be1fa3bb803af0f3",
+    "src/exercise-catalog.js": "7da8613bad8cc2f62e71fb56359efcd21bbc56205d73198ed28314b4330718af",
+    "src/exercise-definition.js": "a9e5757b1e22ee4e5070daffc46fb3ee8cc6f2a27a346e242fa31329d318cf68",
+    "src/exercise-equipment.js": "31eb88387367b995fbaf70ea6c7da7488505986ffdf5a7577de14a3f82cc091a",
+    "src/exercise-search.js": "3b92fccb06884f9ae4f9794ed928c73503748af4ff91cf54c051aae38ae45fa0",
+    "src/exercise-variation-graph.js": "62a07a7e818bd476dcb1cec52c26583c2f85fc014e67f1a6f3b2405212011c76",
+    "src/exercises.js": "ae19b4c9625507eb40393b8b5f00271268879358af82122e577ec2a1938c33f9",
+    "src/extensions.js": "92fc9b92c7758edab7e33ccd01a05eac89156614dda79ecb6d083ea952adcdc1",
+    "src/focus-panel.css": "fbedb7c836e4b62f080c00c344efae4cbea0a66b498f99eb8163a633aa77d14b",
+    "src/focus-timer.js": "0a4ac4d649e0ee77ff2f05ea5d2f45a54f02ba85a034c8941abc62b1543c3670",
+    "src/focus-viewport.js": "1076e8234049b8e2378bac296b146997d7e2a0ab28f9dbc845f01faa1d9e118a",
+    "src/identity.css": "d32490d805fdf6ddd87f2d7612bcc740314de6886a29a9206cc745cb294c8da4",
+    "src/legacy-import.js": "a850541d5486e63d42de830901db37d3df4643932f514e0150c7abb684e62064",
+    "src/liquid-glass.css": "1259a14747630740e54d0edee5cbec6cd6a995531c109d53543b45a369a00e6c",
+    "src/liquid-glass.js": "cf054fed5d1c13d4602ca4c172f97b99fa9ac97c8a2f167d674aa0937a833964",
+    "src/mobile-polish.css": "10953c24f5561019cb90c060c6b2bfe3093ca7ae8afe66f35a44c4950d932392",
+    "src/mobile-refinement.css": "3c82af3278e5ecfaf69a77ca4ec39836025fb88b9e43a4efa721401c487035bd",
+    "src/model.js": "36cb5889607256358c2ad9534a0e93d61a1027554cba8136fcf0c3a80f6ccd8e",
+    "src/muscle-contributions.js": "e69bc345d31ee67ab562fe3fa610089234e6df28d4d015151371ac10311c15ef",
+    "src/muscle-map.js": "575a9fd5710c72c7e1396b4f60e1e807dc32b6fb2da52d7b5d2217943b031654",
+    "src/planner.js": "2587a7660fb381f987ab50036f66b5bff2000b74dffac387132710e0d4b7a5cb",
+    "src/recurrence.js": "c3c50241c2ba9218ed842bf2af2f77c2834cadd1ca7373854c763bc5be088af5",
+    "src/refinement.css": "e3eee204646e8933b36f32db91a274bb6d5315a6893f723a43526fd8f9b89ea3",
+    "src/reminders.js": "c31698e82fcd2ad5f4362e85f748f142abfa1c6eeeb7abd21870ca95cade1859",
+    "src/rest-alerts.js": "589beeea418a732f33869f4c8f085d08c04979df0d0b1b29815c2107f4bf82cf",
+    "src/rest-clock.js": "7c0ef17a8410e5f336f99b9c59dbacec2fc176c14eb30030037e206507a74691",
+    "src/schedule-ui.js": "02028f4f8e15baf89cb3b748a6f1d5b31b348ab42ebfcb7e20e4cb81fde2d5f9",
+    "src/settings-categories.css": "00172c9e8c26a339516ade14d69576407d429cb0b3edef6ed3e8a2d799699f8d",
+    "src/settings-navigation.js": "e893ef4a8effe4b27b87cff713203355986137f1e91923c87ea0652c5cba74ec",
+    "src/smart-focus.css": "84e042f40287f1f0ae49ce2c422bca48e2dcefad40ba03f55860f4d8084bb736",
+    "src/smart-interactions.css": "7a21ca64c778ea13e4b62ca03542004098ab0b098cbde44906ca7f4255811696",
+    "src/smart-preferences.js": "e4cb0b63bc1b34cf76e2685e604a0ae431ee5c75d42bf2a180a6f150cc918e37",
+    "src/storage.js": "521e7654845605f0934012abef5af47ef94f1db82caafda37d1ced664c38dc2c",
+    "src/style.css": "cd648e7d351bc95756f1448c53257c636f2013db1e980bac8e69e18e0df5bfae",
+    "src/time-adaptive.js": "6a1fcd2eeee907b86358bfb63166a9ecb2553fc88343d89f83ebe2b9717977be",
+    "src/training-refinement.css": "d484f1e90a3ee14ee2efd937ed66e94eca8c5147aeca96979fefcbd5a5467e80",
+    "src/training-tools.js": "27b843c631155a4e84e86a50e73b2f3cb92e029753fe2b34008a25b2469d217f",
+    "src/ui.js": "4340c7ffb3be5ab0a6e97b58f7ab8d10da8a2fd5788a6939fbd28aaaee53fee8",
+    "src/upgrade-controller.js": "f6e848d50ed3f97c338dc61e59159e6cf6f0c9b68d43368bf5b6f50ab0550347",
+    "src/upgrade-ui.js": "327350216889dbd5b551568dfe5802a396d5bde3bdd0fa7c9b44392da800c119",
+    "src/upgrade.css": "b003ddee309e466b4f7040a7df097dc9b5f95ee19f5473aea8772fa77fb96f84",
+    "src/variation-controller.js": "47ead471069160cf2977ba414e8ab7989193b23475487ee52955b928c0649f64",
+    "src/variation-progression.js": "e94458511b33c119892e86cc613bfb802e0a362c3b13272a22ced0cf36b700d9",
+    "src/variation-ui.css": "4c6e28619e9b0e9ac550d0bfa90b1ff253752d5669bf43d75460ddcd9e311698",
+    "src/variation-ui.js": "76da916fc8b3001b0a197d2c98c6804b1c539a9486aac95e8b741f2721088bf2",
+    "src/weekly-review-ui.js": "cd0e6b34b21fa0e321f46ad5a0e8eac125278bf082269f9fa50b1a1b6d37f766",
+    "src/weekly-review.js": "2c159b8fc8780f914b304117492c626be6f9aaf35627a5af63ed815fe24f67a0",
+    "src/weekly-summary.css": "b67b6a3a67ea5977edc1e4f3bcde66158406ce02757e4f5c01d1ea898de1edd1",
+    "src/workout-interactions.css": "8e790f0d857b5cbf8353ea216c52052a0e76873c84497f6edefd3d70fd16a047",
+    "src/workout-menu.css": "c28206ea0f3c5bd95bd771cbbcc276c8a20dd02242201a615ab91fa0767c3179",
+    "src/workout-menu.js": "bfe79130435963b37a79a64c3b9d2cf62d12b49a025b5b5735cfb6037c90e061",
+    "src/workout-motion.css": "39ef60b0ff0dfd6434c3258dc8cce7509683b6771ed4a6f9893d315248479d69",
+    "src/workout-motion.js": "96585266fdd1160bd9db6ed950b3d3ffba063331ae714e410f752660f8ea20a8",
+    "src/workout-navigation.js": "5bd561f1ac93564a9d476269ce24d60a8ebccff57a075eb343b43cee89ae41fc",
+    "src/workout-plan-identity.js": "335d09759507717faaba445ac7c394baa26061421876578fd26214784fc4eb75",
+    "src/workout-preferences.js": "8581f1a1ab3be7595cd84f890f7e2dac56c160bb9ab6a773bac7f2e800e1e196",
+    "src/workout-progress.js": "8b9eefd67de9cfebe47aa437c8dde2576a263d8771545bb06fada26bba2c4c3c",
+    "src/workout-ux.css": "e8b859e6ea2c92922e436ad50e455a2ecb7bcec5d5a97c1e09bf58081d586b74",
+    "src/workout-wake-lock.js": "7f85fc992d19179c1c7a52e66783564ae9d4ec0068e9337ae2676d6be7caf25a"
+  },
+  "changedRuntimeInputsDuringRun": [],
+  "scope": "Private copied source/public application. Fresh Chromium synthetic journal; native touch/mouse and media emulation, real IndexedDB and native backup. No production storage, physical iOS/Android or hosted-Site reachability claim."
+}

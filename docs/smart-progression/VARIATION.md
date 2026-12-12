@@ -124,7 +124,7 @@ Because current plan rows have no stable row IDs, integration must show the exac
 
 A is a vertical branching tree; B is a compact horizontal journey (recommended for daily phone use); C is a tappable network with an optional next-path emphasis. All three use the same real push-up IDs and synthetic fixture: three completed floor exposures, one earlier incline session, and one separately saved incomplete feet-elevated attempt. The initial global switch is off. Nodes are browsable, suggestions require the explicit review checks, and plan change has a separate review → confirmation → applied sequence using the pure helper. Postpone and reset affect only the in-memory gallery fixture. The fixture’s records are labeled synthetic; no user journal is read or written.
 
-These prototypes are meaningful alternatives for review, not approval to install one in the app. Real mobile screenshots, theme/layout verification and publication are handled by the parent gallery workflow.
+These prototypes remain as review history. The user selected Progression Tree A on December 11, 2026; variation-ui.js and variation-controller.js now integrate it with the real library, saved programs and settings. See IMPLEMENTED.md and STATUS.md for actual browser evidence and preservation checks.
 
 ## Exercise-science limits
 
