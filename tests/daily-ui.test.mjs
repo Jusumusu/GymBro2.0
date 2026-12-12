@@ -1,6 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {validateState} from '../src/model.js';
+import {blockPlan,createBlock} from '../src/advanced-data.js';
 import {makeDraft} from '../src/planner.js';
 import {refinementFixture} from './fixtures/refinement.mjs';
 import {dailyWorkoutModel,dailyRecommendationView,dailyPlanPicker,dailyWhyView,dailyStartSelection} from '../src/daily-ui.js';
@@ -96,4 +97,14 @@ test('a temporary override explains the existing pin and permits explicit replac
  const html=dailyRecommendationView(state,{date,selectedPlanId:'b'});
  assert.match(html,/Saved for today: Upper body A/);assert.match(html,/Keep this choice instead/);
  assert.match(html,/data-action="daily-pin"[^>]+data-date="2026-12-09"[^>]+data-plan="b"/);assert.deepEqual(state,before);
+});
+
+
+test('daily card and chooser show the actual block-adjusted session count without changing the saved plan',()=>{
+ const state=fixture();state.upgrade.schedule=[{id:'scheduled-b',planId:'b',planName:'Lower body B',date,status:'planned'}];
+ const block=createBlock({id:'targets',name:'Existing block targets',goal:'hypertrophy',startDate:date,duration:4,planIds:['b']});block.weeks[0].setFactor=.66;state.upgrade.advanced.blocks=[block];
+ const before=structuredClone(state),model=dailyWorkoutModel(frozen(state),{date});
+ assert.equal(model.recommendation.source,'schedule');assert.equal(model.metadata,'3 exercises · 6 working sets');assert.equal(model.plan.exercises[0].sets,3);
+ assert.match(dailyRecommendationView(state,{date}),/3 exercises · 6 working sets/);assert.match(dailyPlanPicker(state,{date}),/3 exercises · 6 working sets/);assert.match(dailyWhyView(state,{date}),/Existing block targets · Week 1/);
+ const start=dailyStartSelection(state,{date,expectedDate:date,expectedPlanId:'b'}),prepared=blockPlan(state,start.plan,date);assert.equal(prepared.plan.exercises.reduce((n,e)=>n+e.sets,0),6);assert.deepEqual(state,before);
 });

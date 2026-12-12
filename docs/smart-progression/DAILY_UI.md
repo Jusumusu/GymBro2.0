@@ -14,3 +14,7 @@ Executed checks:
 - Scoped actual Chromium rendering with the full current app stylesheet stack: **42 card states** (suggested/rest/empty, seven widths, both themes), **28 choose/why dialog states**, no horizontal overflow, card controls at least 44px and zero runtime exceptions. Synthetic fixture only. Results and four captures are in `artifacts/smart-progression/daily-b/`.
 
 The scoped rendering harness certifies the component and shared styles, not end-to-end root-controller integration, physical devices or the unreachable hosted Site. Those need the final application regression checks.
+
+## Final count consistency
+
+The card and chooser use the same pure blockPlan transformation as the actual start transaction for working-set counts. The saved base plan remains untouched, and Why this records the current block target context even when a schedule or explicit choice determines the selected plan. The full unit run executes all 13 daily UI checks, including a frozen-state comparison against the actual prepared session count.

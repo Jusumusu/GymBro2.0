@@ -1,3 +1,4 @@
+import {blockPlan} from './advanced-data.js';
 import {recommendDailyWorkout} from './daily-workout.js';
 import {createPlanIdentityResolver} from './workout-plan-identity.js';
 import {isAmbiguousOccurrenceId} from './recurrence.js';
@@ -20,12 +21,14 @@ export function dailyWorkoutModel(state,{date=today(),selectedPlanId}={}){
  const stored=state.upgrade?.dailyWorkout?.selection;
  const savedSelection=stored?.date===recommendation.date&&state.plans.some(item=>item.id===stored.planId)?{...stored}:null;
  const draft=recommendation.status==='resume'?state.draft:null;
+ const prepared=plan&&!draft?blockPlan(state,plan,recommendation.date):null;
  return {
   recommendation,
   plan:plan?structuredClone(plan):null,
   draft:draft?structuredClone(draft):null,
   name:draft?.name||plan?.name||null,
-  metadata:planMetadata(draft||plan),
+  metadata:planMetadata(draft||prepared?.plan),
+  blockContext:structuredClone(draft?.blockContext||prepared?.context||null),
   sourceLabel:(recommendation.source==='schedule'&&recommendation.evidence.time?recommendation.evidence.time+' · ':'')+(recommendation.source==='schedule'&&recommendation.status==='rest'?'Your schedule':sourceLabels[recommendation.source]),
   savedSelection,
   pinned:!!savedSelection&&savedSelection.planId===recommendation.planId
@@ -78,7 +81,7 @@ export function dailyRecommendationView(state,{date=today(),selectedPlanId,decli
 export function dailyPlanPicker(state,{date=today(),selectedPlanId}={}){
  const model=dailyWorkoutModel(state,{date,selectedPlanId}),resolve=createPlanIdentityResolver(state.plans);
  const completed=new Set(state.sessions.filter(item=>item.date===model.recommendation.date).map(resolve).filter(Boolean));
- return `<div class="daily-workout-dialog"><p>Choosing a saved workout updates today’s suggestion only; it does not start a workout or change your schedule. The separate Start empty action begins a new session without a saved plan.</p><div class="daily-workout-plan-list">${state.plans.length?state.plans.map(plan=>button(`<span><strong>${esc(plan.name)}</strong><small>${esc(planMetadata(plan))}${completed.has(plan.id)?' · Completed today':''}</small></span><span class="daily-workout-plan-state">${completed.has(plan.id)?'Recorded':plan.id===model.recommendation.planId?'Current':''}</span>`,'daily-select','daily-workout-plan',`${attrs(model.recommendation.date,plan.id)} aria-pressed="${plan.id===model.recommendation.planId}"${completed.has(plan.id)?' disabled':''}`)).join(''):'<p class="muted">No saved workouts yet.</p>'}</div><p class="muted">Completed plans are not suggested again today. Programs remains available if you deliberately want additional training.</p><div class="actions">${button('Start an empty workout','start-empty','secondary')}<a class="secondary daily-workout-link" href="#programs" data-action="close">Browse programs</a>${button('Cancel','close','quiet')}</div></div>`;
+ return `<div class="daily-workout-dialog"><p>Choosing a saved workout updates today’s suggestion only; it does not start a workout or change your schedule. The separate Start empty action begins a new session without a saved plan.</p><div class="daily-workout-plan-list">${state.plans.length?state.plans.map(plan=>button(`<span><strong>${esc(plan.name)}</strong><small>${esc(planMetadata(blockPlan(state,plan,model.recommendation.date).plan))}${completed.has(plan.id)?' · Completed today':''}</small></span><span class="daily-workout-plan-state">${completed.has(plan.id)?'Recorded':plan.id===model.recommendation.planId?'Current':''}</span>`,'daily-select','daily-workout-plan',`${attrs(model.recommendation.date,plan.id)} aria-pressed="${plan.id===model.recommendation.planId}"${completed.has(plan.id)?' disabled':''}`)).join(''):'<p class="muted">No saved workouts yet.</p>'}</div><p class="muted">Completed plans are not suggested again today. Programs remains available if you deliberately want additional training.</p><div class="actions">${button('Start an empty workout','start-empty','secondary')}<a class="secondary daily-workout-link" href="#programs" data-action="close">Browse programs</a>${button('Cancel','close','quiet')}</div></div>`;
 }
 
 function explanation(state,r){
@@ -104,6 +107,7 @@ export function dailyWhyView(state,{date=today(),selectedPlanId}={}){
   if(r.evidence.week)rows.push(['Block week',String(r.evidence.week)]);
  }
  if(r.source==='rotation'&&r.evidence.cycle)rows.push(['Observed rotation',r.evidence.cycle.map(id=>state.plans.find(item=>item.id===id)?.name||'Removed plan').join(' / ')]);
+ if(model.blockContext&&r.source!=='block'){rows.push(['Session targets',model.blockContext.blockName+' · Week '+model.blockContext.week]);}
  const dates=r.evidence.matchingDates||r.evidence.observedDates||[];
  return `<div class="daily-workout-dialog"><p class="daily-workout-explanation">${esc(r.reason)}</p><p>${esc(explanation(state,r))}</p><dl class="daily-workout-evidence">${rows.map(([label,value])=>`<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join('')}</dl>${dates.length?`<section class="daily-workout-observations"><h3>Recorded dates used</h3><div>${dates.map(day=>`<span>${esc(day)}</span>`).join('')}</div></section>`:''}${r.evidence.unavailablePlanIds?.length?'<p class="muted">A scheduled plan is no longer available. Your remaining saved workouts are still available.</p>':''}<p class="muted">Computed from this device’s journal. No cloud service is contacted, and no workout starts or plan changes automatically.</p>${button('Done','close','primary')}</div>`;
 }

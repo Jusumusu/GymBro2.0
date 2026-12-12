@@ -48,7 +48,7 @@ try{
  await b.cdp('Emulation.setTouchEmulationEnabled',{enabled:true,maxTouchPoints:1});
  await b.navigate('/preview/');await b.until('document.querySelector("#onboard-form")');await b.submit('#onboard-form');
  const on=await b.js('(await import("./src/model.js")).today()'),state=fixture(on);await seed(state);await b.until('document.querySelector("[data-daily-workout]")');
- assert.equal(await b.js('document.querySelector("[data-daily-workout]").dataset.source'),'schedule');assert.equal(await b.js('document.querySelector(".daily-workout-card h2").textContent'),'Lower B');
+ assert.equal(await b.js('document.querySelector("[data-daily-workout]").dataset.source'),'schedule');assert.equal(await b.js('document.querySelector(".daily-workout-card h2").textContent'),'Lower B');assert.ok(await b.js('document.querySelector(".daily-workout-metadata").textContent.includes("4 working sets")'));
  assert.ok(await b.js('document.querySelector(".next-session-list").textContent.includes("Barbell squat")'));
  assert.deepEqual((await data()).sessions,state.sessions);assert.deepEqual((await data()).plans,state.plans);assert.equal((await data()).upgrade.variationProgression.enabled,false);
  pass('Actual Today B prioritizes a scheduled second plan, keeps its matching movement preview, and leaves plans/history unchanged with variation suggestions off');

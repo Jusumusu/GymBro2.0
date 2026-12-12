@@ -1,8 +1,8 @@
 {
   "releasedCommit": "5bb99b1f76896256b080a302c0be532feb2d76b9",
-  "copiedAt": "2026-12-12T14:57:51.721Z",
-  "copiedInputDigest": "9f4bc6d1fa98de67711671fa794eda755bd39e60bae6d6a13cdc70ce026f9a42",
-  "runtimeInputDigest": "2912a6d779940f3bf1b4218b72ec82882a636919332eff38ae9c76a01ff8c282",
+  "copiedAt": "2026-12-12T15:10:03.153Z",
+  "copiedInputDigest": "ea6bfd7d9a984b575c67b106a535efc5b3ffe871f6508d7672356064d1453590",
+  "runtimeInputDigest": "a4b9e881dcac8983ba54babf6d047116944a346c93df8e339c9f2564048690d0",
   "files": {
     "src/active-workout.js": {
       "bytes": 1889,
@@ -125,8 +125,8 @@
       "sha256": "eeedb7521e728ec2561cfdc7b75f75d80cafed91e0c3cdb35625be7b3b8f3154"
     },
     "src/daily-ui.js": {
-      "bytes": 12401,
-      "sha256": "e49af1b9d1442cc35e30d21e32b0ae01ad48c517c813bc23c5c15a2de08b9969"
+      "bytes": 12802,
+      "sha256": "8cad4ece26d4ce6a70a1d67171461a8a19ddcb77bbe426e8b2a2fb524f5f616c"
     },
     "src/daily-workout.js": {
       "bytes": 12879,
@@ -1317,16 +1317,16 @@
       "sha256": "86e2dd79f1f266a9958bd238848279953e6fb296c35f2bc338fc9b3d360e325b"
     },
     "docs/smart-progression/AUDIT.md": {
-      "bytes": 6525,
-      "sha256": "5fc5f67b2f989cedb0fdfa53dbe0555b82328be655298e53fecb0e6d171ef034"
+      "bytes": 6584,
+      "sha256": "3b8f5964ebce81a2f7a350a791b27f841fca9031e3df968d2e1645beebc2c211"
     },
     "docs/smart-progression/BRIEF.md": {
       "bytes": 46498,
       "sha256": "f97e5f75cac685644a4f306cc4b475d94f8198b22793119a3018785ca7316def"
     },
     "docs/smart-progression/DAILY.md": {
-      "bytes": 8808,
-      "sha256": "69cb55629f9bb84e9356f74b68fddf1e2ca09f54840be2fa5d4e73c29a3039e5"
+      "bytes": 8957,
+      "sha256": "c8242cf7d38482d1c166ccc2d8de1ffb6f0dc147adda008a9261a3e5be56d8da"
     },
     "docs/smart-progression/DAILY_UI.md": {
       "bytes": 2866,
@@ -1334,7 +1334,7 @@
     },
     "docs/smart-progression/DATA_SAFETY.md": {
       "bytes": 7137,
-      "sha256": "101e1366c2074b33c75d1f84f1cadedb484e5486be963ba86cbf37ed403f7fea"
+      "sha256": "ed7a4369415ecfed317c4c3ea192905f82c5e073c84f2f40d4cf4e8cac276b8c"
     },
     "docs/smart-progression/DESIGN_NOTES.md": {
       "bytes": 7118,
@@ -1357,12 +1357,12 @@
       "sha256": "7998fa71591a98d9e126bdb4529c904e47a851d04eecfd486b9cda95d7bfb4a2"
     },
     "docs/smart-progression/STATUS.md": {
-      "bytes": 4621,
-      "sha256": "1bc6bae970eba3a22cdbfdb32435872dc261089fb4b051bd6b371bf91d8957ff"
+      "bytes": 5221,
+      "sha256": "764dcb00dcb333562917835e1ac81e4b4d98b069959ca2bbaa606f5a594fb6b7"
     },
     "docs/smart-progression/VARIATION.md": {
-      "bytes": 15123,
-      "sha256": "17f8a7c1bd880b7b911c98819265e1d1fd2c41717626835b4b7e110640bd2655"
+      "bytes": 15216,
+      "sha256": "1d75e4fbec7493b5d16fa8f0556c945c12e7bd80218034fa1b65489064000537"
     },
     "docs/smart-progression/review/buttons.css": {
       "bytes": 4524,
@@ -1623,6 +1623,10 @@
     "docs/smart-progression/review/runtime-manifest.json": {
       "bytes": 3707,
       "sha256": "3365f25ee0e1e247f90f966c3db3d5f744d8bc2a73539e452d5da988c0433077"
+    },
+    "docs/smart-progression/selected-ui.pdf": {
+      "bytes": 330365,
+      "sha256": "5c7475b27f89ddce380816f54a11c71c4590f75e40d9062e22e2601abe6ce273"
     },
     "docs/training-refinement/AUDIT.md": {
       "bytes": 4464,

@@ -2,7 +2,7 @@
 
 The user selected **Focus B · Progression Tree A · Button Interactions A · For Today B**. These designs are integrated in the actual app on `feature/smart-progression-mobile-refinement` / [draft PR #9](https://github.com/Jusumusu/GymBro2.0/pull/9). Main has not been merged or changed.
 
-Candidate preview: **0.11.0 / `d323377a3109`**. Composed production root: **0.10.0 / `f9a1b49abb18`**, byte-identical to released main `5bb99b1f76896256b080a302c0be532feb2d76b9`.
+Candidate preview: **0.11.0 / `c5e7fdb9802b`**. Composed production root: **0.10.0 / `f9a1b49abb18`**, byte-identical to released main `5bb99b1f76896256b080a302c0be532feb2d76b9`.
 
 ## Result
 
@@ -18,12 +18,12 @@ Candidate preview: **0.11.0 / `d323377a3109`**. Composed production root: **0.10
 
 | Check | Actual result |
 | --- | --- |
-| Full project unit suite | **521 passed**, zero failed |
+| Full project unit suite | **522 passed**, zero failed |
 | Backend suite | **9 passed**, zero failed |
 | Actual integrated app | **11 groups passed**: schedules/blocks, daily controls, paired-theme mobile card/tree layouts, native press/reduced-motion, rapid starts, Focus logging, exact plan replacement, focus return, library entry, backups and completed/rest/new-journal states; zero runtime errors and no concurrent runtime input changes |
 | Actual Focus B | **7 groups passed**, 48 paired-theme layouts across 320–1440px and 568/740/844px; real logging/timer/navigation, large text at 360px visual height, distinct set types/supersets and native expiry; zero errors |
 | Native audio with integrated Focus | **6 groups passed**: real PCM, trusted normal/Focus activation, all countdowns/completion, autosave continuity, suspension recovery and opt-out |
-| Exact archived 0.10 → selected 0.11 update | **9 groups passed**: explicit update, exact old records/draft/preferences/photo bytes, first offline anatomy/icons, photo-inclusive backups and unchanged offline production; candidate `d323377a3109`, concurrent runtime changes `[]` |
+| Exact archived 0.10 → selected 0.11 update | **9 groups passed**: explicit update, exact old records/draft/preferences/photo bytes, first offline anatomy/icons, photo-inclusive backups and unchanged offline production; candidate `c5e7fdb9802b`, concurrent runtime changes `[]` |
 | Old installed worker / direct gallery entry | **5 groups passed**, with no app update or journal changes |
 | Checked review runtime and composed build | Pure dependency/digest check passed; every stable production file verified byte-identical |
 
