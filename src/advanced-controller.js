@@ -34,6 +34,8 @@ export function createAdvancedController(ctx){
  const actions={
   'focus-enter':async()=>{ensureDraft();await save(s=>{s.draft.focusMode=true;delete s.draft.focusExerciseId;delete s.draft.focusSetId;});},
   'focus-exit':async()=>{ensureDraft();await save(s=>{s.draft.focusMode=false;delete s.draft.focusExerciseId;delete s.draft.focusSetId;});},
+  'focus-choose':()=>{ensureDraft();const w=state().draft,current=(w.exercises.find(e=>e.id===w.focusExerciseId)||activeSet(w)?.exercise||w.exercises.at(-1))?.id;ctx.dialog('Choose an exercise',`<div class="focus-exercise-picker">${w.exercises.map((e,i)=>b(`<span><small>Exercise ${i+1} of ${w.exercises.length}</small><strong>${esc(findExercise(state(),e.exerciseId).name)}</strong></span><span>${e.entries.filter(a=>a.done).length} / ${e.entries.length} sets</span>`,'focus-choose-go','secondary',`data-id="${esc(e.id)}" ${current===e.id?'aria-current="step"':''}`)).join('')}</div>`);},
+  'focus-choose-go':async el=>{await focusGo(el.dataset.id);ctx.close();globalThis.document?.querySelector('.focus-workout [data-action="focus-choose"]')?.focus({preventScroll:true});},
   'focus-go':el=>focusGo(el.dataset.id),
   'focus-set':el=>focusGo(el.dataset.exercise,el.dataset.set),
   'focus-nav':el=>{const es=state().draft.exercises,index=es.findIndex(e=>e.id===el.dataset.id),e=es[index+Number(el.dataset.offset)];if(e)return focusGo(e.id);},

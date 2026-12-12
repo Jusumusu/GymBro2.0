@@ -1,0 +1,42 @@
+/* Approved For Today B — quiet workout card. Existing Aero tokens/theme own color. */
+.daily-workout{min-width:0;inline-size:100%;align-self:start}
+.daily-workout-card{min-width:0;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:19px;padding:clamp(18px,3vw,26px);box-shadow:none}
+.daily-workout-card>header{display:flex;align-items:center;justify-content:space-between;margin:0 0 18px}
+.daily-workout-eyebrow{margin:0;font-size:12px;font-weight:650;letter-spacing:.12em;line-height:1.5;color:var(--muted)}
+.daily-workout-source{display:block;color:var(--accent);font-size:13px;font-weight:600;line-height:1.5}
+.daily-workout-card h2{margin:10px 0 0;font-size:clamp(25px,4.2vw,32px);line-height:1.2;letter-spacing:-.035em;font-weight:600;overflow-wrap:anywhere}
+.daily-workout-reason{color:var(--muted);font-size:15px;line-height:1.65;margin:11px 0 0;max-width:48ch}
+.daily-workout-metadata{font-size:13px;line-height:1.6;color:var(--muted);margin:18px 0 0}
+.daily-workout-primary{display:flex;gap:10px;margin-top:22px}
+.daily-workout-primary>button{flex:1;min-width:0;min-height:48px;white-space:normal;line-height:1.35;font-size:14px}
+.daily-workout-secondary{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:2px 6px;margin:5px -6px -5px}
+.daily-workout-secondary>button,.daily-workout-secondary>.daily-workout-link{font-size:13px;min-height:44px;max-width:100%;padding:8px 6px;background:transparent;border-color:transparent;white-space:normal;line-height:1.4;box-shadow:none}
+.daily-workout-secondary>button:first-child{color:var(--accent)}
+.daily-workout-pin{display:flex;justify-content:space-between;align-items:center;gap:4px 12px;flex-wrap:wrap;min-height:44px;font-size:13px;line-height:1.5;color:var(--muted);margin:6px 0 0;padding:0 2px}
+.daily-workout-pin>button{min-height:44px;font-size:13px;padding:7px 0;background:transparent;border-color:transparent;box-shadow:none;white-space:normal;text-align:left}
+.daily-workout-declined .daily-workout-card h2{font-size:23px;margin-top:12px}
+.daily-workout-declined .daily-workout-card>.secondary{margin-top:18px;min-height:44px}
+.daily-workout-link{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;min-height:44px;line-height:1.4;white-space:normal}
+.daily-workout-dialog{min-width:0;color:var(--ink)}
+.daily-workout-dialog>p{line-height:1.7}
+.daily-workout-plan-list{display:flex;flex-direction:column;margin:16px 0}
+.daily-workout-plan{width:100%;min-width:0;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:64px;border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;box-shadow:none;padding:12px 2px;text-align:left;color:var(--ink)}
+.daily-workout-plan>span:first-child{min-width:0;flex:1}
+.daily-workout-plan strong{display:block;font-size:15px;line-height:1.5;overflow-wrap:anywhere}
+.daily-workout-plan small{display:block;color:var(--muted);font-size:12px;line-height:1.6;margin-top:4px;white-space:normal}
+.daily-workout-plan[aria-pressed=true]{color:var(--accent)}
+.daily-workout-plan-state{font-size:12px;line-height:1.5;color:var(--muted);flex:none;max-width:72px;text-align:right;overflow-wrap:anywhere}
+.daily-workout-explanation{font-size:19px;line-height:1.55;letter-spacing:-.02em}
+.daily-workout-evidence{margin:20px 0;border-top:1px solid var(--line)}
+.daily-workout-evidence>div{display:grid;grid-template-columns:minmax(90px,.8fr) minmax(0,1.2fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.daily-workout-evidence dt{color:var(--muted);font-size:13px;line-height:1.6}
+.daily-workout-evidence dd{margin:0;font-size:14px;line-height:1.6;overflow-wrap:anywhere}
+.daily-workout-observations h3{font-size:14px;margin:0 0 9px}
+.daily-workout-observations>div{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:18px}
+.daily-workout-observations span{font-size:12px;padding:6px 8px;background:var(--soft);border-radius:7px;color:var(--muted)}
+.daily-workout-dialog>.primary{min-height:44px}
+.daily-workout-dialog>.actions{flex-wrap:wrap;gap:10px}
+@media(max-width:650px){.overview-grid>.daily-workout{margin-bottom:22px}}
+@media(max-width:360px){.daily-workout-card{padding:17px}.daily-workout-secondary{column-gap:0}.daily-workout-secondary>button,.daily-workout-secondary>.daily-workout-link{font-size:12px}.daily-workout-card h2{font-size:25px}.daily-workout-evidence>div{grid-template-columns:1fr;gap:3px}}
+
+.daily-workout-pin>span{min-width:0;max-width:100%;overflow-wrap:anywhere}

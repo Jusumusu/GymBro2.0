@@ -62,7 +62,7 @@ export function createWorkoutMotion({document:doc=document,window:win=window}={}
    play(focus,[{transform:`translate3d(${direction*distance}px,0,0)`,opacity:.55},{transform:'translate3d(0,0,0)',opacity:1}],{duration,easing});return;
   }
   const picker=doc.querySelector('.focus-set-picker .selected');
-  if(focus&&picker&&before.pickerVisible&&pickerVisible(picker)&&before.pickerId&&before.pickerId!==picker.dataset.set)moveHighlight(before.picker,rect(picker),picker,{focus:true});
+  if(focus&&picker&&!focus.closest?.('.focus-performance-b')&&before.pickerVisible&&pickerVisible(picker)&&before.pickerId&&before.pickerId!==picker.dataset.set)moveHighlight(before.picker,rect(picker),picker,{focus:true});
   const next=row(active?.set.id),destination=rect(next);
   if(!focus&&before.activeId!==active?.set.id&&next&&Math.abs(before.width-win.innerWidth)<2){
    if(visible(before.source)&&visible(destination))moveHighlight(before.source,destination,next);

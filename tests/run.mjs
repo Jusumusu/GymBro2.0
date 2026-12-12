@@ -55,3 +55,9 @@ import './variation-review.test.mjs';
 import './daily-workout.test.mjs';
 
 import './schedule-identity.test.mjs';
+
+import './daily-ui.test.mjs';
+
+import './smart-focus.test.mjs';
+
+import './variation-controller.test.mjs';
