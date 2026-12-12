@@ -1,4 +1,5 @@
 import {calendarDate,addDays} from './calendar.js';
+import {createPlanIdentityResolver} from './workout-plan-identity.js';
 export const REMINDER_MINUTES=[0,15,30,60,1440];
 export const localDate=instant=>{const d=new Date(instant);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;};
 const key=r=>r.seriesKey||r.id;
@@ -15,6 +16,16 @@ export function validateScheduling(u){
  if(u.notifications!==undefined){const n=u.notifications;if(!n||typeof n.enabled!=='boolean'||!REMINDER_MINUTES.includes(n.defaultMinutes))throw Error('Invalid notification preferences.');list(n.delivered,500);const ids=new Set();for(const x of n.delivered){if(typeof x.id!=='string'||!x.id||x.id.length>250||ids.has(x.id)||!Number.isFinite(x.at)||x.at<0||x.at>1e15)throw Error('Invalid reminder delivery record.');ids.add(x.id);}}
 }
 function inRule(r,date){return date>=r.startDate&&(!r.endDate||date<=r.endDate)&&(!r.stoppedFrom||date<r.stoppedFrom);}
+// Existing string IDs remain intact. A cross-kind collision cannot safely name
+// one source, even when the two sources fall outside the same calendar window.
+export function isAmbiguousOccurrenceId(state,id){
+ const u=state.upgrade||{};
+ if(typeof id!=='string'||!id.startsWith('one:'))return false;
+ const at=id.lastIndexOf('@'),seriesId=id.slice(0,at),date=id.slice(at+1);
+ if(at<1||!dateOK(date))return false;
+ if(!(u.schedule||[]).some(x=>'one:'+x.id===id))return false;
+ return (u.recurring||[]).some(r=>key(r)===seriesId&&inRule(r,date)&&(r.weekdays.includes(calendarDate(date).getUTCDay())||(u.scheduleExceptions||[]).some(x=>x.id===id)));
+}
 export function rulesOverlap(a,b){
  if(a.planId!==b.planId||(a.time||'')!==(b.time||''))return false;
  const start=a.startDate>b.startDate?a.startDate:b.startDate;
@@ -37,8 +48,8 @@ export function occurrences(state,start,end){
  for(const r of u.recurring||[]){let date=start>r.startDate?start:r.startDate;const last=r.endDate&&r.endDate<end?r.endDate:end;for(;date<=last;date=addDays(date,1)){if(!inRule(r,date)||!r.weekdays.includes(calendarDate(date).getUTCDay()))continue;const id=key(r)+'@'+date,x=(u.scheduleExceptions||[]).find(x=>x.id===id),o=occurrenceFrom(r,date,x);if(o.date>=start&&o.date<=end)result.set(id,o);}}
  for(const x of u.scheduleExceptions||[])if(x.date>=start&&x.date<=end){const o=getOccurrence(state,x.id);if(o)result.set(o.id,o);}
  const list=[...result.values()].sort((a,b)=>a.date.localeCompare(b.date)||(a.time||'').localeCompare(b.time||'')||a.id.localeCompare(b.id));
- const linked=new Map(state.sessions.filter(s=>s.scheduledOccurrenceId).map(s=>[s.scheduledOccurrenceId,s]));
- const used=new Set();for(const o of list){let session=linked.get(o.id);if(!session&&o.kind==='single'&&o.status==='planned')session=state.sessions.find(s=>!s.scheduledOccurrenceId&&!used.has(s.id)&&s.date===o.date&&(s.planId===o.planId||s.name===o.planName));if(session){o.completedSessionId=session.id;used.add(session.id);}}
+ const linked=new Map(state.sessions.filter(s=>s.scheduledOccurrenceId).map(s=>[s.scheduledOccurrenceId,s])),resolvePlan=createPlanIdentityResolver(state.plans||[]);
+ const used=new Set();for(const o of list){if(isAmbiguousOccurrenceId(state,o.id)){o.ambiguousIdentity=true;continue;}let session=linked.get(o.id);if(!session&&o.kind==='single'&&o.status==='planned')session=state.sessions.find(s=>!s.scheduledOccurrenceId&&!used.has(s.id)&&s.date===o.date&&resolvePlan(s)===o.planId);if(session){o.completedSessionId=session.id;used.add(session.id);}}
  return list;
 }
 export function occurrenceStatus(o,today,now=Date.now()){
@@ -72,7 +83,8 @@ export function updateOccurrence(state,id,patch,scope='this',newId){
 export function stopSeries(state,seriesId,from){calendarDate(from);for(const r of state.upgrade.recurring.filter(r=>key(r)===seriesId))r.stoppedFrom=r.stoppedFrom&&r.stoppedFrom<from?r.stoppedFrom:from;}
 export function linkScheduledCompletion(state,session){
  if(session.scheduledOccurrenceId)return;
- const matches=occurrences(state,session.date,session.date).filter(o=>o.status==='planned'&&!o.completedSessionId&&o.planId===session.planId);
+ const planId=createPlanIdentityResolver(state.plans||[])(session);if(planId===null||planId===undefined)return;
+ const matches=occurrences(state,session.date,session.date).filter(o=>!o.ambiguousIdentity&&o.status==='planned'&&!o.completedSessionId&&o.planId===planId);
  if(matches.length===1)session.scheduledOccurrenceId=matches[0].id;
 }
 export function dueReminders(state,since,now){

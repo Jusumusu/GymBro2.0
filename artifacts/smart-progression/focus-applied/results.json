@@ -1,0 +1,688 @@
+{
+  "checks": [
+    "Actual approved Focus B uses one performance card, a concise set list and the bottom exercise picker",
+    "48 paired-theme phone/tablet/desktop layouts retain 44px reachable fields/actions and a vertical set list without horizontal page overflow",
+    "Real edit/autosave keeps the input node, exact 63.75kg, optional RIR and normal completion/rest semantics; saved records stay exact",
+    "The actual picker selects any existing exercise and restores keyboard focus; previous/next and menu exit agree with the full workout",
+    "Large text and a reduced 360px visual height keep every editor field and completion action reachable through the bounded content scroller",
+    "Actual warm-up, skipped drop, failure and superset review retain their values/types; warm-up completion does not advance required working-set progress",
+    "The shared timer expires without replacing the editor; large-text keyboard-height input and dismissal remain reachable and preserve every set"
+  ],
+  "layouts": [
+    {
+      "theme": "light",
+      "width": 320,
+      "height": 568,
+      "page": 320,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 558
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "light",
+      "width": 320,
+      "height": 740,
+      "page": 320,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 730
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "light",
+      "width": 320,
+      "height": 844,
+      "page": 320,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 834
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "light",
+      "width": 360,
+      "height": 568,
+      "page": 360,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 558
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "light",
+      "width": 360,
+      "height": 740,
+      "page": 360,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 730
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "light",
+      "width": 360,
+      "height": 844,
+      "page": 360,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 834
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "light",
+      "width": 375,
+      "height": 568,
+      "page": 375,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 558
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "light",
+      "width": 375,
+      "height": 740,
+      "page": 375,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 730
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "light",
+      "width": 375,
+      "height": 844,
+      "page": 375,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 834
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "height": 568,
+      "page": 390,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 558
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "height": 740,
+      "page": 390,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 730
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "page": 390,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 834
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "light",
+      "width": 414,
+      "height": 568,
+      "page": 414,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 558
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "light",
+      "width": 414,
+      "height": 740,
+      "page": 414,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 730
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "light",
+      "width": 414,
+      "height": 844,
+      "page": 414,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 834
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "light",
+      "width": 430,
+      "height": 568,
+      "page": 430,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 558
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "light",
+      "width": 430,
+      "height": 740,
+      "page": 430,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 730
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "light",
+      "width": 430,
+      "height": 844,
+      "page": 430,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 834
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "height": 568,
+      "page": 768,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 558
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "height": 740,
+      "page": 768,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 730
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "height": 844,
+      "page": 768,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 834
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "height": 568,
+      "page": 1440,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 558
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "height": 740,
+      "page": 1440,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 730
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "height": 844,
+      "page": 1440,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 834
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "dark",
+      "width": 320,
+      "height": 568,
+      "page": 320,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 558
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "dark",
+      "width": 320,
+      "height": 740,
+      "page": 320,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 730
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "dark",
+      "width": 320,
+      "height": 844,
+      "page": 320,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 834
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "dark",
+      "width": 360,
+      "height": 568,
+      "page": 360,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 558
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "dark",
+      "width": 360,
+      "height": 740,
+      "page": 360,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 730
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "dark",
+      "width": 360,
+      "height": 844,
+      "page": 360,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 834
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "dark",
+      "width": 375,
+      "height": 568,
+      "page": 375,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 558
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "dark",
+      "width": 375,
+      "height": 740,
+      "page": 375,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 730
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "dark",
+      "width": 375,
+      "height": 844,
+      "page": 375,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 834
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "height": 568,
+      "page": 390,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 558
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "height": 740,
+      "page": 390,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 730
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "page": 390,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 834
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "dark",
+      "width": 414,
+      "height": 568,
+      "page": 414,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 558
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "dark",
+      "width": 414,
+      "height": 740,
+      "page": 414,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 730
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "dark",
+      "width": 414,
+      "height": 844,
+      "page": 414,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 834
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "dark",
+      "width": 430,
+      "height": 568,
+      "page": 430,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 558
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "dark",
+      "width": 430,
+      "height": 740,
+      "page": 430,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 730
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "dark",
+      "width": 430,
+      "height": 844,
+      "page": 430,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 834
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "height": 568,
+      "page": 768,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 558
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "height": 740,
+      "page": 768,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 730
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "height": 844,
+      "page": 768,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 834
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "height": 568,
+      "page": 1440,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 558
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "height": 740,
+      "page": 1440,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 730
+      },
+      "setDirection": "column"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "height": 844,
+      "page": 1440,
+      "scrollX": 0,
+      "scrollY": 0,
+      "overflow": false,
+      "pane": {
+        "top": 40,
+        "bottom": 834
+      },
+      "setDirection": "column"
+    }
+  ],
+  "errors": [],
+  "baselineShell": false,
+  "scope": "Actual source app, synthetic journal, Chromium viewport/touch/DOM checks. Current integrated source app. No physical phone, WebKit or real mobile keyboard certification."
+}

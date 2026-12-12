@@ -1,0 +1,62 @@
+/* Approved Focus B — Performance Minimal. The existing editor and clock remain authoritative. */
+html[data-theme] body.focus-mode .focus-workout.focus-performance-b{max-width:580px;gap:12px}
+.focus-performance-b .focus-session-header .workout-focus-toggle{display:none}
+html[data-theme] .focus-performance-b .focus-session-title h1{font-size:.8125rem;font-weight:600;line-height:1.4}
+.focus-performance-b .focus-session-title .saved-status{font-size:.6875rem;margin-top:2px}
+html[data-theme] .focus-performance-b .focus-carousel,html[data-theme] .focus-performance-b .focus-carousel.has-next{padding:0;overflow:visible}
+html[data-theme] .focus-workout.focus-performance-b .focus-carousel .focus-card,html[data-theme] .focus-workout.focus-performance-b .focus-carousel.has-next .focus-card{width:100%;gap:17px;padding:0;margin:0}
+.focus-performance-b .focus-exercise-context{font-size:.625rem!important;letter-spacing:.13em;line-height:1.4!important}
+html[data-theme] .focus-performance-b .focus-card h2{font-size:1.8125rem;line-height:1.16;letter-spacing:-.05em;font-weight:650;margin:10px 0 8px;overflow-wrap:anywhere}
+html[data-theme] .focus-performance-b .focus-card .focus-guidance{font-size:.75rem;line-height:1.5;color:var(--muted)}
+html[data-theme] .focus-performance-b .focus-card .focus-training-panel{padding:16px;border-radius:17px;border:1px solid var(--line);background:var(--surface);gap:14px}
+.focus-performance-b .focus-set-meta{font-size:.8125rem;gap:10px}
+.focus-performance-b .focus-set-meta>strong{color:var(--ink);font-weight:600}
+.focus-performance-b .focus-set-meta .badge{font-size:.6875rem;padding:4px 8px;border-radius:999px;background:var(--soft);color:var(--muted)}
+html[data-theme] .focus-workout.focus-performance-b .focus-inputs.set-row{grid-template-columns:1.2fr 1fr .8fr;gap:10px}
+html[data-theme] .focus-workout.focus-performance-b .focus-inputs label{font-size:.6875rem;line-height:1.4}
+html[data-theme] .focus-workout.focus-performance-b .focus-inputs input{height:max(60px,3.75rem);min-height:max(60px,3.75rem);margin-top:8px;padding:8px 3px;font:500 1.75rem/1 var(--numerals);letter-spacing:-.03em;background:var(--paper);border:1px solid var(--line);border-radius:11px;color:var(--ink)}
+html[data-theme] .focus-workout.focus-performance-b .focus-inputs input:focus{border-color:var(--accent)}
+/* Normal-workout fields reserve the page header; Focus has its own bounded scroller. */
+.focus-workout.focus-performance-b .focus-inputs input{scroll-margin-block:8px}
+html[data-theme] .focus-performance-b .focus-card .focus-training-panel .primary{min-height:48px;font-size:.8125rem;border-radius:10px}
+html[data-theme] .focus-performance-b .focus-card .focus-previous{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:5px 8px;margin:0;padding:12px 0 0;border-top:1px solid var(--line);border-radius:0;background:none;font-size:.6875rem;line-height:1.5}
+.focus-performance-b .focus-previous strong{font:500 .75rem/1.5 var(--numerals);letter-spacing:0;overflow-wrap:anywhere}
+html[data-theme] .focus-performance-b .focus-card .focus-set-picker{display:flex;flex-direction:column;flex-wrap:nowrap;gap:3px;max-height:150px;overflow-x:hidden;overflow-y:auto;margin:0;padding-top:5px;border-top:1px solid var(--line)}
+html[data-theme] .focus-performance-b .focus-card .focus-set-picker .chip{display:flex;flex-direction:row;align-items:center;justify-content:space-between;width:100%;min-width:0;min-height:44px;flex:none;padding:9px 10px;border:0;border-radius:9px;background:none;box-shadow:none;font-weight:400;font-size:.75rem}
+html[data-theme] .focus-performance-b .focus-card .focus-set-picker .chip.selected{background:var(--accent-soft);color:var(--accent)}
+.focus-performance-b .focus-queue-label{display:flex;align-items:center;gap:10px;min-width:0}
+.focus-performance-b .focus-queue-label>span{font-family:var(--numerals);min-width:16px}
+.focus-performance-b .focus-queue-label small{display:inline;font-size:.6875rem;color:var(--muted)}
+html[data-theme] .focus-performance-b .focus-set-picker .chip>strong{font:500 .75rem/1.4 var(--numerals);flex-shrink:0}
+.focus-performance-b .focus-session-context{margin-top:6px;font-size:.75rem}
+.focus-performance-b .focus-memory summary{font-size:.75rem;min-height:44px}
+.focus-performance-b .focus-memory summary:after{content:'Details';font-size:.6875rem;padding-right:0}
+.focus-performance-b .focus-memory[open] summary:after{content:'Close'}
+.focus-performance-b .focus-rest-idle{border:0;border-top:1px solid var(--line);border-radius:0;padding:5px 0;background:none;font-size:.75rem}
+.focus-performance-b .focus-rest-idle button{font-size:.75rem;padding:8px}
+html[data-theme] .focus-workout.focus-performance-b .focus-carousel-controls{gap:8px;border-top:1px solid var(--line);padding-top:4px;margin:0;min-height:48px}
+html[data-theme] .focus-workout.focus-performance-b .focus-carousel-controls button{min-width:44px;min-height:44px;padding:8px;font-size:1.25rem}
+html[data-theme] .focus-workout.focus-performance-b .focus-carousel-controls .focus-position{flex:1;min-width:0;font:500 .75rem/1.4 var(--numerals);color:var(--muted);letter-spacing:0}
+.focus-exercise-picker{display:flex;flex-direction:column;gap:8px}
+.focus-exercise-picker button{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px;text-align:left;padding:12px}
+.focus-exercise-picker button>span:first-child{min-width:0;display:flex;flex-direction:column;gap:5px}
+.focus-exercise-picker strong{overflow-wrap:anywhere}
+.focus-exercise-picker small,.focus-exercise-picker button>span:last-child{font-size:.75rem;color:var(--muted);font-weight:400}
+.focus-exercise-picker [aria-current=step]{border-color:var(--accent);background:var(--accent-soft)}
+/* Keep meaningful text and touch sizes; shorter visual viewports scroll the content. */
+html[data-theme] .focus-workout.focus-performance-b[data-short=true]{gap:8px}
+html[data-theme] .focus-workout.focus-performance-b[data-short=true] .focus-card{gap:12px}
+html[data-theme] .focus-workout.focus-performance-b[data-short=true] .focus-card h2{font-size:1.5rem;margin:7px 0 6px}
+html[data-theme] .focus-workout.focus-performance-b[data-short=true] .focus-card .focus-guidance{font-size:.6875rem}
+html[data-theme] .focus-workout.focus-performance-b[data-short=true] .focus-card .focus-training-panel{padding:12px;gap:10px}
+html[data-theme] .focus-workout.focus-performance-b[data-short=true] .focus-inputs input{height:max(52px,3.25rem);min-height:max(52px,3.25rem);font-size:1.625rem;margin-top:6px}
+html[data-theme] .focus-workout.focus-performance-b[data-short=true] .focus-training-panel .primary{min-height:44px}
+html[data-theme] .focus-workout.focus-performance-b[data-short=true] .focus-previous{padding-top:10px;font-size:.6875rem}
+html[data-theme] .focus-workout.focus-performance-b[data-short=true] .focus-set-picker{flex-direction:column;max-height:141px;overflow-x:hidden;overflow-y:auto;gap:2px}
+html[data-theme] .focus-workout.focus-performance-b[data-short=true] .focus-set-picker .chip{width:100%;min-width:0;flex:none;flex-direction:row;align-items:center;min-height:44px;padding:8px 10px}
+html[data-theme] .focus-workout.focus-performance-b[data-short=true] .focus-set-picker .chip>strong{font-size:.75rem}
+.focus-performance-b[data-short=true] .focus-queue-label small{display:inline}
+html[data-theme] .focus-workout.focus-performance-b[data-rest-complete=true] .focus-set-picker{flex-direction:column;max-height:141px;overflow-x:hidden;overflow-y:auto}
+html[data-theme] .focus-workout.focus-performance-b[data-rest-complete=true] .focus-set-picker .chip{flex:none;flex-direction:row;align-items:center;width:100%;min-width:0}
+.focus-performance-b[data-rest-complete=true] .focus-queue-label small{display:inline}
+@media(max-width:340px){html[data-theme] .focus-workout.focus-performance-b .focus-inputs.set-row{gap:8px}.focus-performance-b .focus-set-meta{font-size:.75rem}.focus-performance-b .focus-set-meta .badge{font-size:.625rem}}

@@ -1,0 +1,2344 @@
+{
+  "releasedCommit": "5bb99b1f76896256b080a302c0be532feb2d76b9",
+  "copiedAt": "2026-12-12T15:10:03.153Z",
+  "copiedInputDigest": "ea6bfd7d9a984b575c67b106a535efc5b3ffe871f6508d7672356064d1453590",
+  "runtimeInputDigest": "a4b9e881dcac8983ba54babf6d047116944a346c93df8e339c9f2564048690d0",
+  "files": {
+    "src/active-workout.js": {
+      "bytes": 1889,
+      "sha256": "fe4a3b8b4d8c26940c3e785ae9335daefd7227d0aff839328e77fb06901d6a65"
+    },
+    "src/advanced-controller.js": {
+      "bytes": 31609,
+      "sha256": "351d0374c6229aa0c3f119ef6472435d3af76319391454e4c7020a7dadc3e0b7"
+    },
+    "src/advanced-data.js": {
+      "bytes": 9329,
+      "sha256": "1b32c76eec060b8ea539c1d327fdb6b4f40923613c660041431508550064557e"
+    },
+    "src/advanced-training.css": {
+      "bytes": 5574,
+      "sha256": "3699977a997a270a2215d7f2e5a12f7435785fe18d4d0d8a15d349f3ef82d969"
+    },
+    "src/advanced-ui.js": {
+      "bytes": 15769,
+      "sha256": "78fb9389ecf2d4af720b27943630e04c5011fbac7c8a60047f9a699407d6098d"
+    },
+    "src/analytics.js": {
+      "bytes": 6218,
+      "sha256": "25db6ed2d3bca1a6365085898a28d261f0cca16ab922b80968d44d3b1b99987a"
+    },
+    "src/anatomy-3d-groups.js": {
+      "bytes": 2078,
+      "sha256": "ae49c698d65ee01bbc07a01dff7f38c6f5acb2088d0e0cc08143bd8969592d60"
+    },
+    "src/anatomy-3d-map.js": {
+      "bytes": 6036,
+      "sha256": "bc86a1e9724bba4af62fbf9f779faa513a796a49891caaa9d218409d7ea481e1"
+    },
+    "src/anatomy-3d-model.js": {
+      "bytes": 15314,
+      "sha256": "cc4d2eb3657d3d0c2ac724ebdf6bdc3f5ccfd82479f9dac05dcb7227619d71bb"
+    },
+    "src/anatomy-3d-regions.js": {
+      "bytes": 4589,
+      "sha256": "773885bb68db7b7e1dc81e704f57744eacd48d3d88b85502650deab03362746d"
+    },
+    "src/anatomy-3d-renderer.js": {
+      "bytes": 29038,
+      "sha256": "14d4437e9bdab31b5616434d1764d7e4ccc2265706458dc4d43b71ce0509bf06"
+    },
+    "src/anatomy-3d.css": {
+      "bytes": 4275,
+      "sha256": "4c64f729c04a77fb326239396ace93068397832f19150d1365e5ee3f2c52d35f"
+    },
+    "src/anatomy-atlas.css": {
+      "bytes": 4204,
+      "sha256": "914033ce75cfb4cd0aa290bebcfdc301aa65fa0ced1914bdcfce1c8d466d755f"
+    },
+    "src/anatomy.js": {
+      "bytes": 10856,
+      "sha256": "03d2f285a7c281487995fde8c7daae20ff06d9e8ba0702f7f0c86bdfd3bf0363"
+    },
+    "src/app-updates.css": {
+      "bytes": 912,
+      "sha256": "bff8197e1b06126924fb08e7bb03abfa56e579a6f0a4e257276d3f2afb6f14f1"
+    },
+    "src/app-updates.js": {
+      "bytes": 7610,
+      "sha256": "bdc85caa1fb0778ec56f99fc0efdf4ed3518f6580929286fe7d08afa32ff1a23"
+    },
+    "src/app.js": {
+      "bytes": 99652,
+      "sha256": "f41b2716223338055d753c30f21cca7ad8d2c774499a8cb335a3f390b7418596"
+    },
+    "src/appearance-init.js": {
+      "bytes": 2117,
+      "sha256": "7f403dec97cbe6158c2a623196e15ead0c2905074bc01b710184f1955a86c735"
+    },
+    "src/backup-crypto.js": {
+      "bytes": 3061,
+      "sha256": "b26a74313f6e3035b657c6a00e1ca6056453ac07cd50fe187d0e49c8898dd1f3"
+    },
+    "src/backup.js": {
+      "bytes": 3081,
+      "sha256": "7baddba0c8f7493a5057fecdcf8669f61194259fd1bce35f4bf4c1cd9254aa64"
+    },
+    "src/calendar-export.js": {
+      "bytes": 6953,
+      "sha256": "5c83310119ae87271a1c7c6677e96e411519cd5908f4ef5e9ab0be83f37b2816"
+    },
+    "src/calendar.js": {
+      "bytes": 1173,
+      "sha256": "204ea604e44c957c86c577258fc168d02946ec2c7e87de9dcfc56fd5e17959eb"
+    },
+    "src/chart-format.js": {
+      "bytes": 645,
+      "sha256": "c9b5c25152f6595f02e29d2813ebddbfaa9bf09a066a5f5632d3ca5403840517"
+    },
+    "src/chart-inspection.js": {
+      "bytes": 11976,
+      "sha256": "85fde399cd373367e97e8da8f886d399ce81278087f1d6418c20b438e951f710"
+    },
+    "src/coach-contract.js": {
+      "bytes": 2100,
+      "sha256": "0f84c56f24ff220074a56c00a396dacb068132ce5d374e921b9724c111d8b192"
+    },
+    "src/coach-local.js": {
+      "bytes": 8929,
+      "sha256": "0147d0189c8971040202118a15256098faa70245195325e09ebcc084d68c80ab"
+    },
+    "src/coach-session.js": {
+      "bytes": 1019,
+      "sha256": "b44e3fa15cb016130c826139cbba41008e1bfaae9749fc5ab357c38d92e743ab"
+    },
+    "src/coach.js": {
+      "bytes": 22806,
+      "sha256": "b2cee5aaea2bed60646a7c37884c0313b3b1a45de292a3901f7899cfc83615be"
+    },
+    "src/continuity-ui.js": {
+      "bytes": 5258,
+      "sha256": "428f6ec6c594b733d9c35405bebb1c844188006ac7758e9ffd1d438c0fe8c55f"
+    },
+    "src/daily-ui.css": {
+      "bytes": 4543,
+      "sha256": "eeedb7521e728ec2561cfdc7b75f75d80cafed91e0c3cdb35625be7b3b8f3154"
+    },
+    "src/daily-ui.js": {
+      "bytes": 12802,
+      "sha256": "8cad4ece26d4ce6a70a1d67171461a8a19ddcb77bbe426e8b2a2fb524f5f616c"
+    },
+    "src/daily-workout.js": {
+      "bytes": 12879,
+      "sha256": "1c72099d3e4506a744a370c20c44a1daa5d3cc98236831bc5e82c892fffa76fe"
+    },
+    "src/design-system.css": {
+      "bytes": 31783,
+      "sha256": "6635872531dd9d27c5be17d8b1c91c5aa56e0ca960d98dd87f907e9213a319a2"
+    },
+    "src/design-tokens.css": {
+      "bytes": 3492,
+      "sha256": "8e582c04491764713cccce7333bf850f5739fd194e0384ab9afda092611d0910"
+    },
+    "src/engine.js": {
+      "bytes": 8695,
+      "sha256": "752e94a7a78adf316ba6688d2b13006587293bb95bd9bdd34de4250c98d1f7d4"
+    },
+    "src/environment.js": {
+      "bytes": 351,
+      "sha256": "939d1403491493c0b75ac086acb657c99e7a81921590805c14a8a13d09b87d8f"
+    },
+    "src/exercise-browser-controller.js": {
+      "bytes": 4404,
+      "sha256": "d15a6f24b16f41b0429ec05471243789d2ab6f26f844ca0b9828c3563458330d"
+    },
+    "src/exercise-browser-ui.js": {
+      "bytes": 8121,
+      "sha256": "951db456758518405afaa3903c048062d088b62682b64d2bbd77cd37e215a9ca"
+    },
+    "src/exercise-browser.js": {
+      "bytes": 5667,
+      "sha256": "8681fb9f80fab5e52ddcb3d0a4956ba0d5a84f6bd5d2b56ec8ce1fb8f39092b4"
+    },
+    "src/exercise-catalog-weekly.js": {
+      "bytes": 17034,
+      "sha256": "89ed050a29837f1a6918c962d2ac12d111d71697d78eeb88be1fa3bb803af0f3"
+    },
+    "src/exercise-catalog.js": {
+      "bytes": 44801,
+      "sha256": "7da8613bad8cc2f62e71fb56359efcd21bbc56205d73198ed28314b4330718af"
+    },
+    "src/exercise-definition.js": {
+      "bytes": 1159,
+      "sha256": "a9e5757b1e22ee4e5070daffc46fb3ee8cc6f2a27a346e242fa31329d318cf68"
+    },
+    "src/exercise-equipment.js": {
+      "bytes": 792,
+      "sha256": "31eb88387367b995fbaf70ea6c7da7488505986ffdf5a7577de14a3f82cc091a"
+    },
+    "src/exercise-search.js": {
+      "bytes": 2561,
+      "sha256": "3b92fccb06884f9ae4f9794ed928c73503748af4ff91cf54c051aae38ae45fa0"
+    },
+    "src/exercise-variation-graph.js": {
+      "bytes": 8188,
+      "sha256": "62a07a7e818bd476dcb1cec52c26583c2f85fc014e67f1a6f3b2405212011c76"
+    },
+    "src/exercises.js": {
+      "bytes": 10953,
+      "sha256": "ae19b4c9625507eb40393b8b5f00271268879358af82122e577ec2a1938c33f9"
+    },
+    "src/extensions.js": {
+      "bytes": 7840,
+      "sha256": "92fc9b92c7758edab7e33ccd01a05eac89156614dda79ecb6d083ea952adcdc1"
+    },
+    "src/focus-panel.css": {
+      "bytes": 13357,
+      "sha256": "fbedb7c836e4b62f080c00c344efae4cbea0a66b498f99eb8163a633aa77d14b"
+    },
+    "src/focus-timer.js": {
+      "bytes": 1804,
+      "sha256": "0a4ac4d649e0ee77ff2f05ea5d2f45a54f02ba85a034c8941abc62b1543c3670"
+    },
+    "src/focus-viewport.js": {
+      "bytes": 3244,
+      "sha256": "1076e8234049b8e2378bac296b146997d7e2a0ab28f9dbc845f01faa1d9e118a"
+    },
+    "src/identity.css": {
+      "bytes": 306,
+      "sha256": "d32490d805fdf6ddd87f2d7612bcc740314de6886a29a9206cc745cb294c8da4"
+    },
+    "src/legacy-import.js": {
+      "bytes": 10663,
+      "sha256": "a850541d5486e63d42de830901db37d3df4643932f514e0150c7abb684e62064"
+    },
+    "src/liquid-glass.css": {
+      "bytes": 3834,
+      "sha256": "1259a14747630740e54d0edee5cbec6cd6a995531c109d53543b45a369a00e6c"
+    },
+    "src/liquid-glass.js": {
+      "bytes": 12334,
+      "sha256": "cf054fed5d1c13d4602ca4c172f97b99fa9ac97c8a2f167d674aa0937a833964"
+    },
+    "src/mobile-polish.css": {
+      "bytes": 1826,
+      "sha256": "10953c24f5561019cb90c060c6b2bfe3093ca7ae8afe66f35a44c4950d932392"
+    },
+    "src/mobile-refinement.css": {
+      "bytes": 5069,
+      "sha256": "3c82af3278e5ecfaf69a77ca4ec39836025fb88b9e43a4efa721401c487035bd"
+    },
+    "src/model.js": {
+      "bytes": 6923,
+      "sha256": "36cb5889607256358c2ad9534a0e93d61a1027554cba8136fcf0c3a80f6ccd8e"
+    },
+    "src/muscle-contributions.js": {
+      "bytes": 6040,
+      "sha256": "e69bc345d31ee67ab562fe3fa610089234e6df28d4d015151371ac10311c15ef"
+    },
+    "src/muscle-map.js": {
+      "bytes": 8010,
+      "sha256": "575a9fd5710c72c7e1396b4f60e1e807dc32b6fb2da52d7b5d2217943b031654"
+    },
+    "src/planner.js": {
+      "bytes": 2667,
+      "sha256": "2587a7660fb381f987ab50036f66b5bff2000b74dffac387132710e0d4b7a5cb"
+    },
+    "src/recurrence.js": {
+      "bytes": 10354,
+      "sha256": "c3c50241c2ba9218ed842bf2af2f77c2834cadd1ca7373854c763bc5be088af5"
+    },
+    "src/refinement.css": {
+      "bytes": 11161,
+      "sha256": "e3eee204646e8933b36f32db91a274bb6d5315a6893f723a43526fd8f9b89ea3"
+    },
+    "src/reminders.js": {
+      "bytes": 6115,
+      "sha256": "c31698e82fcd2ad5f4362e85f748f142abfa1c6eeeb7abd21870ca95cade1859"
+    },
+    "src/rest-alerts.js": {
+      "bytes": 8697,
+      "sha256": "589beeea418a732f33869f4c8f085d08c04979df0d0b1b29815c2107f4bf82cf"
+    },
+    "src/rest-clock.js": {
+      "bytes": 963,
+      "sha256": "7c0ef17a8410e5f336f99b9c59dbacec2fc176c14eb30030037e206507a74691"
+    },
+    "src/schedule-ui.js": {
+      "bytes": 13049,
+      "sha256": "02028f4f8e15baf89cb3b748a6f1d5b31b348ab42ebfcb7e20e4cb81fde2d5f9"
+    },
+    "src/settings-categories.css": {
+      "bytes": 3707,
+      "sha256": "00172c9e8c26a339516ade14d69576407d429cb0b3edef6ed3e8a2d799699f8d"
+    },
+    "src/settings-navigation.js": {
+      "bytes": 6009,
+      "sha256": "e893ef4a8effe4b27b87cff713203355986137f1e91923c87ea0652c5cba74ec"
+    },
+    "src/smart-focus.css": {
+      "bytes": 8026,
+      "sha256": "84e042f40287f1f0ae49ce2c422bca48e2dcefad40ba03f55860f4d8084bb736"
+    },
+    "src/smart-interactions.css": {
+      "bytes": 1220,
+      "sha256": "7a21ca64c778ea13e4b62ca03542004098ab0b098cbde44906ca7f4255811696"
+    },
+    "src/smart-preferences.js": {
+      "bytes": 4315,
+      "sha256": "e4cb0b63bc1b34cf76e2685e604a0ae431ee5c75d42bf2a180a6f150cc918e37"
+    },
+    "src/storage.js": {
+      "bytes": 3168,
+      "sha256": "521e7654845605f0934012abef5af47ef94f1db82caafda37d1ced664c38dc2c"
+    },
+    "src/style.css": {
+      "bytes": 32406,
+      "sha256": "cd648e7d351bc95756f1448c53257c636f2013db1e980bac8e69e18e0df5bfae"
+    },
+    "src/time-adaptive.js": {
+      "bytes": 3763,
+      "sha256": "6a1fcd2eeee907b86358bfb63166a9ecb2553fc88343d89f83ebe2b9717977be"
+    },
+    "src/training-refinement.css": {
+      "bytes": 1215,
+      "sha256": "d484f1e90a3ee14ee2efd937ed66e94eca8c5147aeca96979fefcbd5a5467e80"
+    },
+    "src/training-tools.js": {
+      "bytes": 6565,
+      "sha256": "27b843c631155a4e84e86a50e73b2f3cb92e029753fe2b34008a25b2469d217f"
+    },
+    "src/ui.js": {
+      "bytes": 5751,
+      "sha256": "4340c7ffb3be5ab0a6e97b58f7ab8d10da8a2fd5788a6939fbd28aaaee53fee8"
+    },
+    "src/upgrade-controller.js": {
+      "bytes": 26949,
+      "sha256": "f6e848d50ed3f97c338dc61e59159e6cf6f0c9b68d43368bf5b6f50ab0550347"
+    },
+    "src/upgrade-ui.js": {
+      "bytes": 12903,
+      "sha256": "327350216889dbd5b551568dfe5802a396d5bde3bdd0fa7c9b44392da800c119"
+    },
+    "src/upgrade.css": {
+      "bytes": 13350,
+      "sha256": "b003ddee309e466b4f7040a7df097dc9b5f95ee19f5473aea8772fa77fb96f84"
+    },
+    "src/variation-controller.js": {
+      "bytes": 12126,
+      "sha256": "47ead471069160cf2977ba414e8ab7989193b23475487ee52955b928c0649f64"
+    },
+    "src/variation-progression.js": {
+      "bytes": 17518,
+      "sha256": "e94458511b33c119892e86cc613bfb802e0a362c3b13272a22ced0cf36b700d9"
+    },
+    "src/variation-ui.css": {
+      "bytes": 7244,
+      "sha256": "4c6e28619e9b0e9ac550d0bfa90b1ff253752d5669bf43d75460ddcd9e311698"
+    },
+    "src/variation-ui.js": {
+      "bytes": 17191,
+      "sha256": "76da916fc8b3001b0a197d2c98c6804b1c539a9486aac95e8b741f2721088bf2"
+    },
+    "src/weekly-review-ui.js": {
+      "bytes": 11633,
+      "sha256": "cd0e6b34b21fa0e321f46ad5a0e8eac125278bf082269f9fa50b1a1b6d37f766"
+    },
+    "src/weekly-review.js": {
+      "bytes": 18364,
+      "sha256": "2c159b8fc8780f914b304117492c626be6f9aaf35627a5af63ed815fe24f67a0"
+    },
+    "src/weekly-summary.css": {
+      "bytes": 10365,
+      "sha256": "b67b6a3a67ea5977edc1e4f3bcde66158406ce02757e4f5c01d1ea898de1edd1"
+    },
+    "src/workout-interactions.css": {
+      "bytes": 9168,
+      "sha256": "8e790f0d857b5cbf8353ea216c52052a0e76873c84497f6edefd3d70fd16a047"
+    },
+    "src/workout-menu.css": {
+      "bytes": 3179,
+      "sha256": "c28206ea0f3c5bd95bd771cbbcc276c8a20dd02242201a615ab91fa0767c3179"
+    },
+    "src/workout-menu.js": {
+      "bytes": 8725,
+      "sha256": "bfe79130435963b37a79a64c3b9d2cf62d12b49a025b5b5735cfb6037c90e061"
+    },
+    "src/workout-motion.css": {
+      "bytes": 392,
+      "sha256": "39ef60b0ff0dfd6434c3258dc8cce7509683b6771ed4a6f9893d315248479d69"
+    },
+    "src/workout-motion.js": {
+      "bytes": 8864,
+      "sha256": "96585266fdd1160bd9db6ed950b3d3ffba063331ae714e410f752660f8ea20a8"
+    },
+    "src/workout-navigation.js": {
+      "bytes": 5007,
+      "sha256": "5bd561f1ac93564a9d476269ce24d60a8ebccff57a075eb343b43cee89ae41fc"
+    },
+    "src/workout-plan-identity.js": {
+      "bytes": 920,
+      "sha256": "335d09759507717faaba445ac7c394baa26061421876578fd26214784fc4eb75"
+    },
+    "src/workout-preferences.js": {
+      "bytes": 1583,
+      "sha256": "8581f1a1ab3be7595cd84f890f7e2dac56c160bb9ab6a773bac7f2e800e1e196"
+    },
+    "src/workout-progress.js": {
+      "bytes": 717,
+      "sha256": "8b9eefd67de9cfebe47aa437c8dde2576a263d8771545bb06fada26bba2c4c3c"
+    },
+    "src/workout-ux.css": {
+      "bytes": 8752,
+      "sha256": "e8b859e6ea2c92922e436ad50e455a2ecb7bcec5d5a97c1e09bf58081d586b74"
+    },
+    "src/workout-wake-lock.js": {
+      "bytes": 1914,
+      "sha256": "7f85fc992d19179c1c7a52e66783564ae9d4ec0068e9337ae2676d6be7caf25a"
+    },
+    "public/anatomy-ATTRIBUTION.txt": {
+      "bytes": 4810,
+      "sha256": "04edbf7b66541d279fe649d22b0c3aa758ba63d02e16fc9401f5fc3199e29225"
+    },
+    "public/anatomy-LICENSE.txt": {
+      "bytes": 20137,
+      "sha256": "23ee78c8bae49cf08ea2f0c84945c66b987ebe4520881fb51b3dad4fb43d07c2"
+    },
+    "public/anatomy-Z-Anatomy-LICENSE.txt": {
+      "bytes": 2713,
+      "sha256": "9d84c0eeff7a1a22027a3f2edd24b02a4cab76bf6b5038f29cfc35eff49a0209"
+    },
+    "public/anatomy-male.glb": {
+      "bytes": 2545068,
+      "sha256": "d80bebc4045069b660ca8e7afe599d76d15ccc7d96410b3727c600ef01d24e54"
+    },
+    "public/aperture-dark-192.png": {
+      "bytes": 6964,
+      "sha256": "52a47a3f389e0ba3eba0fc65c85a080775e6b8159b5de71cd7087c237731ed1f"
+    },
+    "public/aperture-dark-512.png": {
+      "bytes": 23022,
+      "sha256": "b05ff7842eee9e70504e22e171f8f86bd8c39f904b9f9ec3588120c79fc3c573"
+    },
+    "public/aperture-dark-v2-192.png": {
+      "bytes": 6964,
+      "sha256": "52a47a3f389e0ba3eba0fc65c85a080775e6b8159b5de71cd7087c237731ed1f"
+    },
+    "public/aperture-dark-v2-512.png": {
+      "bytes": 23022,
+      "sha256": "b05ff7842eee9e70504e22e171f8f86bd8c39f904b9f9ec3588120c79fc3c573"
+    },
+    "public/aperture-dark-v2-apple-180.png": {
+      "bytes": 4952,
+      "sha256": "7e014734c3f42c758535c318b06509ce759277313d73f4ccb568ecb0b8dbd9bc"
+    },
+    "public/aperture-dark-v2-favicon-16.png": {
+      "bytes": 524,
+      "sha256": "525dd8fe13178503f738f76c75bd537a1605378071ae550379094b5ea85a9dae"
+    },
+    "public/aperture-dark-v2-favicon-32.png": {
+      "bytes": 1069,
+      "sha256": "c863b9c09e844f6d2818a802fe603094dce0da870cf3ecfdd376ea4ad9bf27a6"
+    },
+    "public/aperture-dark-v2-maskable-192.png": {
+      "bytes": 5257,
+      "sha256": "9a9385ee64c8ebdca047ede4a92fbbaded7f44ed160e1a9824408df07e6c305c"
+    },
+    "public/aperture-dark-v2-maskable-512.png": {
+      "bytes": 18663,
+      "sha256": "79815085dc6ab816ed395d14f53efad203a011d31ca9510c5dad2b50377c2b50"
+    },
+    "public/aperture-dark-v2-maskable.svg": {
+      "bytes": 625,
+      "sha256": "a280c0d9c89ae408cd61a81a95a8b3ba49d028c84759d30ac1b0b1cd3074db25"
+    },
+    "public/aperture-dark-v2.svg": {
+      "bytes": 571,
+      "sha256": "38623a2a37c85a63d2e555373b135478b146c2e3fda8bc6bce3ca8fd39fb7fa7"
+    },
+    "public/aperture-dark.svg": {
+      "bytes": 568,
+      "sha256": "1b19da19537722925cdeddfccd8779bcbac23576b5d2230303f6b831bd6e2b79"
+    },
+    "public/aperture-icons-v2.json": {
+      "bytes": 3583,
+      "sha256": "cf9d8e510e4ebe7e71d25a77f917e524fdf0d348daebb6e83ffe8b39982e8fc9"
+    },
+    "public/aperture-light-192.png": {
+      "bytes": 6896,
+      "sha256": "df5fe748a170358c40458f345536c63629a2817136282916515fa56e69e3203a"
+    },
+    "public/aperture-light-512.png": {
+      "bytes": 22414,
+      "sha256": "2fccf0b20e6b3059e1897a89b3f4d96fd7dc9ef46d35ccc4ee2f92fd5e37c483"
+    },
+    "public/aperture-light-v2-192.png": {
+      "bytes": 6896,
+      "sha256": "df5fe748a170358c40458f345536c63629a2817136282916515fa56e69e3203a"
+    },
+    "public/aperture-light-v2-512.png": {
+      "bytes": 22414,
+      "sha256": "2fccf0b20e6b3059e1897a89b3f4d96fd7dc9ef46d35ccc4ee2f92fd5e37c483"
+    },
+    "public/aperture-light-v2-apple-180.png": {
+      "bytes": 4391,
+      "sha256": "6f9ad9767e46d0ac46029d34ec664a8d3518395b1ba6adadd4ddb6df1fb3518c"
+    },
+    "public/aperture-light-v2-favicon-16.png": {
+      "bytes": 504,
+      "sha256": "3442e3f549437adab6ff14a43e309db0c72fe91bfc00c4c35bb3d0851f034468"
+    },
+    "public/aperture-light-v2-favicon-32.png": {
+      "bytes": 1006,
+      "sha256": "d94f34c3d2b1477a9a90713c9986f3406f66166e0b10fcb6254456b083bbfafc"
+    },
+    "public/aperture-light-v2-maskable-192.png": {
+      "bytes": 4660,
+      "sha256": "06615534ed429ba56ab913b71603b531b49ad9a7d3200ea15491bbc62f074d82"
+    },
+    "public/aperture-light-v2-maskable-512.png": {
+      "bytes": 16168,
+      "sha256": "eceab8240a248a59642c1a858f58732132fcdc3a056731db21cfbdfdb20cba7f"
+    },
+    "public/aperture-light-v2-maskable.svg": {
+      "bytes": 626,
+      "sha256": "6c0cf67289bedfb9ed0e6d59cf7ddf546a991718887e0fc008b89d18d70b52c8"
+    },
+    "public/aperture-light-v2.svg": {
+      "bytes": 572,
+      "sha256": "c87ba4781c8e7bb58188ac21a285841788ad00006170cc44aa4eff9efb02b6eb"
+    },
+    "public/aperture-light.svg": {
+      "bytes": 569,
+      "sha256": "76dadb94caba573f44df51cd37d2f30f87121e8d4f928fedc8cfb87b04ef52a0"
+    },
+    "public/dm-sans.woff": {
+      "bytes": 90512,
+      "sha256": "13885c5bc6d37c46b31d996f2566b1cff06fca0a1e0f7c3698a58c4062d95951"
+    },
+    "public/font-licenses.txt": {
+      "bytes": 8829,
+      "sha256": "982764558e498efeaf78b94c2bb6f381aedb4ebbe94643ecf400c8c6d3561fc1"
+    },
+    "public/icon-192.png": {
+      "bytes": 6964,
+      "sha256": "52a47a3f389e0ba3eba0fc65c85a080775e6b8159b5de71cd7087c237731ed1f"
+    },
+    "public/icon-512.png": {
+      "bytes": 23022,
+      "sha256": "b05ff7842eee9e70504e22e171f8f86bd8c39f904b9f9ec3588120c79fc3c573"
+    },
+    "public/icon.svg": {
+      "bytes": 569,
+      "sha256": "76dadb94caba573f44df51cd37d2f30f87121e8d4f928fedc8cfb87b04ef52a0"
+    },
+    "public/manifest-aperture-light-v2.webmanifest": {
+      "bytes": 637,
+      "sha256": "2da166e24b76650aa5a8b76cf9b1c1ada84dffeb15414b2be9aaf8a0daa1fe31"
+    },
+    "public/manifest-aperture-v2.webmanifest": {
+      "bytes": 633,
+      "sha256": "74ee5a222bbabf919ff556ccb9d4f411069722948a2beea23cb2f638526fcabb"
+    },
+    "public/manifest-light.webmanifest": {
+      "bytes": 637,
+      "sha256": "2da166e24b76650aa5a8b76cf9b1c1ada84dffeb15414b2be9aaf8a0daa1fe31"
+    },
+    "public/manifest.webmanifest": {
+      "bytes": 633,
+      "sha256": "74ee5a222bbabf919ff556ccb9d4f411069722948a2beea23cb2f638526fcabb"
+    },
+    "public/manrope.woff": {
+      "bytes": 34868,
+      "sha256": "424ba29f223f26294adc454d8e30908d288fd8815e54cc0eae45e887e42c720b"
+    },
+    "public/release-notes.json": {
+      "bytes": 875,
+      "sha256": "a1b1e20bb297230351878af4cc548c97a925f0a7ce27000fab04a989f1e95a12"
+    },
+    "public/sw.js": {
+      "bytes": 3077,
+      "sha256": "50beda89d72dd0856746589d91df5975aee0cd85905438821c1cc587072d83b0"
+    },
+    "public/update.css": {
+      "bytes": 1471,
+      "sha256": "f76d2ea0bc48b813b22e8210fc2bc1c15bbded07b12a86f8f0f180c3c6b592f9"
+    },
+    "public/update.html": {
+      "bytes": 1366,
+      "sha256": "ecbd6a3be3e849be76575633fea35cc8a90aba5c2dd9fda50f7df1e95fa94d46"
+    },
+    "public/update.js": {
+      "bytes": 7452,
+      "sha256": "e788d0c9ad3bb6a9f604627dc2486c0b2c405c39d5d40e83d8cb66b9d6adba36"
+    },
+    "scripts/audit-weekly-update.mjs": {
+      "bytes": 3207,
+      "sha256": "d1b586e314d0c8ad476453a9ff37e698f2cbd4f0525cb31e83658b5bc2e99887"
+    },
+    "scripts/audit-workout-polish.mjs": {
+      "bytes": 1283,
+      "sha256": "37457269147db998341806527069ea56711c1824cf3acc095bd5385ca4b5b201"
+    },
+    "scripts/benchmark-aero.mjs": {
+      "bytes": 6963,
+      "sha256": "25df7e2fd3cb7f4bea84a9ffa3838ca2fdf4c90085fb64c0f51bd53a1c9282ba"
+    },
+    "scripts/benchmark-mobile.mjs": {
+      "bytes": 2498,
+      "sha256": "87776e262a6abb4f2d9ea9948e8adf9990beec9da41050a487e49b67fd533d70"
+    },
+    "scripts/benchmark-weekly-search.mjs": {
+      "bytes": 1481,
+      "sha256": "0cf6b91cfc3373137edca4337e871d4615d517b1d18da3ab19298a48650875e0"
+    },
+    "scripts/benchmark.mjs": {
+      "bytes": 2107,
+      "sha256": "cf4df42aad6188ff032be34414689eef4db56298e59f88fc067ce32db69f3f1f"
+    },
+    "scripts/build-aperture-icons.mjs": {
+      "bytes": 4571,
+      "sha256": "431801cba806b10fb22ff69210046d5c5f3180fd8579ed4f2783a7e2131b602e"
+    },
+    "scripts/build-interactive-review-cache.mjs": {
+      "bytes": 4650,
+      "sha256": "36ca04576b0c7b9ce2a4f580e0850f624022a24f74fa70229dc38f8b335d285c"
+    },
+    "scripts/build-review.mjs": {
+      "bytes": 1758,
+      "sha256": "a4d1047e9fa79ba7179f98c402ea47c7bd5ef2bdce0759b5f6392c1923b02b71"
+    },
+    "scripts/build-site.mjs": {
+      "bytes": 918,
+      "sha256": "f9573cb27203547fcf0d10f9c00f6bbffc4bd2b36f357015cd5f965cfc68bfc3"
+    },
+    "scripts/build-smart-review-runtime.mjs": {
+      "bytes": 2797,
+      "sha256": "b42e3d627125a74e0fc8a9e4a1480b606afd136eeb7b8a1162486b9592b68d3a"
+    },
+    "scripts/build-visual-review.mjs": {
+      "bytes": 1336,
+      "sha256": "d3083ca3971ce66bd2ec521a4c4c3d7ae6aa17e9bce49ac8a9b020cd00820215"
+    },
+    "scripts/build-weekly-review-fixtures.mjs": {
+      "bytes": 1202,
+      "sha256": "62a48b733fd86d33ad7f43cbf6b41f3d9ed9c9170773182b6b44d80b7e4ad8a0"
+    },
+    "scripts/build.mjs": {
+      "bytes": 3431,
+      "sha256": "176c285d0db382e3b69080d1471819cce315085100ddb0028ef52d123dcefffb"
+    },
+    "scripts/capture-visual-baseline.mjs": {
+      "bytes": 5610,
+      "sha256": "4e905f0e68a2bbcfecec506cfa26658852c49db6e69510113da2ffe99e57ce2d"
+    },
+    "scripts/capture-weekly-baseline.mjs": {
+      "bytes": 3137,
+      "sha256": "966c25675895f348dfa75068988b85c11147c79b997a6b1e59dae7906336da70"
+    },
+    "scripts/capture-weekly-review.mjs": {
+      "bytes": 3276,
+      "sha256": "58befb427cfcf9d50325d442c513eb17c602a4697cea7a74af0b078490414eb4"
+    },
+    "scripts/capture-workout-polish-baseline.mjs": {
+      "bytes": 3488,
+      "sha256": "a79efe065b4695372ab41e8c63d894d042cef72d345b7cf8cec29829a61783c9"
+    },
+    "scripts/capture-workout-polish-concepts.mjs": {
+      "bytes": 2289,
+      "sha256": "aaf332d23cc5297c985d0249a46dd0fe44b956f37b50331db4d1839a28667065"
+    },
+    "scripts/compose-preview.mjs": {
+      "bytes": 2103,
+      "sha256": "4e256fcba7bafbdfa8cf83b1441da323d1e0d76a7117c52d8b5dbe4fea205983"
+    },
+    "scripts/package-aero-preview.mjs": {
+      "bytes": 3091,
+      "sha256": "b10f9e94d1079c06fb871c1c6e32483afca9963b52a47062e10817d65d22db47"
+    },
+    "scripts/package-interactive-anatomy-preview.mjs": {
+      "bytes": 4304,
+      "sha256": "e9def6b7bd9ef61d4349f96eb66b513fa5e9cf5a8f108e28060d1d623fccf650"
+    },
+    "scripts/package-mobile-polish-preview.mjs": {
+      "bytes": 2314,
+      "sha256": "e22f3fa26c222b44960490e9433d8ec76f67dcf0136385b572183fbf574487d7"
+    },
+    "scripts/package-visual-review.mjs": {
+      "bytes": 1663,
+      "sha256": "4db34d82f2e71f25a54206dfc543bd2453051c64d9f2eb121126e9271b8e9eab"
+    },
+    "scripts/package-weekly-preview.mjs": {
+      "bytes": 2673,
+      "sha256": "65f86415d1758d31de7007d45b7b1c33b8321760b70f30bfe066862a91f4b136"
+    },
+    "scripts/package-workout-polish-preview.mjs": {
+      "bytes": 1902,
+      "sha256": "031b78d9f5bd71039728c1bf302c1e4d1fd8357969143431d53e74dc8d4f69cc"
+    },
+    "scripts/package-workout-preview.mjs": {
+      "bytes": 2493,
+      "sha256": "7ce0663d39002f31086a2e5e688a3b2d39b5bb4f92f78727367b450f3b039ae5"
+    },
+    "scripts/serve.mjs": {
+      "bytes": 1878,
+      "sha256": "b6ddc950c743ea53370bd6788f2e09a2c2a323aa570d0a07772abe262b1008b8"
+    },
+    "scripts/test-aero-regressions.mjs": {
+      "bytes": 2571,
+      "sha256": "abb058c601e379723c527b03d7d0403cf8ecc2e892eae7fa497d7da505fd7826"
+    },
+    "scripts/test-continuity-regressions.mjs": {
+      "bytes": 2586,
+      "sha256": "9727617c186bf52b5df34173758637ba09298512440cb32bcf57d6104ffa25f5"
+    },
+    "scripts/test-mobile-polish-regressions.mjs": {
+      "bytes": 2735,
+      "sha256": "14a8db8a3b0326185dc774283c50e941edd522fd21f8ccb8af1ec4940a26db4c"
+    },
+    "scripts/test-weekly-regressions.mjs": {
+      "bytes": 2588,
+      "sha256": "fbe6d72e81d5e37e9fcb587638c871f21dd99ea5408b719876182d45482a5f93"
+    },
+    "scripts/test-workout-polish-regressions.mjs": {
+      "bytes": 2552,
+      "sha256": "dbfca4733ba9562ee8a83d7f3c9845272218862a81617c8ceb79fde32693ca78"
+    },
+    "scripts/test-workout-regressions.mjs": {
+      "bytes": 2564,
+      "sha256": "0b61c259632bc37f532a1d7c3183eba401238eacb942fa91a5b6e2ffa52dac3e"
+    },
+    "scripts/validate-exercise-catalog.mjs": {
+      "bytes": 5293,
+      "sha256": "2eceb12ef9a789bd75b3fc0474bef857e2ff08934f7de46b00ae392c3aed3e39"
+    },
+    "docs/AI_SETUP.md": {
+      "bytes": 2576,
+      "sha256": "365204395c75258937be7803fc9b00030cd109620e71f89190d1379ad353ae76"
+    },
+    "docs/APP_UPDATES.md": {
+      "bytes": 4975,
+      "sha256": "c6fa6030a4a483c3d85d0088d1a0d9c874d467fd0850a4075449321bb98a938e"
+    },
+    "docs/ARCHITECTURE.md": {
+      "bytes": 6118,
+      "sha256": "fb146689cfb0226c9a634a11fe06cbff1c4d01794c299cb52c8bfc6e2fc71ed9"
+    },
+    "docs/BACKUP.md": {
+      "bytes": 6903,
+      "sha256": "9aa6faa12eb2080f67c8a5041046225abea39cc11068e303b4da43b934b44a15"
+    },
+    "docs/BRANCH_PREVIEWS.md": {
+      "bytes": 2259,
+      "sha256": "ef0905fe1cb2b040288becb2f3cfdca52e2dcdd5bbed31b4bc247d5f5a9b7de2"
+    },
+    "docs/LIMITATIONS.md": {
+      "bytes": 4572,
+      "sha256": "a0ddd50d687f08a7535d186d42d56bdb7194b6ed5a5a30c1a041a2d0b9ce7c10"
+    },
+    "docs/QA.md": {
+      "bytes": 9403,
+      "sha256": "fb6789b2604c04c732eade6dbe31a669ce28559ccf71bb081fb7ced5129151fb"
+    },
+    "docs/RELEASE_0.5.0.md": {
+      "bytes": 2076,
+      "sha256": "54f8b6ab2b4a84555c156bd052061acae402df89b334fcfa2f01f042a3c75997"
+    },
+    "docs/RESEARCH.md": {
+      "bytes": 7715,
+      "sha256": "e6719dd3723b9d375fdf35fa62fa8a7c44c2fa5dd98635a204478e348fe326d5"
+    },
+    "docs/advanced-training/ARCHITECTURE.md": {
+      "bytes": 10721,
+      "sha256": "8bc5ffa5ac3568a13e6b1161546dc31558b9853c45cf96fd677f43779298b387"
+    },
+    "docs/advanced-training/BRIEF.md": {
+      "bytes": 33051,
+      "sha256": "8ee87a95aaf5d88fd995fe913f133e14a03d013578e02976aaebdd12d38b4ffd"
+    },
+    "docs/advanced-training/DESIGN_REVIEW.md": {
+      "bytes": 3764,
+      "sha256": "f96e78e9a798516c5353fa41ed3c1fba055a926b762e5ed9518bba860dcd2802"
+    },
+    "docs/advanced-training/PR.md": {
+      "bytes": 2852,
+      "sha256": "80040a7507a4291c14546c3d1e5709f9057a06e38844a5e1c8a583db4e4c1fae"
+    },
+    "docs/advanced-training/QA.md": {
+      "bytes": 6229,
+      "sha256": "0fd84589714706dd459dd4a2639f81f4225bd50fad5fe9501a102810cda26389"
+    },
+    "docs/advanced-training/RELEASE.md": {
+      "bytes": 3930,
+      "sha256": "8501dd318820efbeda895fdbe670640717584a9ffe963195d454dba232144538"
+    },
+    "docs/advanced-training/REVIEW.md": {
+      "bytes": 6363,
+      "sha256": "84d5fa81ac4d2804584485e9553e34213eeb82c781a15e24a316847440d1e4fd"
+    },
+    "docs/advanced-training/STATUS.md": {
+      "bytes": 2493,
+      "sha256": "0c18d6af7a8760841c8af58f49d5cb9e4e3e258e21d486922471b768af6f024a"
+    },
+    "docs/advanced-training/design-review.html": {
+      "bytes": 21228,
+      "sha256": "89c236d4521a79eba8e99649f794d5db032177de823543b5688ac501cba6ddce"
+    },
+    "docs/interactive-3d/AUDIO_AUDIT.md": {
+      "bytes": 5136,
+      "sha256": "a3e34038e7551221ef5eae9e307891336e9ee4c7478404e608f3fef950764b4d"
+    },
+    "docs/interactive-3d/AUDIT.md": {
+      "bytes": 3727,
+      "sha256": "2d0a16e567055c892e97fa95917ad722b61f37391874d73003026b91b3ce5e1b"
+    },
+    "docs/interactive-3d/BRIEF.md": {
+      "bytes": 46961,
+      "sha256": "7ed7aebf1cb5261e1179e66a7b8fff344758adb86b0d2d0f5cf9ef9cf1fcf3ec"
+    },
+    "docs/interactive-3d/CHARTS.md": {
+      "bytes": 2736,
+      "sha256": "be8b68540720ef1fae632f3073745008f1cce4f264ab1ac6616cd69185cd1be9"
+    },
+    "docs/interactive-3d/CONTRIBUTIONS.md": {
+      "bytes": 4605,
+      "sha256": "1904da862ed14a91216401a091c222de8b59365fc8b7049b85f8f60651684768"
+    },
+    "docs/interactive-3d/FOCUS-TIMER-IMPLEMENTATION.md": {
+      "bytes": 3907,
+      "sha256": "ea39973a43d9570d13ef33b7fab873d0d82c6869fd5ee8ef3f381b98d33ba030"
+    },
+    "docs/interactive-3d/GAINS_NAVIGATION.md": {
+      "bytes": 3280,
+      "sha256": "939c30dec43dc568991a9fb9e039191d7f898123e8f100d12ad576848978d23e"
+    },
+    "docs/interactive-3d/MENU_IMPLEMENTATION.md": {
+      "bytes": 2970,
+      "sha256": "b8ea87d28e9995815ac57bad7525efce28f496d8d12921431a6e2b6f14a58c1f"
+    },
+    "docs/interactive-3d/MODEL_LICENSE.md": {
+      "bytes": 9537,
+      "sha256": "f7aa6484755bf0af0f319cde45b4c80feeedbb3fe7ee9355d56bd61d693f7570"
+    },
+    "docs/interactive-3d/MOTION-IMPLEMENTATION.md": {
+      "bytes": 3266,
+      "sha256": "bb4ae2ea628f99dc742e5afd81fd2d261db1cee72334a632552288df5653ca8f"
+    },
+    "docs/interactive-3d/RELEASE.md": {
+      "bytes": 3248,
+      "sha256": "b70949aeb84f778213a6c6d1c7d4e1b8b29a22fe11efba34f943591a8bfe7b92"
+    },
+    "docs/interactive-3d/RENDERING.md": {
+      "bytes": 11420,
+      "sha256": "b4782a9d3ab0db2c383518a6399f3d0febb50af15dc2d34fdf95b1fb0564ac30"
+    },
+    "docs/interactive-3d/SCENARIO_REGIONS.md": {
+      "bytes": 4719,
+      "sha256": "544e233e0215c93d36b2d19a806650dcdd017482cf0a04ba4d094127e5ceb8e5"
+    },
+    "docs/interactive-3d/STATUS.md": {
+      "bytes": 6171,
+      "sha256": "010974a07c90f86c70b2953c1d9333e22c2b26905e795f8f279348fa8a9d58f3"
+    },
+    "docs/interactive-3d/USER_REFINEMENTS.md": {
+      "bytes": 3484,
+      "sha256": "863de4850f3ca435741c91a4d468508ad7836c9a2f734f2a86b2e5f0e37c7f63"
+    },
+    "docs/interactive-3d/approval.json": {
+      "bytes": 874,
+      "sha256": "5d43093144d55eb511462a25acb6cfc499cea32ccefd5626c836cab8f769e0e2"
+    },
+    "docs/interactive-3d/assets/CC-BY-SA-4.0.txt": {
+      "bytes": 20138,
+      "sha256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    },
+    "docs/interactive-3d/assets/UPSTREAM_ATTRIBUTION.txt": {
+      "bytes": 2850,
+      "sha256": "dbf8356f90b92aca552369da1e79908bbdf33fbfff598d6137f795b9bc4e2e05"
+    },
+    "docs/interactive-3d/assets/Z-Anatomy-LICENSE.txt": {
+      "bytes": 2754,
+      "sha256": "196b66b56551a862e59872f7cdb70e6d9a6ad84e9105962fca8ec28c14e97520"
+    },
+    "docs/interactive-3d/assets/anatomy-male.glb": {
+      "bytes": 2545068,
+      "sha256": "d80bebc4045069b660ca8e7afe599d76d15ccc7d96410b3727c600ef01d24e54"
+    },
+    "docs/interactive-3d/implementation/implementation.css": {
+      "bytes": 4373,
+      "sha256": "edea503e12d9d231afd4df38a20d2ca2911ba33913b5dd82aecd4ebaab3dde0f"
+    },
+    "docs/interactive-3d/implementation/implementation.js": {
+      "bytes": 911,
+      "sha256": "b9f66614e1475cd0a21c18aa29ef3bf72914c0798703a9f3354db9c84fce0895"
+    },
+    "docs/interactive-3d/implementation/index.html": {
+      "bytes": 5853,
+      "sha256": "53ec1c44a9b5fabbd9e80f0b74449a0bfba7f9b35844d08e540a10dc233192c1"
+    },
+    "docs/interactive-3d/implementation/previews/anatomy-dark.png": {
+      "bytes": 117453,
+      "sha256": "4f62b38f49216c3c202ff8de7da1fb2ce8a0648cd6278064fc52326994733acc"
+    },
+    "docs/interactive-3d/implementation/previews/anatomy-light.png": {
+      "bytes": 115299,
+      "sha256": "6eebe86bffc5eb1647d45f77a66072363c184072889e92cd955cccdf8584c837"
+    },
+    "docs/interactive-3d/implementation/previews/focus-dark.png": {
+      "bytes": 56725,
+      "sha256": "078bd8b6afdcee41a1fa90e415e6cf9a373d9db55876e184a541d615a4069a5b"
+    },
+    "docs/interactive-3d/implementation/previews/focus-light.png": {
+      "bytes": 54271,
+      "sha256": "8b81ab753df352c9b78fa899da02779eca838dc19d4010d0979fe7502d3c9d3f"
+    },
+    "docs/interactive-3d/implementation/previews/menu-dark.png": {
+      "bytes": 53542,
+      "sha256": "22a321265b25849ccbbd6a8056db68442d9e54e7a061f59feda6b62055b03943"
+    },
+    "docs/interactive-3d/implementation/previews/menu-light.png": {
+      "bytes": 53321,
+      "sha256": "8850030fd5b61550ff230c284c85fe76156b6c21c2aa4c45d64ec25cfe0b95d2"
+    },
+    "docs/interactive-3d/implementation/previews/timer-dark.png": {
+      "bytes": 58551,
+      "sha256": "59300306cea8341c3c677d53f314dc1a124a663ab44fd8256559d70a13c4133c"
+    },
+    "docs/interactive-3d/implementation/previews/timer-light.png": {
+      "bytes": 57219,
+      "sha256": "0055eb335710be146ecd4a4cb12b7a00c75836bbd3f967e5ab8c207542a1f744"
+    },
+    "docs/interactive-3d/implementation-verification.json": {
+      "bytes": 4706,
+      "sha256": "6e3084055b2b89fff384fabd8dd562664d9d5acf265987b1ffd479efe2101902"
+    },
+    "docs/interactive-3d/model.js": {
+      "bytes": 510,
+      "sha256": "137d0d09927a0e9b4e6b8ccf19e9983ab0d2cea529493891cca8180c6dfe0bd2"
+    },
+    "docs/interactive-3d/offline-manifest.json": {
+      "bytes": 1321,
+      "sha256": "a0106ec47bb2c27de6ed73e5a45673b65dfe340c15e325538ca7b2f9140772b7"
+    },
+    "docs/interactive-3d/procedural-model.js": {
+      "bytes": 21810,
+      "sha256": "9c349388092916421e8e86e24b45613339359b03488082e10ec3f8b7503cbd1c"
+    },
+    "docs/interactive-3d/renderer.js": {
+      "bytes": 758,
+      "sha256": "544ddec8aca80d34855a0eb8b19e647b32305e0dcf1514640ea89ec81ee041d9"
+    },
+    "docs/interactive-3d/review/DESIGN_NOTES.md": {
+      "bytes": 7362,
+      "sha256": "2c101cffa571a8a3165b2caaed4690691612f77d0337b60f6bdde2cf83ded45e"
+    },
+    "docs/interactive-3d/review/gallery.css": {
+      "bytes": 33854,
+      "sha256": "1f89eb39d4e2067fcd168eb46c62d171ba7775be1c712a3f6343a40344d639ef"
+    },
+    "docs/interactive-3d/review/gallery.js": {
+      "bytes": 39683,
+      "sha256": "a0c984974e9aa85e67682a9e31589a9fa993c951deebe619024cc655104c7207"
+    },
+    "docs/interactive-3d/review/index.html": {
+      "bytes": 3277,
+      "sha256": "20662f2f4a6e9d8281ac61ccbb5cdf52f739e06ef2c1513978169d3f78dea102"
+    },
+    "docs/interactive-3d/review/offline.js": {
+      "bytes": 1280,
+      "sha256": "9c3f84206dff41cc08978e5c2ab07fa9c413bda21834e5d7f674023e2bc2b743"
+    },
+    "docs/interactive-3d/review/sw.js": {
+      "bytes": 4776,
+      "sha256": "dcf1a44890dc53001d229fb2e4202af0131cc35fee24aab22170bcb8663bd77f"
+    },
+    "docs/interactive-3d/scenario-regions.js": {
+      "bytes": 91,
+      "sha256": "84af4edbcfc3f46e9f5e6e306ed57716c02de0f3cdafea753cf77366d38815c9"
+    },
+    "docs/interactive-3d/scenarios.js": {
+      "bytes": 2092,
+      "sha256": "d8e6951102b9dab4e48ffcdbfeb691585894518566950986fd7d36988e4b24b7"
+    },
+    "docs/interactive-3d/verification.json": {
+      "bytes": 6685,
+      "sha256": "bb51e015a10d00b42db78fc782e619db41e1f52afbdefb01fc053f0f44e19a6f"
+    },
+    "docs/liquid-glass/AUDIT.md": {
+      "bytes": 3315,
+      "sha256": "e347b2f635a98dbdf97aeaa8fb75f5eba97481bc2cdf3ba7c971ace8ee7f9d92"
+    },
+    "docs/liquid-glass/BRIEF.md": {
+      "bytes": 24150,
+      "sha256": "936688bee764073d00023bdf7d29bd84bb3eca6c3c5fd774c1059e20b1f7cda0"
+    },
+    "docs/liquid-glass/DEPLOYMENT.md": {
+      "bytes": 4926,
+      "sha256": "c96a7052e0453ae53eb888e1598900aec8c1861afde17d0771db94ecae369c5c"
+    },
+    "docs/liquid-glass/IMPLEMENTATION.md": {
+      "bytes": 5430,
+      "sha256": "e6b0dea4807a49ec2f5a3ea508f8175f34ca68ce8f0dad5b4ac2b3fbd0596f84"
+    },
+    "docs/liquid-glass/REVIEW.md": {
+      "bytes": 5378,
+      "sha256": "f6eec57e6e3fa007535a1cb27002ac71e5d6d0619861cc5b4f55b28bbb70c307"
+    },
+    "docs/liquid-glass/aero.html": {
+      "bytes": 6788,
+      "sha256": "5e6746b906189741e4390a143c22bf05ac07b11d1be677167b9584819e439160"
+    },
+    "docs/liquid-glass/concepts.css": {
+      "bytes": 28657,
+      "sha256": "7444256e6d8b980ce50862dbfd9ca86ab877eadf77a4fb798817e0d87bbbdb26"
+    },
+    "docs/liquid-glass/fonts/BarlowCondensed-LICENSE.txt": {
+      "bytes": 4377,
+      "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+    },
+    "docs/liquid-glass/fonts/BarlowCondensed.woff": {
+      "bytes": 35756,
+      "sha256": "e9b92ba02eda3dfec97b079958dfc9300bc8a5790cb3ff98d61c0bbb800d63e6"
+    },
+    "docs/liquid-glass/fonts/Geist-LICENSE.txt": {
+      "bytes": 4387,
+      "sha256": "1781d2806a07d91c4edf4740b88449fab7d0eadad53f7c351b94cd4d4eb8c00f"
+    },
+    "docs/liquid-glass/fonts/Geist.woff": {
+      "bytes": 42592,
+      "sha256": "4228c3ba5bfe25a81ba02c65c66b040e6c9ee6bb1391d21eb62a19cde3dc3ace"
+    },
+    "docs/liquid-glass/fonts/Newsreader-LICENSE.txt": {
+      "bytes": 4394,
+      "sha256": "fdfad38143ec470553cae82a1e45320bdd1b9ec70415d37bd0171051d8a4ded8"
+    },
+    "docs/liquid-glass/fonts/Newsreader.woff": {
+      "bytes": 185460,
+      "sha256": "3d648a52c8f83bf88a30f34691e15569713f7f16c72fdb4640a5d409c2cee3e4"
+    },
+    "docs/liquid-glass/gallery.css": {
+      "bytes": 5756,
+      "sha256": "eeccee1ee68e4d34a0e8567934e09b3cc6d9ed15cec73a3e0aca9e83b220ade0"
+    },
+    "docs/liquid-glass/gallery.js": {
+      "bytes": 4469,
+      "sha256": "08ff8fd0806282bc978338f88ee033877361aa249b258ecec5a5a5a41be7510a"
+    },
+    "docs/liquid-glass/guide.html": {
+      "bytes": 6743,
+      "sha256": "131d1e8b4a7e04a9470fcb18811b0b0f11295c02b4bb441e6df70713586017bd"
+    },
+    "docs/liquid-glass/index.html": {
+      "bytes": 2335,
+      "sha256": "f51b02f6e025c65bb1aaa90b170462fc43ba4edfdfad7d045d8373b25603462a"
+    },
+    "docs/liquid-glass/preview.js": {
+      "bytes": 13399,
+      "sha256": "d0720298b9925b2c0d4edf468d792dab56d2cb3d8ec49d9e715d83e08c0d953e"
+    },
+    "docs/liquid-glass/released-components.css": {
+      "bytes": 103097,
+      "sha256": "87fcb85f788d5fee57ff1f5f39b8b21243f708f0096baf4035c71ccb9d531800"
+    },
+    "docs/liquid-glass/views.json": {
+      "bytes": 171721,
+      "sha256": "45793bbec80186838493d63ee5244131e15767100f36f1fe964e286a4a76a49a"
+    },
+    "docs/mobile-polish/ATLAS_IMPLEMENTATION.md": {
+      "bytes": 5202,
+      "sha256": "7b0ea16c87c5b492fbf53c5f317aadb6e754176bea96f9daa6c52ce128dfa1df"
+    },
+    "docs/mobile-polish/AUDIT.md": {
+      "bytes": 5298,
+      "sha256": "7db65915cab297c7e8bb0de95983c34963cd9fd166aa82571e9213baac4b4bac"
+    },
+    "docs/mobile-polish/BRIEF.md": {
+      "bytes": 49067,
+      "sha256": "717e1e237cbdc6f0c0db3dee9e52daebc2f1bbbacf7446b0aeb40d23f8ccd3e2"
+    },
+    "docs/mobile-polish/CHART_AUDIT.md": {
+      "bytes": 5075,
+      "sha256": "cfd8c2f48452b70109dd4467bd80cab78091ec4b47ae40a37fb3f9620379a61d"
+    },
+    "docs/mobile-polish/IDENTITY_IMPLEMENTATION.md": {
+      "bytes": 1552,
+      "sha256": "3d1a102ca4e622a964ecb069c75d4170441625e61bed4574d87146bd6a61a1a8"
+    },
+    "docs/mobile-polish/PWA_AUDIT.md": {
+      "bytes": 6519,
+      "sha256": "42dab4479955884bfb5fa61ecc7c825f95f8111c72f5279c03eb3b9aa92a8ab4"
+    },
+    "docs/mobile-polish/SETTINGS_IMPLEMENTATION.md": {
+      "bytes": 3430,
+      "sha256": "d866e379fa6661a3a06281f1a2d07f0165c841b22fcbb3683897ccd668ce6075"
+    },
+    "docs/mobile-polish/STATUS.md": {
+      "bytes": 3972,
+      "sha256": "425737ef2689a0244eccc4276afc0fb667bea659c851f6d844c96b9a580347dd"
+    },
+    "docs/mobile-polish/WEEKLY_IMPLEMENTATION.md": {
+      "bytes": 4049,
+      "sha256": "7914f5f3579d74d2ab168ca262325eeff6363cd60a2203e67168cbdc7d1f741f"
+    },
+    "docs/mobile-polish/WORKOUT_AUDIT.md": {
+      "bytes": 3083,
+      "sha256": "bbb69ea99b6e4d8b6bccfb062bad0b8aa1ce2b6f69eb42e46588833e89ebdcaa"
+    },
+    "docs/mobile-polish/approval.json": {
+      "bytes": 579,
+      "sha256": "8e09f1cffc3cc46a5984ca54b56297362b28280ad4ef40ae548cc598d3335787"
+    },
+    "docs/mobile-polish/implementation/captures.json": {
+      "bytes": 1262,
+      "sha256": "76d7609870f8b35646472076e376d8aa5b0d023100fb64d47729766daff82cd0"
+    },
+    "docs/mobile-polish/implementation/implementation.css": {
+      "bytes": 4220,
+      "sha256": "6e7b846b322ef6cbfecaf4dc834dc926e750505313a68f8d780e45db836ccea2"
+    },
+    "docs/mobile-polish/implementation/implementation.js": {
+      "bytes": 895,
+      "sha256": "17107dee459c9c3a2bf298b9e2ce4fa52099f920df48fa3c407cc406588f3722"
+    },
+    "docs/mobile-polish/implementation/index.html": {
+      "bytes": 5841,
+      "sha256": "987358dd3f540df7ab46fd2991109e91cfc40a9555d4e17ffa0e6c3b8900bb88"
+    },
+    "docs/mobile-polish/implementation/previews/anatomy-dark.png": {
+      "bytes": 79125,
+      "sha256": "b6f74fae9af31a0a7c25f9e9a3c061fd3e1aeb7441efb476914b589673e360ae"
+    },
+    "docs/mobile-polish/implementation/previews/anatomy-light.png": {
+      "bytes": 74061,
+      "sha256": "a2bca006c571cdd5740e3d60724f9a746871b5bd8716f4dbe0ed2b03459daeb3"
+    },
+    "docs/mobile-polish/implementation/previews/identity-dark.png": {
+      "bytes": 82848,
+      "sha256": "5851ae7d73066926ae260cb785993551a057fbf50bd66c159ff04a23821d8924"
+    },
+    "docs/mobile-polish/implementation/previews/identity-light.png": {
+      "bytes": 78014,
+      "sha256": "c8dcbc3e168d05964a1ad815edabba6d5c5b92ab691963c07458a7b87a0c354c"
+    },
+    "docs/mobile-polish/implementation/previews/settings-dark.png": {
+      "bytes": 75448,
+      "sha256": "9d6dc1f5bfd6786cba0893c4426842231a8d5ae75e36811cbdbe599d311c0a98"
+    },
+    "docs/mobile-polish/implementation/previews/settings-light.png": {
+      "bytes": 73107,
+      "sha256": "d318d9ece4599c0553083f54c99cccd8622017fd64846118ddd56ca057067e9d"
+    },
+    "docs/mobile-polish/implementation/previews/weekly-dark.png": {
+      "bytes": 63431,
+      "sha256": "d65bb3fd1d7ec4e25e8cd2ca5bd90855d7894bead702303ebe760e54d94831bd"
+    },
+    "docs/mobile-polish/implementation/previews/weekly-light.png": {
+      "bytes": 62186,
+      "sha256": "e9ad1b413d2af2a759d9778d3dd29f021cd81f09d4525e891ea4a756401ee61d"
+    },
+    "docs/mobile-polish/muscle-map/ANATOMY.md": {
+      "bytes": 9948,
+      "sha256": "d90f2487f9ef9604748b8af1709ad7b40e7a020d42629a8d69161916b7402b59"
+    },
+    "docs/mobile-polish/muscle-map/anatomy-review.css": {
+      "bytes": 12755,
+      "sha256": "c7f8d6eb0f86b9ba877d2658994f8b25a0b51ea536bdf7fdec7bdc65cc9448d9"
+    },
+    "docs/mobile-polish/muscle-map/anatomy-review.js": {
+      "bytes": 16054,
+      "sha256": "fa3972ff1310ff7c1008ad70b3de308ef8a10123771d60ca54d3c3fc83f06a5c"
+    },
+    "docs/mobile-polish/muscle-map/index.html": {
+      "bytes": 4266,
+      "sha256": "63fffff7bcb7af6889fd1ce9d85ac5034f6c423285395262a5a52a89bc179e7e"
+    },
+    "docs/mobile-polish/muscle-map/review.js": {
+      "bytes": 6328,
+      "sha256": "926e3825e8d02916a0d2c59237ce17e8d171bde6ec25ef855aa56faa4ed6b37e"
+    },
+    "docs/mobile-polish/release.json": {
+      "bytes": 1962,
+      "sha256": "6c570ddc607cac96e313ae40d1487746f245be89ac4b5db5f8cc3a6d22d6ae92"
+    },
+    "docs/mobile-polish/review/DESIGN_NOTES.md": {
+      "bytes": 6427,
+      "sha256": "05fb7e2bcd38a05675ff764029761e0e3bf78baec453fc0efb97ba3b3b08d33e"
+    },
+    "docs/mobile-polish/review/gallery.js": {
+      "bytes": 5868,
+      "sha256": "bdd79791772cf56bcca62f63308c2866e1828ac2b999c260c100ac836ca368af"
+    },
+    "docs/mobile-polish/review/index.html": {
+      "bytes": 3091,
+      "sha256": "9efd1db7d4a01d6613b8ea799a80c04345bcd625adbe74a78de365c6890f7fdf"
+    },
+    "docs/mobile-polish/review/logos/a-dark.svg": {
+      "bytes": 455,
+      "sha256": "a4bd6f5eefc5113d657f7ac3e9e46e1af0ca75632822be855a938a7590fe3091"
+    },
+    "docs/mobile-polish/review/logos/a-light.svg": {
+      "bytes": 455,
+      "sha256": "3c0645ad49948f8d631f5a44df5b7ab81e893666552ca1d3b56029c8e881c01c"
+    },
+    "docs/mobile-polish/review/logos/b-dark.svg": {
+      "bytes": 282,
+      "sha256": "4eb47dd6ca8ff2ac9d522d1210a48c612c43fd9e72ec10380021a9b53b665851"
+    },
+    "docs/mobile-polish/review/logos/b-light.svg": {
+      "bytes": 282,
+      "sha256": "3bcf8bfb8ce98ae3cc50ead0ab1ca8b8c4558a1937233a3ce757e5e3f78eff0e"
+    },
+    "docs/mobile-polish/review/logos/c-dark.svg": {
+      "bytes": 319,
+      "sha256": "0bb0dd8b714c53ec78568d5e935187b96d7149aa980300263ec6733864993a3a"
+    },
+    "docs/mobile-polish/review/logos/c-light.svg": {
+      "bytes": 319,
+      "sha256": "50d57b87e1cd9a1940269bd2a3d06fa5b7339e4c676cab7f2871a7b1687410a5"
+    },
+    "docs/mobile-polish/review/logos/d-dark.svg": {
+      "bytes": 538,
+      "sha256": "1f9456a7540bacc44bf6908fefcf030de1a7564eaf1c881afc799976732c438e"
+    },
+    "docs/mobile-polish/review/logos/d-light.svg": {
+      "bytes": 538,
+      "sha256": "d1cf2aad1955e1a6ce9b7ac0ec4695cc7d265f8fdbba479def3c54253f6f1d68"
+    },
+    "docs/mobile-polish/review/logos/e-dark.svg": {
+      "bytes": 311,
+      "sha256": "834b8a643071f6711c51e63a9c4d37a98f3450d984be5fff6370357e47b97522"
+    },
+    "docs/mobile-polish/review/logos/e-light.svg": {
+      "bytes": 311,
+      "sha256": "64bfc8e98e841752c31d05b0d0f21d853e2ac4cf68a619e0c000a1fe484fac5b"
+    },
+    "docs/mobile-polish/review/logos.js": {
+      "bytes": 5382,
+      "sha256": "c1b0b9311912606a862cc343533e2da60cff2768f958781ffea701f38b07e946"
+    },
+    "docs/mobile-polish/review/review.css": {
+      "bytes": 29604,
+      "sha256": "8fbcf2b65aabf880ff1592cbdf184569fd4d80e8cc36a253990b64f178f2ff1e"
+    },
+    "docs/mobile-polish/review/screen.html": {
+      "bytes": 588,
+      "sha256": "443a50f30aef5cb347dfff69e92729838ddeb68977ec0945bf35543302f74be0"
+    },
+    "docs/mobile-polish/review/screen.js": {
+      "bytes": 6914,
+      "sha256": "e029df8574c6686ba42a4bb16f9acb0d74b8978f004e48b12206ec0fe04d4f75"
+    },
+    "docs/mobile-polish/review/settings-fixture.json": {
+      "bytes": 31870,
+      "sha256": "a6a4bef6fa99d0ab87729a2a14990750f633788dbe86c4a68e5647a936f3a71e"
+    },
+    "docs/mobile-polish/review/settings-inventory.json": {
+      "bytes": 15505,
+      "sha256": "43ec60cbeed6d6756a694a53a57502c11e83ed858d05f5246a9e8834834db6f3"
+    },
+    "docs/mobile-polish/review/studies.js": {
+      "bytes": 14188,
+      "sha256": "779f1f74c58b30ce1ee4193ec703da7525714b87563f96562bb6c55d31f49311"
+    },
+    "docs/mobile-polish/technical-verification.json": {
+      "bytes": 2502,
+      "sha256": "a0ea5920334130b5ec69bb1caab09bfd45be9a88c00e9a95381793473747ee6a"
+    },
+    "docs/mobile-polish/verification.json": {
+      "bytes": 2963,
+      "sha256": "56a1e736834c16720f78811626c09ea87d06753215244cb6f90fe80247b6dd11"
+    },
+    "docs/mobile-refinement/BRIEF.md": {
+      "bytes": 41221,
+      "sha256": "4c3d2c1a428cfdf0305ed9824bd8740381efa77a4b20597ef70236a754685796"
+    },
+    "docs/mobile-refinement/PR.md": {
+      "bytes": 1850,
+      "sha256": "d73f68b3e8a1c75405ac88449c734c7c35b3025c369cc60874d92eaf3f758a95"
+    },
+    "docs/mobile-refinement/RELEASE.md": {
+      "bytes": 3282,
+      "sha256": "bc5dcde3a2c65a4ce0c32820772076cedf26bd179020480caf41b64e18d29b73"
+    },
+    "docs/mobile-refinement/REVIEW.md": {
+      "bytes": 14297,
+      "sha256": "1926124f7920a1cbe78d93fd682c54938c5817328df9e80d20be40337b2eeb0b"
+    },
+    "docs/mobile-refinement/STATUS.md": {
+      "bytes": 2734,
+      "sha256": "b468a2ae4482106a22a037fd160e88ebfeecebd74f76aa81b61c529ef16979b5"
+    },
+    "docs/refinement/BRIEF.md": {
+      "bytes": 17690,
+      "sha256": "eefe937b8903c9e99e356a6710619dd6d95f8ea107b2fb2ea21ca61113ad79e2"
+    },
+    "docs/refinement/PREVIEW.md": {
+      "bytes": 1470,
+      "sha256": "a249ed9dbc91e4d3b2db3646df3d96770a061af00788eb6cc2142a5db2d42875"
+    },
+    "docs/refinement/RELEASE.md": {
+      "bytes": 2464,
+      "sha256": "e1c0bcd73334e83a89516201c60d88303c6e16200c52314f2fc4bf7da145bfa8"
+    },
+    "docs/refinement/REVIEW.md": {
+      "bytes": 11727,
+      "sha256": "967917aac330a02e4b20339db12d5b68b4d9c279262d053be63255d133c19ed7"
+    },
+    "docs/refinement/STATUS.md": {
+      "bytes": 2200,
+      "sha256": "827c98d5d7c0da798a17bdccf001cffc96c1ca2ff4c327e6808fdab569e15161"
+    },
+    "docs/refinement/baseline/browser-results.json": {
+      "bytes": 1681,
+      "sha256": "17754b6018a25a418d97fff7c3cddcfd394edafe5a86ac07214c6d21830c4a5f"
+    },
+    "docs/refinement/baseline/mobile.png": {
+      "bytes": 55200,
+      "sha256": "430b6aca588e51b63558ae4f53b1e5f8e2bcf510e2b2453139e604c0a74210bb"
+    },
+    "docs/refinement/baseline/tracking.png": {
+      "bytes": 116804,
+      "sha256": "26d0c1b59a24450a664c83bd6c3a2593b8a7fe1ff3f83477d4ed89b54f140da7"
+    },
+    "docs/refinement/baseline/unit-results.txt": {
+      "bytes": 7929,
+      "sha256": "99685b610826b25b19816cfa8089af1467d73eaa5310fd5088ecd4767ab51e5b"
+    },
+    "docs/refinement/baseline/update-results.json": {
+      "bytes": 715,
+      "sha256": "c2297e16b502c5722ca498c86c0f6fd266e43f59c818b60ff169626cb3731ede"
+    },
+    "docs/refinement/baseline/upgrade-results.json": {
+      "bytes": 1935,
+      "sha256": "21c21f337e69428f3c5d7acfd59a5310a98e7bd305e9ae635cd35b17078abe42"
+    },
+    "docs/smart-progression/AUDIO.md": {
+      "bytes": 8888,
+      "sha256": "86e2dd79f1f266a9958bd238848279953e6fb296c35f2bc338fc9b3d360e325b"
+    },
+    "docs/smart-progression/AUDIT.md": {
+      "bytes": 6584,
+      "sha256": "3b8f5964ebce81a2f7a350a791b27f841fca9031e3df968d2e1645beebc2c211"
+    },
+    "docs/smart-progression/BRIEF.md": {
+      "bytes": 46498,
+      "sha256": "f97e5f75cac685644a4f306cc4b475d94f8198b22793119a3018785ca7316def"
+    },
+    "docs/smart-progression/DAILY.md": {
+      "bytes": 8957,
+      "sha256": "c8242cf7d38482d1c166ccc2d8de1ffb6f0dc147adda008a9261a3e5be56d8da"
+    },
+    "docs/smart-progression/DAILY_UI.md": {
+      "bytes": 2866,
+      "sha256": "86f5a7839e58936defad1ed7d99ca5435997c0c5bb897fcc4077e74962455356"
+    },
+    "docs/smart-progression/DATA_SAFETY.md": {
+      "bytes": 7137,
+      "sha256": "ed7a4369415ecfed317c4c3ea192905f82c5e073c84f2f40d4cf4e8cac276b8c"
+    },
+    "docs/smart-progression/DESIGN_NOTES.md": {
+      "bytes": 7118,
+      "sha256": "b7afb33ee90268aaa80f575b43973b7ae5ec72321f541219e1b5a5ee3f826806"
+    },
+    "docs/smart-progression/FOCUS_APPLIED.md": {
+      "bytes": 4063,
+      "sha256": "7295b63d633c49d3b59835b82ecb789df946d5b469b410e5afa3d962eddd40e5"
+    },
+    "docs/smart-progression/HEADER_BLUR.md": {
+      "bytes": 5824,
+      "sha256": "6178bd33fe1087dc7b172013e83d1f6758d2c8ed88e205a4128db34e987a0544"
+    },
+    "docs/smart-progression/ICONS.md": {
+      "bytes": 8996,
+      "sha256": "0653ab4d060113e59ef2dc473cc31815e5e675ad4a9ed3fcb4b94f02389a6029"
+    },
+    "docs/smart-progression/IMPLEMENTED.md": {
+      "bytes": 5783,
+      "sha256": "7998fa71591a98d9e126bdb4529c904e47a851d04eecfd486b9cda95d7bfb4a2"
+    },
+    "docs/smart-progression/STATUS.md": {
+      "bytes": 5221,
+      "sha256": "764dcb00dcb333562917835e1ac81e4b4d98b069959ca2bbaa606f5a594fb6b7"
+    },
+    "docs/smart-progression/VARIATION.md": {
+      "bytes": 15216,
+      "sha256": "1d75e4fbec7493b5d16fa8f0556c945c12e7bd80218034fa1b65489064000537"
+    },
+    "docs/smart-progression/review/buttons.css": {
+      "bytes": 4524,
+      "sha256": "60a10a8e561af0f74090888ae6fea90070fbdb19b1b9d55f0362622ce6e6410a"
+    },
+    "docs/smart-progression/review/buttons.js": {
+      "bytes": 5292,
+      "sha256": "b6d8bb47561a21e595ae28c99667c3ffcae8421d9817674f5069e54f08bc21b9"
+    },
+    "docs/smart-progression/review/daily.css": {
+      "bytes": 10072,
+      "sha256": "0feb0296849109be8bb322e2c3fa7201fc8a222c0a9056a85952cef9f52d637c"
+    },
+    "docs/smart-progression/review/daily.js": {
+      "bytes": 16929,
+      "sha256": "99425649159dfee6b8425b08b1208088ca0be8f363fb6e4f145bfbac8623b7e5"
+    },
+    "docs/smart-progression/review/focus.css": {
+      "bytes": 7459,
+      "sha256": "2f00f280cee399cbc498a8a2d2999d2e7efa7944db072ac5c85ba43d9087ff69"
+    },
+    "docs/smart-progression/review/focus.js": {
+      "bytes": 9090,
+      "sha256": "39467673c3e06292d02b0853bc0684eaf3c2a2ac252e9fe70369b6a6b9d09002"
+    },
+    "docs/smart-progression/review/index.html": {
+      "bytes": 4864,
+      "sha256": "70af8b1085e5edc959f3cfdc48434ccd96465b578df2625458dfec421884d2cd"
+    },
+    "docs/smart-progression/review/previews/approved-icons.png": {
+      "bytes": 64711,
+      "sha256": "2c1813d975d3a586d4f597d005ee4cbc0feba993e57fcda409443169a46ef77d"
+    },
+    "docs/smart-progression/review/previews/buttons-a-dark.png": {
+      "bytes": 38962,
+      "sha256": "4d5ac828f0f0563f520eb229f3bc8998884ad7ad183dc36477527515c94255bf"
+    },
+    "docs/smart-progression/review/previews/buttons-a-light.png": {
+      "bytes": 38512,
+      "sha256": "6b27e1be25a157af2ec9c8b2504db2bf88d0219294a0d6f399294035e49d443f"
+    },
+    "docs/smart-progression/review/previews/buttons-b-dark.png": {
+      "bytes": 40555,
+      "sha256": "6a0c7675285734c11989efa4c8210d94f0be1bf6f05b4411d8693da73c749194"
+    },
+    "docs/smart-progression/review/previews/buttons-b-light.png": {
+      "bytes": 40481,
+      "sha256": "9b2a5481c26d2d709f627b26c63b3383d255df6c8bf48de5b46f84447f3e9705"
+    },
+    "docs/smart-progression/review/previews/buttons-c-dark.png": {
+      "bytes": 64093,
+      "sha256": "e1fc44a51b293bcdba8fb71c8f2a54e5f21f8b45b80799dcf5536338e6886246"
+    },
+    "docs/smart-progression/review/previews/buttons-c-light.png": {
+      "bytes": 56070,
+      "sha256": "fa86267a7a029a4aef62f0ba7f5ad5a7cad6e765a065394617bad29dae34ce9c"
+    },
+    "docs/smart-progression/review/previews/buttons-dark-overview.png": {
+      "bytes": 194788,
+      "sha256": "bc825c69c4003150c1f0876cad53c749f9c97bc7d05aaa227d39563f1ca4d5ce"
+    },
+    "docs/smart-progression/review/previews/buttons-light-overview.png": {
+      "bytes": 185444,
+      "sha256": "355f5b8e228bae0c2f33aafbe0eac486c30563a844b8cc173f74e5b813bc862c"
+    },
+    "docs/smart-progression/review/previews/daily-a-dark.png": {
+      "bytes": 33727,
+      "sha256": "abd57e55353ebea9a62ed2709b4ffe465897cf6322a42f51d4e5536804cf799e"
+    },
+    "docs/smart-progression/review/previews/daily-a-light.png": {
+      "bytes": 33370,
+      "sha256": "f9a8ac2728f9512d0c92dfb5c42dcac31db0fdb05b04bd9a5f4813fee0429456"
+    },
+    "docs/smart-progression/review/previews/daily-b-dark.png": {
+      "bytes": 34821,
+      "sha256": "e511ec85ec770a2d86afa82c43e60b04527a3e59c4e922e49baeec07e2ac17ea"
+    },
+    "docs/smart-progression/review/previews/daily-b-light.png": {
+      "bytes": 34480,
+      "sha256": "5f536449725a31f5aaa19e78d3e05acf303276fac96bb65eb19803860bbf53ca"
+    },
+    "docs/smart-progression/review/previews/daily-c-dark.png": {
+      "bytes": 32367,
+      "sha256": "4441f21b60623256f6df1becee64ad7bfc9774e530548ff6acc48d977d1832a7"
+    },
+    "docs/smart-progression/review/previews/daily-c-light.png": {
+      "bytes": 32274,
+      "sha256": "25c3bad887beb7079fca97d08bee1e1755d1ca3e24b1b936bd04c715f75c2859"
+    },
+    "docs/smart-progression/review/previews/daily-dark-overview.png": {
+      "bytes": 166168,
+      "sha256": "becfb71e54d623796f757b91e06db4dd39be721354cd7c51a17aa2cf9f56db69"
+    },
+    "docs/smart-progression/review/previews/daily-light-overview.png": {
+      "bytes": 166163,
+      "sha256": "c58d22545cca2ebe48e09481ccc077516369cd15d170317e8b1b6d684b22593c"
+    },
+    "docs/smart-progression/review/previews/focus-a-dark.png": {
+      "bytes": 28938,
+      "sha256": "0c2114d7f6acf6f17dd5adc70ab36dc141fbb16ad7ae3645cea60bb3e9b0c2ed"
+    },
+    "docs/smart-progression/review/previews/focus-a-light.png": {
+      "bytes": 28736,
+      "sha256": "4492cdb3466f626cded6c81d32285760daf85f5a365104641c7a3a9d601aac29"
+    },
+    "docs/smart-progression/review/previews/focus-b-dark.png": {
+      "bytes": 30788,
+      "sha256": "b519c28500838af857fae7ec20177a4c6dc0e7e6ce25714d72fbede2a7b3eed6"
+    },
+    "docs/smart-progression/review/previews/focus-b-light.png": {
+      "bytes": 30519,
+      "sha256": "e32ec94c8c50ccbf76b77ebaa5e642883b64f840cef288fb5f44df430c288d16"
+    },
+    "docs/smart-progression/review/previews/focus-c-dark.png": {
+      "bytes": 25530,
+      "sha256": "e9ed13a1c8ede2d8c857c09f99c8d47e3667b9ba244508f8f531e646b3a942be"
+    },
+    "docs/smart-progression/review/previews/focus-c-light.png": {
+      "bytes": 25389,
+      "sha256": "c1bfd1b323086af83b67937802ae30458bf9d34a3deb88a68fd7393cd1fbdd72"
+    },
+    "docs/smart-progression/review/previews/focus-dark-overview.png": {
+      "bytes": 156591,
+      "sha256": "866d136d248487db9ee6c732a93b9af56e0376acf5d9a9681eafe38699d8af10"
+    },
+    "docs/smart-progression/review/previews/focus-light-overview.png": {
+      "bytes": 155932,
+      "sha256": "bfcf8e69f147579b3ba30ef362a5bb11f517642191bfd593516421e577036cb9"
+    },
+    "docs/smart-progression/review/previews/progression-a-dark.png": {
+      "bytes": 41360,
+      "sha256": "e739ad88072ee1d9b7d4d3976b41468ec81ab07934bc2e496ef29d681cf51683"
+    },
+    "docs/smart-progression/review/previews/progression-a-light.png": {
+      "bytes": 40885,
+      "sha256": "f6b40a2f0921789adfc973c0d0b66aee4004475fc6bd79998bde375dfbfc29a0"
+    },
+    "docs/smart-progression/review/previews/progression-b-dark.png": {
+      "bytes": 43349,
+      "sha256": "b0901265744829bbbec156f0cfb9e78a0e75bcd35a3702a0409aed780882aa91"
+    },
+    "docs/smart-progression/review/previews/progression-b-light.png": {
+      "bytes": 42769,
+      "sha256": "dacf2b12a485fdd4fb213abf510ac584fb4bcdd964f5c56f614250ff53fe6e46"
+    },
+    "docs/smart-progression/review/previews/progression-c-dark.png": {
+      "bytes": 42777,
+      "sha256": "363a22447c4a2011bb5e36929e5b70b634cf5c1ac8b77c540719afaa6ecd4ab6"
+    },
+    "docs/smart-progression/review/previews/progression-c-light.png": {
+      "bytes": 42305,
+      "sha256": "56b450958987caf5ce8a89b613830e520c52f38e13e46e41e9611c15c7e33b08"
+    },
+    "docs/smart-progression/review/previews/progression-dark-overview.png": {
+      "bytes": 188324,
+      "sha256": "7610afc164dd1f0ff29b6b7547ca0b222181103448bf3d35a5c847282c12a433"
+    },
+    "docs/smart-progression/review/previews/progression-light-overview.png": {
+      "bytes": 187684,
+      "sha256": "c3f9010aafe44a7a24f9f39673977987d58a582cbbd9774a74940c88dccf4df9"
+    },
+    "docs/smart-progression/review/progression.css": {
+      "bytes": 11023,
+      "sha256": "30daba5ff1b233d01189a5051c458eed1c225bcf2bf8a224c21cf97cf052a7b7"
+    },
+    "docs/smart-progression/review/progression.js": {
+      "bytes": 16962,
+      "sha256": "44aaa0d805fa89e3474478ea12d38d57b957ffccefad44091a55c70a8bfb713b"
+    },
+    "docs/smart-progression/review/review.css": {
+      "bytes": 12636,
+      "sha256": "b707b06e678110e8a971fab3e94b4de2a32fd56bb949670e97ec573d274efbe1"
+    },
+    "docs/smart-progression/review/review.js": {
+      "bytes": 11327,
+      "sha256": "de12540b0fb42d49cbdf990c882788f361146c24dfc9b63b43f7410ae8feca93"
+    },
+    "docs/smart-progression/review/runtime/active-workout.js": {
+      "bytes": 1889,
+      "sha256": "fe4a3b8b4d8c26940c3e785ae9335daefd7227d0aff839328e77fb06901d6a65"
+    },
+    "docs/smart-progression/review/runtime/advanced-data.js": {
+      "bytes": 9329,
+      "sha256": "1b32c76eec060b8ea539c1d327fdb6b4f40923613c660041431508550064557e"
+    },
+    "docs/smart-progression/review/runtime/calendar.js": {
+      "bytes": 1173,
+      "sha256": "204ea604e44c957c86c577258fc168d02946ec2c7e87de9dcfc56fd5e17959eb"
+    },
+    "docs/smart-progression/review/runtime/daily-workout.js": {
+      "bytes": 12879,
+      "sha256": "1c72099d3e4506a744a370c20c44a1daa5d3cc98236831bc5e82c892fffa76fe"
+    },
+    "docs/smart-progression/review/runtime/dm-sans.woff": {
+      "bytes": 90512,
+      "sha256": "13885c5bc6d37c46b31d996f2566b1cff06fca0a1e0f7c3698a58c4062d95951"
+    },
+    "docs/smart-progression/review/runtime/exercise-catalog-weekly.js": {
+      "bytes": 17034,
+      "sha256": "89ed050a29837f1a6918c962d2ac12d111d71697d78eeb88be1fa3bb803af0f3"
+    },
+    "docs/smart-progression/review/runtime/exercise-catalog.js": {
+      "bytes": 44801,
+      "sha256": "7da8613bad8cc2f62e71fb56359efcd21bbc56205d73198ed28314b4330718af"
+    },
+    "docs/smart-progression/review/runtime/exercise-definition.js": {
+      "bytes": 1159,
+      "sha256": "a9e5757b1e22ee4e5070daffc46fb3ee8cc6f2a27a346e242fa31329d318cf68"
+    },
+    "docs/smart-progression/review/runtime/exercise-equipment.js": {
+      "bytes": 792,
+      "sha256": "31eb88387367b995fbaf70ea6c7da7488505986ffdf5a7577de14a3f82cc091a"
+    },
+    "docs/smart-progression/review/runtime/exercise-variation-graph.js": {
+      "bytes": 8188,
+      "sha256": "62a07a7e818bd476dcb1cec52c26583c2f85fc014e67f1a6f3b2405212011c76"
+    },
+    "docs/smart-progression/review/runtime/exercises.js": {
+      "bytes": 10953,
+      "sha256": "ae19b4c9625507eb40393b8b5f00271268879358af82122e577ec2a1938c33f9"
+    },
+    "docs/smart-progression/review/runtime/extensions.js": {
+      "bytes": 7840,
+      "sha256": "92fc9b92c7758edab7e33ccd01a05eac89156614dda79ecb6d083ea952adcdc1"
+    },
+    "docs/smart-progression/review/runtime/manrope.woff": {
+      "bytes": 34868,
+      "sha256": "424ba29f223f26294adc454d8e30908d288fd8815e54cc0eae45e887e42c720b"
+    },
+    "docs/smart-progression/review/runtime/model.js": {
+      "bytes": 6923,
+      "sha256": "36cb5889607256358c2ad9534a0e93d61a1027554cba8136fcf0c3a80f6ccd8e"
+    },
+    "docs/smart-progression/review/runtime/muscle-contributions.js": {
+      "bytes": 6040,
+      "sha256": "e69bc345d31ee67ab562fe3fa610089234e6df28d4d015151371ac10311c15ef"
+    },
+    "docs/smart-progression/review/runtime/recurrence.js": {
+      "bytes": 10354,
+      "sha256": "c3c50241c2ba9218ed842bf2af2f77c2834cadd1ca7373854c763bc5be088af5"
+    },
+    "docs/smart-progression/review/runtime/smart-preferences.js": {
+      "bytes": 4315,
+      "sha256": "e4cb0b63bc1b34cf76e2685e604a0ae431ee5c75d42bf2a180a6f150cc918e37"
+    },
+    "docs/smart-progression/review/runtime/theme.css": {
+      "bytes": 3490,
+      "sha256": "23ee3eeb59c366450464c2c58447a3d153461d86745db3010df873327cccc343"
+    },
+    "docs/smart-progression/review/runtime/variation-progression.js": {
+      "bytes": 17518,
+      "sha256": "e94458511b33c119892e86cc613bfb802e0a362c3b13272a22ced0cf36b700d9"
+    },
+    "docs/smart-progression/review/runtime/workout-plan-identity.js": {
+      "bytes": 920,
+      "sha256": "335d09759507717faaba445ac7c394baa26061421876578fd26214784fc4eb75"
+    },
+    "docs/smart-progression/review/runtime-manifest.json": {
+      "bytes": 3707,
+      "sha256": "3365f25ee0e1e247f90f966c3db3d5f744d8bc2a73539e452d5da988c0433077"
+    },
+    "docs/smart-progression/selected-ui.pdf": {
+      "bytes": 330365,
+      "sha256": "5c7475b27f89ddce380816f54a11c71c4590f75e40d9062e22e2601abe6ce273"
+    },
+    "docs/training-refinement/AUDIT.md": {
+      "bytes": 4464,
+      "sha256": "5000f2d0e84512d8ad35d0f3fb51164dca659815f786e4b5ae8f70356f6245e5"
+    },
+    "docs/training-refinement/BRIEF.md": {
+      "bytes": 30075,
+      "sha256": "e8d26abf38f64dd72472781d147e7cc5703d784af7e66971254cc35eeae8e99c"
+    },
+    "docs/training-refinement/COMPARISON.md": {
+      "bytes": 4893,
+      "sha256": "0d7473fc568b18608ed71820e51120dbd506d8c64cefcd2bccc33591558e071f"
+    },
+    "docs/training-refinement/DEPLOYMENT.md": {
+      "bytes": 1607,
+      "sha256": "704dac5eaa368e694893f43339b1ec269dcd9795e8f8ffad51c63ce83529acc0"
+    },
+    "docs/training-refinement/IMPLEMENTATION.md": {
+      "bytes": 5056,
+      "sha256": "d2e10311802627499faaca2c349b2a6e42dbb250a2b7ae3b6864bd1eba12053d"
+    },
+    "docs/training-refinement/QA.md": {
+      "bytes": 2824,
+      "sha256": "c8819e16013b62fc3cb4891bd9d481f91b5bd3dd1998be02964c22183378e8db"
+    },
+    "docs/training-refinement/comparison.html": {
+      "bytes": 1513,
+      "sha256": "bca978642b57c05f422059394f9f035445be9a391d15a16b9f143f40f85fa927"
+    },
+    "docs/training-refinement/comparison.js": {
+      "bytes": 1023,
+      "sha256": "8304a3ef1901eb375926adf4a821485db1fdfe817405c88dffdbc3a7202789ef"
+    },
+    "docs/training-refinement/gallery.css": {
+      "bytes": 20734,
+      "sha256": "6ea30288ff0b557ad929c6b1933196e72d08a7f3fc1c81a7a5ffc65caa2908ba"
+    },
+    "docs/training-refinement/gallery.html": {
+      "bytes": 2576,
+      "sha256": "c77a1d40c2941a83e9988258849892ce44354ec2b8c4efb254979e90e1227644"
+    },
+    "docs/training-refinement/gallery.js": {
+      "bytes": 21902,
+      "sha256": "ec8c087260b48a9398aa5c104ae033f48ad34f9dda689fb16e470ab5afab3b00"
+    },
+    "docs/training-refinement/round-2/GLASS.md": {
+      "bytes": 4240,
+      "sha256": "e1208bbc31adb39430143cd24d1951240667f42d06008d6e45491f6643dde6c0"
+    },
+    "docs/training-refinement/round-2/HYBRID.md": {
+      "bytes": 2824,
+      "sha256": "12f8fb5b8101dbbd9dcbe503a7d5d8868665f9b64a162579168a3f322761404f"
+    },
+    "docs/training-refinement/round-2/README.md": {
+      "bytes": 5091,
+      "sha256": "126582372c62577c36598bd59661bbb8a29d965eaddb1139b06a240dab252781"
+    },
+    "docs/training-refinement/round-2/compare.html": {
+      "bytes": 1289,
+      "sha256": "8bec3091a61cc3e8f88605a6cdaeaf906ce21cab69da1fe60cd786313fefb006"
+    },
+    "docs/training-refinement/round-2/compare.js": {
+      "bytes": 1150,
+      "sha256": "dfbf89da3b36beab8449b25a3cd8927495b9bec90351086d8a9e40e5fe61aacd"
+    },
+    "docs/training-refinement/round-2/completion.html": {
+      "bytes": 1016,
+      "sha256": "687647d72797d57e3f462b653b754223112d4f94bac2cacaf63598c40616dc45"
+    },
+    "docs/training-refinement/round-2/completion.js": {
+      "bytes": 1143,
+      "sha256": "1d2a10803dd2a7a6d1ee53d4943b8bf9caeb9c86fd7f3feb356db481fb57786a"
+    },
+    "docs/training-refinement/round-2/fonts/DMSans-LICENSE.txt": {
+      "bytes": 4482,
+      "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+    },
+    "docs/training-refinement/round-2/fonts/DMSans.woff": {
+      "bytes": 90512,
+      "sha256": "13885c5bc6d37c46b31d996f2566b1cff06fca0a1e0f7c3698a58c4062d95951"
+    },
+    "docs/training-refinement/round-2/fonts/Manrope-LICENSE.txt": {
+      "bytes": 4387,
+      "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b"
+    },
+    "docs/training-refinement/round-2/fonts/Manrope.woff": {
+      "bytes": 34868,
+      "sha256": "424ba29f223f26294adc454d8e30908d288fd8815e54cc0eae45e887e42c720b"
+    },
+    "docs/training-refinement/round-2/fonts/README.md": {
+      "bytes": 597,
+      "sha256": "655c0d5a62ef3ba5007d10cf68d98e64abcafad24725cd264c801763fad78cba"
+    },
+    "docs/training-refinement/round-2/glass-review.js": {
+      "bytes": 983,
+      "sha256": "ef3da496ee5213762ed2869367fd269009b24e8d42e873cdbcdbc3df269b0205"
+    },
+    "docs/training-refinement/round-2/glass.css": {
+      "bytes": 7121,
+      "sha256": "b75386f0c32a8eb0ed4622497fc2e3bb6017c921a34a7bb95f085c985c6134ed"
+    },
+    "docs/training-refinement/round-2/glass.html": {
+      "bytes": 1204,
+      "sha256": "5e6f4113f4ed86165a3229084c32ea16adf0be84e42c43cfae1aecc8446f8f3e"
+    },
+    "docs/training-refinement/round-2/hybrid.css": {
+      "bytes": 8921,
+      "sha256": "6ec502ee1099eb51724ac9757e75739e458d626f8521d1b782b4f53fe844337d"
+    },
+    "docs/training-refinement/round-2/hybrid.html": {
+      "bytes": 1220,
+      "sha256": "5c4e000a944d7805e28f3ac4826fe2e86326f67870af4ffa16e29f61ee3ffb68"
+    },
+    "docs/training-refinement/round-2/hybrid.js": {
+      "bytes": 977,
+      "sha256": "ccd1544158d33a3f53c6c019484cb0f497bb26d6e54e30b39fdfecabeed07030"
+    },
+    "docs/training-refinement/round-2/index.html": {
+      "bytes": 2524,
+      "sha256": "6c2097f067c8ce4141a6aff326846107a35e249870a03d969036490d98f1bc51"
+    },
+    "docs/training-refinement/round-2/studio.css": {
+      "bytes": 51288,
+      "sha256": "f87f501fd590dc6ef04924fb3ab451a796df689030582d12bc35faa985d22911"
+    },
+    "docs/training-refinement/round-2/studio.js": {
+      "bytes": 20163,
+      "sha256": "056df02b97840590e93a52d0322a4edabff889c9968318de5f99fef2643ad124"
+    },
+    "docs/upgrade/AUDIT.md": {
+      "bytes": 20272,
+      "sha256": "3aa5c46eb077ea518b9c5810247eb3628aa36011d30fd1b0398afde876b44e56"
+    },
+    "docs/upgrade/BRIEF.md": {
+      "bytes": 28687,
+      "sha256": "74477321f5fe4cc64f5c960e79df7e60721a9c010d8133c82e61018ad0a28559"
+    },
+    "docs/upgrade/COACH.md": {
+      "bytes": 6531,
+      "sha256": "0613b42c36cd7e4605dd5d69de86816ccec388315e6d8ba2bb28288ecb3c0e7a"
+    },
+    "docs/upgrade/RELEASE.md": {
+      "bytes": 4341,
+      "sha256": "a0e4255e81084cdfabefc092cae090ef89461b98d36c1e7d6199068f9870c479"
+    },
+    "docs/upgrade/REVIEW_PLAN.md": {
+      "bytes": 6256,
+      "sha256": "0c3527ed2f8354511277efe1144b961069ce1fd6c71abd864ccdf9d637e1e5d5"
+    },
+    "docs/upgrade/STATUS.md": {
+      "bytes": 4003,
+      "sha256": "293fb6efea6d466877b56cc04c5922f5338789ad229dc11432788a4fca056957"
+    },
+    "docs/upgrade/SYNC.md": {
+      "bytes": 1993,
+      "sha256": "29ea9fc17fc471845c7e5eb9f611f604a1ba4b1bdaad4ced10cb7a6c68a1eaa3"
+    },
+    "docs/upgrade/baseline/browser-results.json": {
+      "bytes": 1681,
+      "sha256": "51dd15dda7303ae632fe88e4da57652071ab208be2063591b1ecc2259051758f"
+    },
+    "docs/upgrade/baseline/desktop.png": {
+      "bytes": 125505,
+      "sha256": "a4c965d8292065eaa7d0fd85cf1954bad8891651e7589517515584e04719b52f"
+    },
+    "docs/upgrade/baseline/engine-finding.json": {
+      "bytes": 382,
+      "sha256": "4e38b5bf29dab6cd1ce598bc1e0638d8d46702f64113a81582f5f083ac10a403"
+    },
+    "docs/upgrade/baseline/mobile.png": {
+      "bytes": 54256,
+      "sha256": "22e8a8578728458ccf78589d36ea418ca8d6da736d664a7ba46cbedbcc405f33"
+    },
+    "docs/upgrade/baseline/ui-findings.json": {
+      "bytes": 599,
+      "sha256": "464771b16b8c52cba21846dc94b7131287bca8d4e529df4397c62caf6aa093c9"
+    },
+    "docs/upgrade/baseline/unit-results.txt": {
+      "bytes": 3587,
+      "sha256": "9ff08047f2cb5851433c771c05dff4b874620e3f6a46bd8fe502e5d673269d25"
+    },
+    "docs/upgrade/baseline/update-results.json": {
+      "bytes": 715,
+      "sha256": "c2297e16b502c5722ca498c86c0f6fd266e43f59c818b60ff169626cb3731ede"
+    },
+    "docs/weekly-review-progression-search/AUDIT.md": {
+      "bytes": 1844,
+      "sha256": "951705ba656b62aba607846043c95a30dbe9585aec249fb14716f38044e55a71"
+    },
+    "docs/weekly-review-progression-search/BRIEF.md": {
+      "bytes": 40858,
+      "sha256": "7921ac4c4342682bbc4ee2f3feed2179d2973148adbe55e52b8dd45a426e88e3"
+    },
+    "docs/weekly-review-progression-search/RESEARCH.md": {
+      "bytes": 3578,
+      "sha256": "18c8d16d2082d7c9502b3601e076beb537ec168f9d932aaa5201d3f802ad89cf"
+    },
+    "docs/weekly-review-progression-search/STATUS.md": {
+      "bytes": 16448,
+      "sha256": "a8609115b54a2f99fd7f02555695a4c71fc8b41de240215a88200e3725853fbc"
+    },
+    "docs/weekly-review-progression-search/baseline-views.json": {
+      "bytes": 80719,
+      "sha256": "6fd244abafa4f36d0349d7821d492febb89006390c8b2a97a7ab509037cb7bd0"
+    },
+    "docs/weekly-review-progression-search/baseline.json": {
+      "bytes": 49824,
+      "sha256": "f26d8dffe3de9c33af4c0127f4d38c91e7a1e8122eae0e8a0e700e4bbf0c1045"
+    },
+    "docs/weekly-review-progression-search/catalog-baseline.json": {
+      "bytes": 187327,
+      "sha256": "53f6dfb363b3ab38202b4c5e8f617bc2647a23f5c3300798967edd08fa001a50"
+    },
+    "docs/weekly-review-progression-search/catalog-coverage.json": {
+      "bytes": 6727,
+      "sha256": "232b0ba5315832c6b2e519748e3cd1cfda13d34453da2cac8ec0626896d08da8"
+    },
+    "docs/weekly-review-progression-search/clear-glass/clear.css": {
+      "bytes": 3160,
+      "sha256": "8de9e18462de29dadb8f4166ed162a0b6c058f709b25cb48ef85cd7431a01537"
+    },
+    "docs/weekly-review-progression-search/clear-glass/clear.js": {
+      "bytes": 1275,
+      "sha256": "fcfe07c87d5d2f295641718d1b1f84de876c96f1d1c1a7f1411a837a4358c6bc"
+    },
+    "docs/weekly-review-progression-search/clear-glass/index.html": {
+      "bytes": 3054,
+      "sha256": "6cc02a79e6d2c60a8b8766d0b7740dded3c180c019828db54c8e754272d7e154"
+    },
+    "docs/weekly-review-progression-search/clear-glass/previews/clear-dark-options.png": {
+      "bytes": 58469,
+      "sha256": "768af4deb681bdb7cabf7f48b006ca4de20d82f18901c152e62b39c4d507b871"
+    },
+    "docs/weekly-review-progression-search/clear-glass/previews/clear-dark-workout.png": {
+      "bytes": 90246,
+      "sha256": "a4ec92155b7aad0a5b320348c2c8f2031144aaf9bf73638c23dc990ee883e656"
+    },
+    "docs/weekly-review-progression-search/clear-glass/previews/clear-light-options.png": {
+      "bytes": 73937,
+      "sha256": "b47371eb9e4ff319c8b1c496a177fc816f7bca46f4c6624b8fbbc75e954a245c"
+    },
+    "docs/weekly-review-progression-search/clear-glass/previews/clear-light-workout.png": {
+      "bytes": 81765,
+      "sha256": "e27f2fcea4651bd5953cd6c47577e4d7895ae3cdc8acf70db2b21a21a5caa435"
+    },
+    "docs/weekly-review-progression-search/clear-glass/previews/expressive-dark-workout.png": {
+      "bytes": 83805,
+      "sha256": "6dca462ef87d7b66d879c6a83702a57aa4c3b72778f91c643499a99309c0d84a"
+    },
+    "docs/weekly-review-progression-search/clear-glass/previews/expressive-light-workout.png": {
+      "bytes": 73029,
+      "sha256": "fbab495fe63026db691191fbc91beb7a3009b1ad36cac0408faf4dd8805b9dd6"
+    },
+    "docs/weekly-review-progression-search/optical-glass/index.html": {
+      "bytes": 5172,
+      "sha256": "ed4a1fe1f5ae37e252f8d58fb17bd2532962daca4b7901a698764af57dd3555b"
+    },
+    "docs/weekly-review-progression-search/optical-glass/optical.css": {
+      "bytes": 6406,
+      "sha256": "e5a221a260c1b0970896aa66c7ec1a5d07a9e8bcc6bcdde612847959638d18f0"
+    },
+    "docs/weekly-review-progression-search/optical-glass/optical.js": {
+      "bytes": 2845,
+      "sha256": "a5f33183eb6a671a363a027ee922f48ae491cf742945f3be9352ce59910fe221"
+    },
+    "docs/weekly-review-progression-search/optical-glass/previews/frosted-dark-workout.png": {
+      "bytes": 88373,
+      "sha256": "4f5a4f353e61cb5f43a9b6656a27ddfe63dfb2d93d8159f30530063468eec083"
+    },
+    "docs/weekly-review-progression-search/optical-glass/previews/frosted-light-workout.png": {
+      "bytes": 80269,
+      "sha256": "c835759697168f98b7f0d54e0e57b5f479a4f50a33dfafd8babddc16abb6969e"
+    },
+    "docs/weekly-review-progression-search/optical-glass/previews/ios-after-dark.png": {
+      "bytes": 66592,
+      "sha256": "856bf7c3beac81bbaac89f756ff39f701c5760ce3118014969b272ca8e27fa6e"
+    },
+    "docs/weekly-review-progression-search/optical-glass/previews/ios-after-light.png": {
+      "bytes": 63487,
+      "sha256": "1b88302b99fbc668d6644d9491df9a97d805a56eca68b27bd6f871bfffc1af66"
+    },
+    "docs/weekly-review-progression-search/optical-glass/previews/ios-before-dark.png": {
+      "bytes": 50704,
+      "sha256": "965f14c05612ee3a0c246f7668cbb84cea2bb443b11bbc718816051dd18f3000"
+    },
+    "docs/weekly-review-progression-search/optical-glass/previews/ios-before-light.png": {
+      "bytes": 47159,
+      "sha256": "32ee19b073e6b3331c6de360af5f6932e729cca0fac17d997c9d4383c684f0ca"
+    },
+    "docs/weekly-review-progression-search/optical-glass/previews/optical-dark-options.png": {
+      "bytes": 62165,
+      "sha256": "849cd475a0337a93b997ae6f0de55aa90bd90fa263e37cff3e38332ef68e783b"
+    },
+    "docs/weekly-review-progression-search/optical-glass/previews/optical-dark-workout.png": {
+      "bytes": 85834,
+      "sha256": "172a0b0563eb1ea41072574371e51cae8980bc9ecdbdd941ea885a571a71209c"
+    },
+    "docs/weekly-review-progression-search/optical-glass/previews/optical-light-options.png": {
+      "bytes": 69203,
+      "sha256": "67af7f694883d6fff51ebe694a81be8098899f0ecd5a8349795da372efb417ba"
+    },
+    "docs/weekly-review-progression-search/optical-glass/previews/optical-light-workout.png": {
+      "bytes": 77008,
+      "sha256": "13e8e34726c12097f3a0e8e89ebb60fe89f2eccf4a967a08af91932831c46e7f"
+    },
+    "docs/weekly-review-progression-search/release.json": {
+      "bytes": 1292,
+      "sha256": "563b791c3cb234a268fcb90148960e0382ee56ddffa952cc51d68ff80d46a54b"
+    },
+    "docs/weekly-review-progression-search/review/catalog.json": {
+      "bytes": 155290,
+      "sha256": "db0a8e7544ee93f8cec434123b35e8df5755f180e42eada793a9a3d718673b63"
+    },
+    "docs/weekly-review-progression-search/review/gallery.js": {
+      "bytes": 2936,
+      "sha256": "8e8ab44d69c0578d77b83aca4b0353f4d50ca2fc16c7b4871096d9c29bc4c064"
+    },
+    "docs/weekly-review-progression-search/review/index.html": {
+      "bytes": 6877,
+      "sha256": "bdc5ce8de26ae3901081d5354644fb85369519ff5092a1266f5770ae041c2789"
+    },
+    "docs/weekly-review-progression-search/review/previews/glass-a-dark-modal.png": {
+      "bytes": 66672,
+      "sha256": "fbee9195c965c5f3f64c14cce1c585902c7db82d83729e19b353e7f40d83d99e"
+    },
+    "docs/weekly-review-progression-search/review/previews/glass-a-dark-options.png": {
+      "bytes": 62583,
+      "sha256": "8924b38621eb40d6f095003eabf1d2f3aa38795f5cf85441d72de3f45cb8759a"
+    },
+    "docs/weekly-review-progression-search/review/previews/glass-a-dark.png": {
+      "bytes": 53077,
+      "sha256": "902a624e5caf479de9791fc40fda14cbe5fde6b659a456b93e75e85591043489"
+    },
+    "docs/weekly-review-progression-search/review/previews/glass-a-light-modal.png": {
+      "bytes": 63392,
+      "sha256": "bcc4c7b9ca1e7f9772794c2aebfdcdbc4c301576065a1aae54ce3ca3d9d0ef69"
+    },
+    "docs/weekly-review-progression-search/review/previews/glass-a-light-options.png": {
+      "bytes": 56525,
+      "sha256": "b039473ad1fa11a4b9a2dcb3ed18d8dd214f909acd22518a23d551ddfad125be"
+    },
+    "docs/weekly-review-progression-search/review/previews/glass-a-light.png": {
+      "bytes": 52800,
+      "sha256": "8bc9e307ce46d4aa4a8fcb68828e9aca574fe286b78285a90a455462deffac51"
+    },
+    "docs/weekly-review-progression-search/review/previews/glass-b-dark-modal.png": {
+      "bytes": 67399,
+      "sha256": "ef732e2f8bb63feecfec7c3fc520935acb263a59ccf000f3744e4253bf80ec8e"
+    },
+    "docs/weekly-review-progression-search/review/previews/glass-b-dark-options.png": {
+      "bytes": 64216,
+      "sha256": "2df680a42e29e6eab27433108d162d0ac405b3fe69aeb5a3e8f02b9bee187345"
+    },
+    "docs/weekly-review-progression-search/review/previews/glass-b-dark.png": {
+      "bytes": 53341,
+      "sha256": "870e65757d81a712a9486c9d6562f4314eb9c9f3c01e3cac6c90cd806e6e1018"
+    },
+    "docs/weekly-review-progression-search/review/previews/glass-b-light-modal.png": {
+      "bytes": 65264,
+      "sha256": "16a055862dd564e665b61b8c6b2aae1ce2b8e99a6faff487f682e15e829276a1"
+    },
+    "docs/weekly-review-progression-search/review/previews/glass-b-light-options.png": {
+      "bytes": 57991,
+      "sha256": "99fa8a27da48199ad9f04f20d5459c74c19404b6b9c5651ee8b151a533fb9784"
+    },
+    "docs/weekly-review-progression-search/review/previews/glass-b-light.png": {
+      "bytes": 52986,
+      "sha256": "7eb200cc7e144bd98cea0df5445484389ea4ffd75cbd4cc35ea9e168b7aad2f4"
+    },
+    "docs/weekly-review-progression-search/review/previews/glass-c-dark-modal.png": {
+      "bytes": 71084,
+      "sha256": "97c04484f45f00931758019beb0bfcd177603d0215cb05f30ea9620e9808e73b"
+    },
+    "docs/weekly-review-progression-search/review/previews/glass-c-dark-options.png": {
+      "bytes": 69032,
+      "sha256": "2238cfb8ef9e06a8cc1190bcdb4b907ebf4f66b0744742fa8d88a77f1ece44c3"
+    },
+    "docs/weekly-review-progression-search/review/previews/glass-c-dark.png": {
+      "bytes": 53399,
+      "sha256": "394099156d312ee17defc56f38110da630065d5b0528496151e4386d20d18b39"
+    },
+    "docs/weekly-review-progression-search/review/previews/glass-c-light-modal.png": {
+      "bytes": 66986,
+      "sha256": "85b3a9140f9f8f34a47f6f112cbd60cb5691c43b7a68ab33da4b5e5a8b2d3217"
+    },
+    "docs/weekly-review-progression-search/review/previews/glass-c-light-options.png": {
+      "bytes": 60261,
+      "sha256": "7b2a849de4ba7ba6082493f0e1c282cf6e9e279c777f29a8293213a0d22f4447"
+    },
+    "docs/weekly-review-progression-search/review/previews/glass-c-light.png": {
+      "bytes": 53558,
+      "sha256": "a74bcb92334e756ad866b38e29de466c02dad4dbc2304bfb27ffc9940d7a1930"
+    },
+    "docs/weekly-review-progression-search/review/previews/search-after-dark.png": {
+      "bytes": 72105,
+      "sha256": "f905fadc223d76be7683725a0731346e694d6ab22ead6ad2c47d06ee3c322e15"
+    },
+    "docs/weekly-review-progression-search/review/previews/search-after-light.png": {
+      "bytes": 65575,
+      "sha256": "34d13eb34dd4454c5a9f6d66504755b4d6ff2d23214da93d671e5eb3bae858f7"
+    },
+    "docs/weekly-review-progression-search/review/previews/search-before-dark.png": {
+      "bytes": 78594,
+      "sha256": "07c1ccaf4aad493753ec6748904dc222ddce9e3b558fc7982670c0d1eaf771fe"
+    },
+    "docs/weekly-review-progression-search/review/previews/search-before-light.png": {
+      "bytes": 60068,
+      "sha256": "c0c31f4374c872da897e4566cb16db74a5ebe63deb4935fdd8e9a400788686ff"
+    },
+    "docs/weekly-review-progression-search/review/previews/weekly-a-dark.png": {
+      "bytes": 103565,
+      "sha256": "a74825011ac0e13f65413d623e7ace010b8ec9a9ce7adfcf27cd705bda4be917"
+    },
+    "docs/weekly-review-progression-search/review/previews/weekly-a-light.png": {
+      "bytes": 103195,
+      "sha256": "232397744ed936e7003470c70c625ed988b679d47e2a4d3c554d2eaa4988eb79"
+    },
+    "docs/weekly-review-progression-search/review/previews/weekly-b-dark.png": {
+      "bytes": 108945,
+      "sha256": "6df57c759ec2465b326c32946ce905f5834db91f55989800a58c5c575e4a5620"
+    },
+    "docs/weekly-review-progression-search/review/previews/weekly-b-light.png": {
+      "bytes": 107721,
+      "sha256": "38596b8dd5fd84c9e00393012b7ddaebe2496fc67777d67e34c73f62444a94b0"
+    },
+    "docs/weekly-review-progression-search/review/previews/weekly-c-dark.png": {
+      "bytes": 106465,
+      "sha256": "d9f8702cdfacf7d624fb39c9a8678827b81a65dcc7d29715c4068a3347eed04a"
+    },
+    "docs/weekly-review-progression-search/review/previews/weekly-c-light.png": {
+      "bytes": 106034,
+      "sha256": "6f02a41eaaa3e8461d3d4d8c9355a0f70cb43b7f14e91317379bd50cfc2c129c"
+    },
+    "docs/weekly-review-progression-search/review/reports.json": {
+      "bytes": 17031,
+      "sha256": "e65975d4d8a4d755a5aea92e3a6f3d91fc76cfe061561d766b384999a77583f5"
+    },
+    "docs/weekly-review-progression-search/review/review.css": {
+      "bytes": 11183,
+      "sha256": "eb77c9e2ed51581bbc18af0b300e7e08cc921027987aafd46b6e85219a184d40"
+    },
+    "docs/weekly-review-progression-search/review/screen.html": {
+      "bytes": 403,
+      "sha256": "54d574a458997ad14bd475fbe6d8c8b4a1a5716209aed8f4a53e51e7d1603c83"
+    },
+    "docs/weekly-review-progression-search/review/screen.js": {
+      "bytes": 9512,
+      "sha256": "97a6f364ab9c2ff569600a467741253c9e06ee1aa998cde7e00781a9751f86c6"
+    },
+    "docs/weekly-review-progression-search/verification.json": {
+      "bytes": 3228,
+      "sha256": "12cf10d6ff83897c4906dcf105f9e27b6b867b7f0ab301585fbfd505ae357a4d"
+    },
+    "docs/workout-interactions/AUDIT.md": {
+      "bytes": 7020,
+      "sha256": "5d3b5ee336eab3ab6ace57d2bb423dfc8480aa2e873e94bd3f4200faba6f74a5"
+    },
+    "docs/workout-interactions/BRIEF.md": {
+      "bytes": 41836,
+      "sha256": "ce838d6f53c6a880b6b6323e0859ee06d1f43b34ce6ca1f97e48ab0d358d80f6"
+    },
+    "docs/workout-interactions/EXERCISE_BAR_FIX.md": {
+      "bytes": 3044,
+      "sha256": "b385aca80ab1cde9f339c26f44a8a426aa8785bd3061e1029d5a3b7ad70a032a"
+    },
+    "docs/workout-interactions/STATUS.md": {
+      "bytes": 11413,
+      "sha256": "6b7f84f8d6b8d448d330f629bccdb3342271a1575d979293fe3cba808e93643e"
+    },
+    "docs/workout-interactions/approval.json": {
+      "bytes": 545,
+      "sha256": "28b3bdbccb72cc773c9d7b44ab143cdd183a7a63444f80ba75448ad17e6a6c12"
+    },
+    "docs/workout-interactions/continuity/continuity.css": {
+      "bytes": 2546,
+      "sha256": "cd6b3747a0eecf0baab7e073d24bda4aaaf9730561f92bc87428bb11a5515405"
+    },
+    "docs/workout-interactions/continuity/continuity.js": {
+      "bytes": 695,
+      "sha256": "355b5ff50ece26d03290b7a2f789ec7ac031c5bbc68726555868c2d72ab66fda"
+    },
+    "docs/workout-interactions/continuity/index.html": {
+      "bytes": 4179,
+      "sha256": "dc71eb0d6a547d97f5af2f73597cb2658416810c2f7cea1cee309c5f869690a2"
+    },
+    "docs/workout-interactions/continuity/previews/focus-dark.png": {
+      "bytes": 53207,
+      "sha256": "84cf20e15a3724afb8c50215a9b0fce2060ca3e5e50d4bc192f626d5ad5fdfa7"
+    },
+    "docs/workout-interactions/continuity/previews/focus-light.png": {
+      "bytes": 50662,
+      "sha256": "f42c154cbb4cdbcdef78259f262f5ad09b35a4f8a060d8824d77664d84aa664c"
+    },
+    "docs/workout-interactions/continuity/previews/settings-dark.png": {
+      "bytes": 60719,
+      "sha256": "4b7f478a2600db3344bd72fbf7be559b5097a52461bcdc30cb7a96f71143d066"
+    },
+    "docs/workout-interactions/continuity/previews/settings-light.png": {
+      "bytes": 60111,
+      "sha256": "f9e12022ef1403be7524cd0111905861215fa04176a6cfe06d20a864e4384ebd"
+    },
+    "docs/workout-interactions/demo-fixture.json": {
+      "bytes": 35147,
+      "sha256": "64b0c0468a5671e58d40001f3cde41db52c8d75017faad6284e0195833045a8f"
+    },
+    "docs/workout-interactions/release.json": {
+      "bytes": 1487,
+      "sha256": "489c754ce19569a8229f426bc4cba1a7969844c7120a8ff9185e40a2953e0582"
+    },
+    "docs/workout-interactions/review/gallery.js": {
+      "bytes": 1385,
+      "sha256": "d59a357e7c11db8e9ffb095a6820d286ac47b6df0689d011855663aae7244b9f"
+    },
+    "docs/workout-interactions/review/index.html": {
+      "bytes": 5680,
+      "sha256": "88836d22e9131c2780ea7ae066509c28ee3f06ba168faed87b575ec95e1d9933"
+    },
+    "docs/workout-interactions/review/previews/a-focus-dark.png": {
+      "bytes": 55902,
+      "sha256": "9e988ff5946abcf194680b7c4cd2d2d256dd4715ab292f3676234f5919cc8637"
+    },
+    "docs/workout-interactions/review/previews/a-focus-light.png": {
+      "bytes": 53182,
+      "sha256": "587ec5b6210218209fa8eea423d529bddf7f7cca4ec60f1a02548589395df974"
+    },
+    "docs/workout-interactions/review/previews/a-sets-dark.png": {
+      "bytes": 48238,
+      "sha256": "44269321fffe0f3eb8b24b3fe2db2a3e1f89c0f69f461a93bb1361b718690693"
+    },
+    "docs/workout-interactions/review/previews/a-sets-light.png": {
+      "bytes": 46432,
+      "sha256": "8a438301fe79f155ed9ca170db157c4a57e5a54f471d94b3809a85c891521f14"
+    },
+    "docs/workout-interactions/review/previews/a-settings-dark.png": {
+      "bytes": 44070,
+      "sha256": "f5e6abf5b82d1547b2331886caf0a961da69de1ca258d065ee9ea8033c09c72b"
+    },
+    "docs/workout-interactions/review/previews/a-settings-light.png": {
+      "bytes": 42803,
+      "sha256": "4c02f5ef9b56054854a3a829c478aedf050ef26bb4c1111db84db2691b811731"
+    },
+    "docs/workout-interactions/review/previews/b-focus-dark.png": {
+      "bytes": 50053,
+      "sha256": "d83c337935f461657d6f7575d200c5f2d79cfbf9ffbc9c92168d44b5e3b80ca1"
+    },
+    "docs/workout-interactions/review/previews/b-focus-light.png": {
+      "bytes": 48638,
+      "sha256": "34a3ac5489b20ada861e132463d2e67c4c13269c6e30decbda978ce778a5e558"
+    },
+    "docs/workout-interactions/review/previews/b-sets-dark.png": {
+      "bytes": 42461,
+      "sha256": "24ee79aef0589e831133e1f89d905b7359787a28e239015648ccbbc12ec1e28c"
+    },
+    "docs/workout-interactions/review/previews/b-sets-light.png": {
+      "bytes": 41927,
+      "sha256": "6025346afc93af2d572a3f8046c8f6b02ec1d368dabaa90718c15bc66e1f1950"
+    },
+    "docs/workout-interactions/review/previews/b-settings-dark.png": {
+      "bytes": 46780,
+      "sha256": "395385a1e3a5599aca3537aef98d97f015fe8eff4e8c76556c4e1b93c9a96245"
+    },
+    "docs/workout-interactions/review/previews/b-settings-light.png": {
+      "bytes": 46554,
+      "sha256": "ce05cd753ae6cc5d86b70ce118f1002d4927804a34d5b5f92bd5a941c7622cca"
+    },
+    "docs/workout-interactions/review/previews/c-focus-dark.png": {
+      "bytes": 54783,
+      "sha256": "417248911517c0e09511e5f17053ca23cb04cffbb8fbfa9d8afd2ae62875813e"
+    },
+    "docs/workout-interactions/review/previews/c-focus-light.png": {
+      "bytes": 52305,
+      "sha256": "cf6d07e8c4bc3762b8aa902a155e0c6dc709e821226ce8a0f3a052d27e47ca66"
+    },
+    "docs/workout-interactions/review/previews/c-sets-dark.png": {
+      "bytes": 50138,
+      "sha256": "2df44475d119ef58263c5b05282ad59b28a655a3d65601091e188972a5b23d3f"
+    },
+    "docs/workout-interactions/review/previews/c-sets-light.png": {
+      "bytes": 48194,
+      "sha256": "852050c2b37d3389c0107ade8bc5c3d88a87011bf94f5fb33710c878b835c304"
+    },
+    "docs/workout-interactions/review/previews/c-settings-dark.png": {
+      "bytes": 42100,
+      "sha256": "a3ea508a0be43e7614eea62c5e09c6541b632f89213b65a9853689351763f8c8"
+    },
+    "docs/workout-interactions/review/previews/c-settings-light.png": {
+      "bytes": 41616,
+      "sha256": "d24e7774a3b3969f6f57697b30c165b2e065e20667ee27c82cb2d5236bac5779"
+    },
+    "docs/workout-interactions/review/review.css": {
+      "bytes": 3852,
+      "sha256": "c847ce9bf93e8c5a3fa40147cfb050f3c550dcff86d4608adc9eeff4b3b691a1"
+    },
+    "docs/workout-interactions/review/screen.css": {
+      "bytes": 11486,
+      "sha256": "daa22aa9144f9e2b72bc3578ffbde38032ac59cf42808cc5f24544640a46fb0a"
+    },
+    "docs/workout-interactions/review/screen.html": {
+      "bytes": 730,
+      "sha256": "fdc299043cf97bca59f38f756db276d469cdf45e079a47ff621d1b0466a25795"
+    },
+    "docs/workout-interactions/review/screen.js": {
+      "bytes": 20976,
+      "sha256": "fb4966806188f6763738a673742b1e28cab847331e0cf69c391b993b814b8491"
+    },
+    "docs/workout-interactions/settings-fixture.json": {
+      "bytes": 31675,
+      "sha256": "43975b1ecd1516781e38fe4fede4c290cf1698b134d8dfc83b3fd4d600baa5b2"
+    },
+    "docs/workout-interactions/verification.json": {
+      "bytes": 6914,
+      "sha256": "b7a32078f74b769dbb9cd760e09e11634de53a2423102ace76954269fbda5661"
+    },
+    "docs/workout-polish/AUDIT.md": {
+      "bytes": 6634,
+      "sha256": "d6adf953b1d67009dd1c835a3428fa227f884ab8c0054ba1d9452833aa14b2e7"
+    },
+    "docs/workout-polish/BRIEF.md": {
+      "bytes": 34798,
+      "sha256": "a341d6a622633ea5f4ad9abd4290d4bb5699c259d456c10713ed42ee03211726"
+    },
+    "docs/workout-polish/CATALOG.md": {
+      "bytes": 4700,
+      "sha256": "ca9d46e161c8823613e9e592e6aff0540a01ce45784bda52c4227aa65f1b690c"
+    },
+    "docs/workout-polish/DESIGN_REVIEW.md": {
+      "bytes": 1390,
+      "sha256": "dd2cfa39e4a28facb680cb7389760606d76d4f32ff0b3bf834c96d99ee86de35"
+    },
+    "docs/workout-polish/RELEASE.md": {
+      "bytes": 3021,
+      "sha256": "f670d5b2713ac63316caa59fa3c6804a8e1d57793703133ff33f7939adb48d94"
+    },
+    "docs/workout-polish/STATUS.md": {
+      "bytes": 6085,
+      "sha256": "9b6e67fa250879ab3c7c822c40cdbd46b2c7d01b8d95c99621977a9510797cf4"
+    },
+    "docs/workout-polish/VALIDATION.md": {
+      "bytes": 3214,
+      "sha256": "03c330df7f27dc9fdd60fb1cb87c93971d0617fab6375fc7ace7458b3cdc4b8a"
+    },
+    "docs/workout-polish/VERSION_UPDATE.md": {
+      "bytes": 2113,
+      "sha256": "44d80bc1861e791fc1b9214e9cad18e38da9a18da1a7a9f6c8a4f05a2d3d20eb"
+    },
+    "docs/workout-polish/baseline-views.json": {
+      "bytes": 46444,
+      "sha256": "7161c3b2ac8a70166e16cc9cf7f419c838d5b632980b3f2c44be7609f52cc414"
+    },
+    "docs/workout-polish/catalog-baseline.json": {
+      "bytes": 35737,
+      "sha256": "84d5f93a5489ac6e0d2d4c733af8dc5f0019daa61fdcf9524ec47bdcb1a418a5"
+    },
+    "docs/workout-polish/catalog-coverage.json": {
+      "bytes": 6577,
+      "sha256": "f44cc879277d26d250a78b12b42030715449d3d04268c54fc751c07535b4807d"
+    },
+    "docs/workout-polish/review/catalog.json": {
+      "bytes": 118563,
+      "sha256": "c3e10fb67d225b885325d57020ff7a294df7e6483e22d75e7936eb8d0f3fdd92"
+    },
+    "docs/workout-polish/review/index.html": {
+      "bytes": 1700,
+      "sha256": "8e6d9de6c3859cd075f1a647c217e867ee994e157b7835580bca11e41cdf1c29"
+    },
+    "docs/workout-polish/review/review.css": {
+      "bytes": 16624,
+      "sha256": "29c144739cb62ce6f4871ca3438a844ee1f62553fb0e138f79d13558e8e2861c"
+    },
+    "docs/workout-polish/review/review.js": {
+      "bytes": 15619,
+      "sha256": "d72635086f523d120c166c71c09f3aee55aeca23b8e014ff5e5668312b4e0e8b"
+    },
+    "docs/workout-ux/BRIEF.md": {
+      "bytes": 26818,
+      "sha256": "c60954f6c5d13742c7f476f8907e1adb9e0711152a762ab736a37749953baaba"
+    },
+    "docs/workout-ux/PR.md": {
+      "bytes": 2022,
+      "sha256": "c2bdfbfb756b2a8c1e9328101c8430e2c3c9c9342af364037bb44d3feb99d9cc"
+    },
+    "docs/workout-ux/RELEASE.md": {
+      "bytes": 2481,
+      "sha256": "b9474a7e4c11ea39ea0ad496c0e291f73fca2fcb810928bce1626fcfa5b19ea8"
+    },
+    "docs/workout-ux/REVIEW.md": {
+      "bytes": 11170,
+      "sha256": "a23b42ecb9e02cd3257f992052df12b0cc3e2653d48b0f5b276ff69b48e425ee"
+    },
+    "docs/workout-ux/STATUS.md": {
+      "bytes": 2085,
+      "sha256": "350220ce97eb149aa341bb1d1fc878c830384bca949a926ea36fc64616408698"
+    },
+    "docs/workout-ux/baseline/browser-results.json": {
+      "bytes": 1681,
+      "sha256": "5b068139b1bc9e0b6ab6be6679da24b2d74cb6fee1075e37be653f803dd55efc"
+    },
+    "docs/workout-ux/baseline/mobile.png": {
+      "bytes": 55683,
+      "sha256": "204770c0c4f0455a66b34f81b016cc9b770f67b1cbccf057a6b48bb40ed71b0b"
+    },
+    "docs/workout-ux/baseline/unit-results.txt": {
+      "bytes": 10814,
+      "sha256": "b16219718a7177c0f3423fa2f69d7ef37010c4936d31b35e265a4f5789b7ffba"
+    },
+    "package.json": {
+      "bytes": 2001,
+      "sha256": "5bc38bc9395aaa9c4f0573e046729c0de3ba3c55894c5cc63f447f5858e08038"
+    },
+    "index.html": {
+      "bytes": 2346,
+      "sha256": "5ec612276ad952a52a8161d20009c58b115388a9e177b5d9f52d91c8b95c5896"
+    }
+  }
+}

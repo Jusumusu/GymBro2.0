@@ -5,6 +5,9 @@ export function createRestSignalTracker(){
  return {sample(timer,{now=Date.now(),visible=true,key='legacy'}={}){
   if(!timer){id=null;last=null;seen.clear();completed=false;return [];}
   const next=timer.id||key,n=remainingRest(timer,now),phase=restPhase(timer,now);if(next!==id){id=next;seen=new Set();completed=n===0;last=null;}
+  // An explicit extension can revisit the final five seconds on a later deadline.
+  // Pause/resume and repainting keep the same remaining second and never rearm it.
+  if(last&&n>last.n){seen.clear();completed=false;}
   const events=[];
   if(phase==='running'&&visible&&n<=5&&!seen.has(n)){seen.add(n);events.push({type:'countdown',second:n});}
   if(n===0&&!completed){completed=true;if(visible&&last?.visible&&last.phase==='running'&&last.n>0&&last.n<=5&&now-last.at<2200)events.push({type:'complete'});}
@@ -26,8 +29,9 @@ export function scheduleRestCue(audio,{complete=false,onEnded=()=>{}}={}){
 }
 export function createRestAlerts({getState,window:win=window,document:doc=document,navigator:nav=navigator,onStatus=()=>{},now:clock=Date.now}){
  const tracker=createRestSignalTracker(),voices=new Set();
- let audio=null,arming=null,armId=0,stopped=false,lastTimerKey=null,pending=null,status=null,sessionLease=null,primed=false;
+ let audio=null,arming=null,armId=0,stopped=false,pageHidden=false,lastTimerKey=null,pending=null,status=null,sessionLease=null,primed=false;
  const prefs=()=>getState().profile||{},enabled=()=>!!(prefs().restCountdownSound||prefs().restCompletionSound);
+ const visible=()=>!pageHidden&&doc.visibilityState==='visible';
  const timerKey=s=>s.draft?.restTimer?(s.draft.restTimer.id||s.draft.id+':legacy'):null;
  const report=value=>{if(value!==status){status=value;onStatus(value);}};
  function releaseSession(){
@@ -41,7 +45,7 @@ export function createRestAlerts({getState,window:win=window,document:doc=docume
  }
  function silence(){pending=null;for(const voice of [...voices])voice.stop();voices.clear();releaseSession();}
  function validCue(cue,at=clock()){
-  if(!cue||stopped||doc.visibilityState!=='visible')return false;
+  if(!cue||stopped||!visible())return false;
   const s=getState(),t=s.draft?.restTimer,p=s.profile||{};if(!t||timerKey(s)!==cue.key)return false;
   return cue.event.type==='complete'?p.restCompletionSound&&restPhase(t,at)==='complete'&&at-cue.at>=0&&at-cue.at<=750:p.restCountdownSound&&restPhase(t,at)==='running'&&remainingRest(t,at)===cue.event.second;
  }
@@ -49,7 +53,7 @@ export function createRestAlerts({getState,window:win=window,document:doc=docume
   if(!validCue(cue,at))return;
   if(audio?.state!=='running'){pending=cue;report('blocked');if(audio)arm({gesture:false});return;}
   pending=null;beginSession();
-  try{let voice;voice=scheduleRestCue(audio,{complete:cue.event.type==='complete',onEnded:()=>{voices.delete(voice);if(!voices.size)releaseSession();}});voice.type=cue.event.type;voices.add(voice);report('ready');}catch{releaseSession();report('blocked');}
+  try{let voice;voice=scheduleRestCue(audio,{complete:cue.event.type==='complete',onEnded:()=>{voices.delete(voice);if(!voices.size)releaseSession();}});voice.cue=cue;voices.add(voice);report('ready');}catch{releaseSession();report('blocked');}
  }
  function flushPending(){const cue=pending;pending=null;if(validCue(cue))play(cue);}
  function audioState(){if(stopped)return;if(audio.state==='running'){report('ready');flushPending();}else{silence();if(enabled())report('blocked');}}
@@ -60,7 +64,7 @@ export function createRestAlerts({getState,window:win=window,document:doc=docume
   try{const source=audio.createBufferSource();source.buffer=audio.createBuffer(1,1,22050);source.connect(audio.destination);source.onended=()=>source.disconnect();source.start(0);primed=true;}catch{}
  }
  function arm({force=false,gesture=true}={}){
-  if(stopped||!force&&!enabled()||doc.visibilityState!=='visible')return;
+  if(stopped||!force&&!enabled()||!visible())return;
   const Audio=win.AudioContext||win.webkitAudioContext;if(!Audio){report('unsupported');return;}
   try{
    if(!audio||audio.state==='closed'){audio?.removeEventListener?.('statechange',audioState);audio=new Audio();primed=false;audio.addEventListener?.('statechange',audioState);}
@@ -69,29 +73,34 @@ export function createRestAlerts({getState,window:win=window,document:doc=docume
    // A new real gesture must be allowed to retry instead of waiting on it forever.
    if(arming&&!gesture)return arming;
    const context=audio,attempt=++armId;
-   arming=Promise.resolve(context.resume()).then(()=>{if(stopped||audio!==context)return;if(context.state==='running'){report('ready');flushPending();}else report('blocked');}).catch(()=>{if(!stopped&&audio===context)report('blocked');}).finally(()=>{if(attempt===armId)arming=null;});return arming;
+   arming=Promise.resolve(context.resume()).then(()=>{if(stopped||audio!==context||attempt!==armId)return;if(context.state==='running'){report('ready');flushPending();}else report('blocked');}).catch(()=>{if(!stopped&&audio===context&&attempt===armId)report('blocked');}).finally(()=>{if(attempt===armId)arming=null;});return arming;
   }catch{report('blocked');}
  }
  function tick(now=clock()){
   if(stopped)return [];
-  const s=getState(),p=prefs(),timer=s.draft?.restTimer,visible=doc.visibilityState==='visible',key=timerKey(s),phase=restPhase(timer,now);
+  const s=getState(),p=prefs(),timer=s.draft?.restTimer,isVisible=visible(),key=timerKey(s),phase=restPhase(timer,now);
   if(key!==lastTimerKey){silence();lastTimerKey=key;}
   // Completion is still an active cue: a set autosave must not cut it short.
-  if(!visible||!timer||phase==='paused'||!enabled())silence();
-  for(const voice of [...voices])if(voice.type==='countdown'&&!p.restCountdownSound||voice.type==='complete'&&!p.restCompletionSound)voice.stop();
-  const events=tracker.sample(timer,{now,visible,key:s.draft?.id||'legacy'});
+  if(!isVisible||!timer||phase==='paused'||!enabled())silence();
+  // Adjustments can move to another second before a short cue has ended.
+  // Cancel that obsolete cue before starting the replacement on this tick.
+  for(const voice of [...voices])if(!validCue(voice.cue,now))voice.stop();
+  const events=tracker.sample(timer,{now,visible:isVisible,key:s.draft?.id||'legacy'});
   for(const event of events){
    if(event.type==='countdown'&&p.restCountdownSound||event.type==='complete'&&p.restCompletionSound)play({event,key,at:now},now);
    if(event.type==='complete'&&p.restVibration&&s.upgrade?.haptics&&nav.vibrate)try{nav.vibrate([100,60,180]);}catch{}
   }
   if(pending&&!validCue(pending,now))pending=null;return events;
  }
- const visibility=()=>{if(doc.visibilityState!=='visible')silence();else if(audio&&enabled())arm({gesture:false});tick();};
+ const visibility=()=>{if(!visible())silence();else if(audio&&enabled())arm({gesture:false});tick();};
+ const pageHide=()=>{pageHidden=true;silence();tick();};
+ const pageShow=()=>{pageHidden=false;visibility();};
  function userGesture(event){
   if(!event.isTrusted||event.repeat||event.ctrlKey||event.metaKey||event.altKey)return;
   const target=event.target;if(!target?.closest?.('.focus-workout,.exercise-card,#rest-timer,#rest-settings-form,#workout-preferences-form'))return;
   if(target.closest('[data-action=rest-dismiss],[data-action=rest-pause]'))return;arm();
  }
  doc.addEventListener('visibilitychange',visibility);doc.addEventListener('pointerdown',userGesture,{passive:true});doc.addEventListener('pointerup',userGesture,{passive:true});doc.addEventListener('keydown',userGesture);
- return {arm,tick,silence,getStatus:()=>status,stop(){if(stopped)return;stopped=true;silence();tracker.reset();doc.removeEventListener('visibilitychange',visibility);doc.removeEventListener('pointerdown',userGesture);doc.removeEventListener('pointerup',userGesture);doc.removeEventListener('keydown',userGesture);audio?.removeEventListener?.('statechange',audioState);try{audio?.close()?.catch?.(()=>{});}catch{}}};
+ win.addEventListener?.('pagehide',pageHide);win.addEventListener?.('pageshow',pageShow);
+ return {arm,tick,silence,getStatus:()=>status,stop(){if(stopped)return;stopped=true;silence();tracker.reset();doc.removeEventListener('visibilitychange',visibility);doc.removeEventListener('pointerdown',userGesture);doc.removeEventListener('pointerup',userGesture);doc.removeEventListener('keydown',userGesture);win.removeEventListener?.('pagehide',pageHide);win.removeEventListener?.('pageshow',pageShow);audio?.removeEventListener?.('statechange',audioState);try{audio?.close()?.catch?.(()=>{});}catch{}}};
 }
