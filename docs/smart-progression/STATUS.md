@@ -1,8 +1,8 @@
 # Approved smart progression UI — implemented and verified
 
-The user selected **Focus B · Progression Tree A · Button Interactions A · For Today B**. These designs are integrated in the actual app on `feature/smart-progression-mobile-refinement` / [draft PR #9](https://github.com/Jusumusu/GymBro2.0/pull/9). Main has not been merged or changed.
+The user selected **Focus B · Progression Tree A · Button Interactions A · For Today B**. These designs are integrated in the actual app on `feature/smart-progression-mobile-refinement` / [PR #9](https://github.com/Jusumusu/GymBro2.0/pull/9). The user authorized the main release on December 30, 2026. See RELEASE.md and PR #9 for the production verification and final deployment receipt.
 
-Candidate preview: **0.11.0 / `c5e7fdb9802b`**. Composed production root: **0.10.0 / `f9a1b49abb18`**, byte-identical to released main `5bb99b1f76896256b080a302c0be532feb2d76b9`.
+Release production: **0.11.0 / `f9b98743b5bc`**. Separate preview: **0.11.0 / `c5e7fdb9802b`**. The verified preceding production was 0.10.0 / `f9a1b49abb18` from main `5bb99b1f76896256b080a302c0be532feb2d76b9`.
 
 ## Result
 
@@ -33,6 +33,6 @@ The integration checks found and fixed dialog focus return after plan redraw, le
 
 ## Preview and boundaries
 
-The composed preview and actual captures are available locally. The earlier private Site reports native deployment success, but the user’s Chrome shows ERR_FAILED at its root. The Cloud environment’s published policy rejected access to that hostname; live reachability remains unresolved. Do not treat a publication receipt alone as proof this user can open that Site. No audience or protection-rule changes were made.
+Production release verification is recorded in [RELEASE.md](RELEASE.md). Actual selected UI captures remain available in [selected-ui.pdf](selected-ui.pdf). The earlier private Site reports native deployment success, but the user’s Chrome shows ERR_FAILED at its root. The Cloud environment’s published policy rejected access to that hostname; live reachability remains unresolved. Do not treat a publication receipt alone as proof this user can open that Site. No audience or protection-rule changes were made.
 
-All journals/captures are synthetic. Chromium exercised actual IndexedDB, workers, Web Audio, WebGL, native touch/mouse and media emulation. Physical iOS/Android, WebKit, mobile keyboards, OS shortcut refresh and external music/Bluetooth remain unverified. Different variation records, custom IDs, historical data, preferences, backup formats and production/preview scopes are preserved. **Nothing merged into main.**
+All journals/captures are synthetic. Chromium exercised actual IndexedDB, workers, Web Audio, WebGL, native touch/mouse and media emulation. Physical iOS/Android, WebKit, mobile keyboards, OS shortcut refresh and external music/Bluetooth remain unverified. Different variation records, custom IDs, historical data, preferences, backup formats and production/preview scopes are preserved. The approved 0.11 release is authorized; merge/deployment receipts are maintained in PR #9.

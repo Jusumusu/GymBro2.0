@@ -1,6 +1,6 @@
 # Approved 0.11 implementation
 
-The user selected **Focus B · Progression Tree A · Button Interactions A · For Today B** on December 11, 2026. The actual application now uses those designs on `feature/smart-progression-mobile-refinement` / PR #9. Main remains at released 0.10.0 (`5bb99b1`). These are real journal-driven screens, not the fictional review models.
+The user selected **Focus B · Progression Tree A · Button Interactions A · For Today B** on December 11, 2026. The actual application now uses those designs on `feature/smart-progression-mobile-refinement` / PR #9. The preceding main release was 0.10.0 (`5bb99b1`); the user authorized 0.11 main publication on December 30, 2026. See RELEASE.md for release verification. These are real journal-driven screens, not the fictional review models.
 
 ## Focus B — Performance Minimal
 
@@ -34,4 +34,4 @@ Core schema/backup versions, custom IDs, exercise records, PR separation, body d
 
 ## Preview access
 
-The previous private Site reports native publication success but the user's Chrome shows ERR_FAILED at its root. The Cloud published network policy rejected access to that hostname, so its live reachability is unresolved. Publication receipts alone are not presented as proof that this user can open it. Source, retained app captures and a local composed preview remain reviewable. Main is not merged.
+The previous private Site reports native publication success but the user's Chrome shows ERR_FAILED at its root. The Cloud published network policy rejected access to that hostname, so its live reachability is unresolved. Publication receipts alone are not presented as proof that this user can open it. Source, retained app captures and a local composed preview remain reviewable. The user authorized this release’s normal merge on December 30, 2026.
