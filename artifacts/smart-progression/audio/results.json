@@ -1,0 +1,74 @@
+{
+  "checks": [
+    "A trusted +15-second app adjustment rearms five native countdown cues and one complete cue on the extended deadline",
+    "Completion remains one-shot across later app ticks, and audio leaves workout values and journal records intact",
+    "A deterministic rapid deadline reduction cancels its obsolete native oscillator before starting the current cue",
+    "Simulated cached-page hide cancels native sound; return after expiry stays silent and a fresh timer can sound"
+  ],
+  "observations": [
+    {
+      "extended": [
+        {
+          "start": 1.7705215419501135,
+          "scheduledStop": 1.9105215419501134,
+          "cancelled": true,
+          "ended": true,
+          "contextState": "running"
+        },
+        {
+          "start": 16.26267573696145,
+          "scheduledStop": 16.402675736961452,
+          "cancelled": false,
+          "ended": true,
+          "contextState": "running"
+        },
+        {
+          "start": 17.220498866213152,
+          "scheduledStop": 17.360498866213153,
+          "cancelled": false,
+          "ended": true,
+          "contextState": "running"
+        },
+        {
+          "start": 18.1318820861678,
+          "scheduledStop": 18.2718820861678,
+          "cancelled": false,
+          "ended": true,
+          "contextState": "running"
+        },
+        {
+          "start": 19.13034013605442,
+          "scheduledStop": 19.270340136054422,
+          "cancelled": false,
+          "ended": true,
+          "contextState": "running"
+        },
+        {
+          "start": 20.140408163265306,
+          "scheduledStop": 20.280408163265307,
+          "cancelled": false,
+          "ended": true,
+          "contextState": "running"
+        },
+        {
+          "start": 21.13015873015873,
+          "scheduledStop": 21.710158730158728,
+          "cancelled": false,
+          "ended": true,
+          "contextState": "running"
+        }
+      ]
+    },
+    {
+      "support": {
+        "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+        "audioContext": "function",
+        "audioSession": false,
+        "audioSessionType": null,
+        "vibrationAPI": "function"
+      }
+    }
+  ],
+  "errors": [],
+  "scope": "Native headless Chromium Web Audio with trusted touch on the real app; actual +15-second deadline and timer completion. The isolated rapid-adjustment and cached-page lifecycle checks use deterministic deadline sampling and simulated page events with native oscillators. Audio Session support is observed without a shim. No physical speaker, external music, Bluetooth, Safari, iPhone/Android OS, background-delivery or vibration certification."
+}

@@ -5,7 +5,7 @@ import path from 'node:path';
 import {browser,sleep} from './helpers/mobile-browser.mjs';
 import {refinementFixture} from './fixtures/refinement.mjs';
 import {makeDraft} from '../src/planner.js';
-const work=path.resolve('work/interactive-3d/audio'),out='artifacts/interactive-3d/audio',checks=[],observations=[];
+const work=path.resolve('work/interactive-3d/audio'),out=process.env.GYMBRO_AUDIO_TEST_ARTIFACTS||'artifacts/interactive-3d/audio',checks=[],observations=[];
 await mkdir(work,{recursive:true});await mkdir(out,{recursive:true});
 let root=process.env.GYMBRO_AUDIO_TEST_ROOT;
 if(!root){root=work+'/candidate';await mkdir(root,{recursive:true});for(const name of ['src','public','scripts','docs'])await cp(name,root+'/'+name,{recursive:true});for(const name of ['package.json','index.html'])await cp(name,root+'/'+name);const built=spawnSync(process.execPath,['scripts/build.mjs','--preview'],{cwd:root,encoding:'utf8'});assert.equal(built.status,0,built.stderr);root+='/dist';}

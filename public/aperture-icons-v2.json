@@ -1,0 +1,47 @@
+{
+  "revision": "v2",
+  "authority": "Identity D approved 2026-11-25",
+  "sources": {
+    "light": {
+      "path": "docs/mobile-polish/review/logos/d-light.svg",
+      "sha256": "d1cf2aad1955e1a6ce9b7ac0ec4695cc7d265f8fdbba479def3c54253f6f1d68"
+    },
+    "dark": {
+      "path": "docs/mobile-polish/review/logos/d-dark.svg",
+      "sha256": "1f9456a7540bacc44bf6908fefcf030de1a7564eaf1c881afc799976732c438e"
+    }
+  },
+  "assets": {
+    "aperture-dark-192.png": "52a47a3f389e0ba3eba0fc65c85a080775e6b8159b5de71cd7087c237731ed1f",
+    "aperture-dark-512.png": "b05ff7842eee9e70504e22e171f8f86bd8c39f904b9f9ec3588120c79fc3c573",
+    "aperture-dark-v2-192.png": "52a47a3f389e0ba3eba0fc65c85a080775e6b8159b5de71cd7087c237731ed1f",
+    "aperture-dark-v2-512.png": "b05ff7842eee9e70504e22e171f8f86bd8c39f904b9f9ec3588120c79fc3c573",
+    "aperture-dark-v2-apple-180.png": "7e014734c3f42c758535c318b06509ce759277313d73f4ccb568ecb0b8dbd9bc",
+    "aperture-dark-v2-favicon-16.png": "525dd8fe13178503f738f76c75bd537a1605378071ae550379094b5ea85a9dae",
+    "aperture-dark-v2-favicon-32.png": "c863b9c09e844f6d2818a802fe603094dce0da870cf3ecfdd376ea4ad9bf27a6",
+    "aperture-dark-v2-maskable-192.png": "9a9385ee64c8ebdca047ede4a92fbbaded7f44ed160e1a9824408df07e6c305c",
+    "aperture-dark-v2-maskable-512.png": "79815085dc6ab816ed395d14f53efad203a011d31ca9510c5dad2b50377c2b50",
+    "aperture-dark-v2-maskable.svg": "a280c0d9c89ae408cd61a81a95a8b3ba49d028c84759d30ac1b0b1cd3074db25",
+    "aperture-dark-v2.svg": "38623a2a37c85a63d2e555373b135478b146c2e3fda8bc6bce3ca8fd39fb7fa7",
+    "aperture-dark.svg": "1b19da19537722925cdeddfccd8779bcbac23576b5d2230303f6b831bd6e2b79",
+    "aperture-light-192.png": "df5fe748a170358c40458f345536c63629a2817136282916515fa56e69e3203a",
+    "aperture-light-512.png": "2fccf0b20e6b3059e1897a89b3f4d96fd7dc9ef46d35ccc4ee2f92fd5e37c483",
+    "aperture-light-v2-192.png": "df5fe748a170358c40458f345536c63629a2817136282916515fa56e69e3203a",
+    "aperture-light-v2-512.png": "2fccf0b20e6b3059e1897a89b3f4d96fd7dc9ef46d35ccc4ee2f92fd5e37c483",
+    "aperture-light-v2-apple-180.png": "6f9ad9767e46d0ac46029d34ec664a8d3518395b1ba6adadd4ddb6df1fb3518c",
+    "aperture-light-v2-favicon-16.png": "3442e3f549437adab6ff14a43e309db0c72fe91bfc00c4c35bb3d0851f034468",
+    "aperture-light-v2-favicon-32.png": "d94f34c3d2b1477a9a90713c9986f3406f66166e0b10fcb6254456b083bbfafc",
+    "aperture-light-v2-maskable-192.png": "06615534ed429ba56ab913b71603b531b49ad9a7d3200ea15491bbc62f074d82",
+    "aperture-light-v2-maskable-512.png": "eceab8240a248a59642c1a858f58732132fcdc3a056731db21cfbdfdb20cba7f",
+    "aperture-light-v2-maskable.svg": "6c0cf67289bedfb9ed0e6d59cf7ddf546a991718887e0fc008b89d18d70b52c8",
+    "aperture-light-v2.svg": "c87ba4781c8e7bb58188ac21a285841788ad00006170cc44aa4eff9efb02b6eb",
+    "aperture-light.svg": "76dadb94caba573f44df51cd37d2f30f87121e8d4f928fedc8cfb87b04ef52a0",
+    "icon-192.png": "52a47a3f389e0ba3eba0fc65c85a080775e6b8159b5de71cd7087c237731ed1f",
+    "icon-512.png": "b05ff7842eee9e70504e22e171f8f86bd8c39f904b9f9ec3588120c79fc3c573",
+    "icon.svg": "76dadb94caba573f44df51cd37d2f30f87121e8d4f928fedc8cfb87b04ef52a0",
+    "manifest-aperture-light-v2.webmanifest": "2da166e24b76650aa5a8b76cf9b1c1ada84dffeb15414b2be9aaf8a0daa1fe31",
+    "manifest-aperture-v2.webmanifest": "74ee5a222bbabf919ff556ccb9d4f411069722948a2beea23cb2f638526fcabb",
+    "manifest-light.webmanifest": "2da166e24b76650aa5a8b76cf9b1c1ada84dffeb15414b2be9aaf8a0daa1fe31",
+    "manifest.webmanifest": "74ee5a222bbabf919ff556ccb9d4f411069722948a2beea23cb2f638526fcabb"
+  }
+}

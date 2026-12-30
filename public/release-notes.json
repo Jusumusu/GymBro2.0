@@ -1,12 +1,10 @@
 {
-  "version": "0.10.0",
+  "version": "0.11.0",
   "notes": [
-    "Gym Bro 0.10.0 brings interactive 3D anatomy, a clearer Focus workout and refined liquid-glass navigation.",
-    "Rotate and zoom the real 3D anatomy, select 14 familiar muscle groups and review your saved training. A stronger teal highlight selects both sides together, while smaller muscles share a simple group name. Drag to rotate and pinch to zoom in a minimal view.",
-    "The Balanced Training Panel keeps current-set logging, previous performance, progress and navigation within the mobile Focus view. Large text and the keyboard retain an accessible scrolling fallback.",
-    "Focus swipes follow your finger and settle with the selected expressive motion. Reduced Motion keeps transitions immediate.",
-    "Focus stays visible beside a compact workout menu. Existing workout tools remain available, and completed rest alerts have a large Dismiss Alert action.",
-    "Chart precision, outside-touch dismissal, weighted muscle distribution and rest-audio repairs remain included. Your history, photos, preferences and active workout are preserved.",
-    "Gains navigation now uses touch-responsive liquid glass, a softer floating selection and cleaner spacing. All seven sections stay visible without scrolling."
+    "Performance Minimal Focus brings current-set logging, previous performance and a clear set list into one quiet layout. Existing advanced workout tools and the shared rest timer remain available.",
+    "Optional Progression Tree connects verified exercise variations with separate histories, explained suggestions and explicit reviewed program changes. Suggestions start off.",
+    "Your daily workout card respects in-progress work, your choices, schedules, training blocks and recorded habits. Nothing starts automatically.",
+    "Minimal Premium button feedback adds restrained press and busy states, with reduced-motion support and repeated-save protection.",
+    "Rest-alert reliability and approved Aperture installation icons are improved. Existing records, photos, backups and appearance preferences remain protected."
   ]
 }

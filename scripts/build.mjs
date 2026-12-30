@@ -17,7 +17,7 @@ await cp('src','dist/src',{recursive:true});await cp('public','dist',{recursive:
 const meta=`<head><meta name="production" content="true"><meta name="gymbro-build" content="${build}"><meta name="gymbro-version" content="${version}">${preview?'<meta name="gymbro-environment" content="preview">':''}`;
 await writeFile('dist/index.html',(await readFile('index.html','utf8')).replace('<head>',meta));
 await writeFile('dist/update.html',(await readFile('public/update.html','utf8')).replaceAll('__APP_VERSION__',version).replaceAll('__BUILD_ID__',build));
-if(preview)for(const name of ['manifest.webmanifest','manifest-light.webmanifest']){const m=JSON.parse(await readFile('dist/'+name,'utf8'));m.name='Gym Bro Preview';m.short_name='GB Preview';await writeFile('dist/'+name,JSON.stringify(m));}
+if(preview)for(const name of (await readdir('dist')).filter(name=>name.endsWith('.webmanifest'))){const m=JSON.parse(await readFile('dist/'+name,'utf8'));m.name='Gym Bro Preview';m.short_name='GB Preview';await writeFile('dist/'+name,JSON.stringify(m));}
 const assets={};for(const f of files)assets[f]=createHash('sha256').update(await readFile('dist/'+f)).digest('hex');
 const releaseNotes=JSON.parse(await readFile('public/release-notes.json','utf8'));if(releaseNotes.version!==version||!Array.isArray(releaseNotes.notes)||releaseNotes.notes.some(n=>typeof n!=='string'||n.length>300))throw Error('Release notes must match package version and contain short text entries.');
 const release={schema:1,version,notes:releaseNotes.notes,build,environment:preview?'preview':'production',assets};

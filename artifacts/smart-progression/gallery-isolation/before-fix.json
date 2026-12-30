@@ -1,0 +1,9 @@
+{
+  "message": "Error: Timed out: window.smartReviewReady\n    at Object.until (file:///workspace/GymBro2.0/tests/helpers/mobile-browser.mjs:15:269)\n    at async file:///workspace/GymBro2.0/tests/browser-smart-review-isolation.mjs:21:127",
+  "checks": [
+    "The exact released 0.10 preview worker controls an older complete synthetic journal and active draft"
+  ],
+  "errors": [
+    "SyntaxError: The requested module './recurrence.js' does not provide an export named 'isAmbiguousOccurrenceId'"
+  ]
+}

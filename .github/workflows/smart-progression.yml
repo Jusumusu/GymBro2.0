@@ -1,0 +1,34 @@
+name: Verify smart progression review
+on:
+  push:
+    branches: [feature/smart-progression-mobile-refinement]
+  pull_request:
+    branches: [main]
+    paths:
+      - src/**
+      - public/**
+      - tests/**
+      - scripts/**
+      - docs/smart-progression/**
+      - .github/workflows/smart-progression.yml
+permissions:
+  contents: read
+concurrency:
+  group: smart-progression-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+      - run: npm test
+      - run: npm run test:backend
+      - name: Verify self-contained design review runtime
+        run: node scripts/build-smart-review-runtime.mjs --check
+      - name: Compose candidate preview with unchanged main root
+        run: npm run build:review

@@ -1,0 +1,145 @@
+{
+  "checks": [
+    "Actual OfflineAudioContext renders bounded nonzero countdown PCM and a distinct two-attack completion, then silence",
+    "Trusted normal workout input unlocks real AudioContext: five countdown cues, one complete two-tone cue, unchanged saved workout",
+    "Trusted Focus input unlocks real AudioContext: five countdown cues, one complete two-tone cue, unchanged saved workout",
+    "Actual completion oscillator survives intervening repaint/autosave ticks and cancels immediately when dismissed",
+    "A trusted existing workout input resumes a real suspended context without recreating it or reprising stale cues",
+    "Existing opt-out preferences allocate no audio context across normal and Focus interactions"
+  ],
+  "observations": [
+    {
+      "waveforms": [
+        {
+          "complete": false,
+          "peak": 0.13696809113025665,
+          "attack": 0.03688005170432515,
+          "secondAttack": 0,
+          "tail": 0
+        },
+        {
+          "complete": true,
+          "peak": 0.19787856936454773,
+          "attack": 0.05026361437293304,
+          "secondAttack": 0.09749853944954287,
+          "tail": 0
+        }
+      ]
+    },
+    {
+      "mode": "normal",
+      "voices": [
+        {
+          "start": 1.9417687074829932,
+          "scheduledStop": 2.0817687074829934,
+          "cancelled": false,
+          "ended": true,
+          "contextState": "running",
+          "endedAt": 2.0926984126984127
+        },
+        {
+          "start": 2.9402267573696146,
+          "scheduledStop": 3.0802267573696147,
+          "cancelled": false,
+          "ended": true,
+          "contextState": "running",
+          "endedAt": 3.082448979591837
+        },
+        {
+          "start": 3.9415873015873015,
+          "scheduledStop": 4.081587301587302,
+          "cancelled": false,
+          "ended": true,
+          "contextState": "running",
+          "endedAt": 4.092517006802721
+        },
+        {
+          "start": 4.940045351473923,
+          "scheduledStop": 5.080045351473923,
+          "cancelled": false,
+          "ended": true,
+          "contextState": "running",
+          "endedAt": 5.082267573696146
+        },
+        {
+          "start": 5.94140589569161,
+          "scheduledStop": 6.08140589569161,
+          "cancelled": false,
+          "ended": true,
+          "contextState": "running",
+          "endedAt": 6.092335600907029
+        },
+        {
+          "start": 6.942766439909297,
+          "scheduledStop": 7.522766439909297,
+          "cancelled": false,
+          "ended": true,
+          "contextState": "running",
+          "endedAt": 7.520362811791383
+        }
+      ]
+    },
+    {
+      "mode": "focus",
+      "voices": [
+        {
+          "start": 1.7705215419501135,
+          "scheduledStop": 1.9105215419501134,
+          "cancelled": false,
+          "ended": true,
+          "contextState": "running",
+          "endedAt": 1.90984126984127
+        },
+        {
+          "start": 2.7718820861678006,
+          "scheduledStop": 2.9118820861678008,
+          "cancelled": false,
+          "ended": true,
+          "contextState": "running",
+          "endedAt": 2.92281179138322
+        },
+        {
+          "start": 3.770340136054422,
+          "scheduledStop": 3.910340136054422,
+          "cancelled": false,
+          "ended": true,
+          "contextState": "running",
+          "endedAt": 3.912562358276644
+        },
+        {
+          "start": 4.731065759637188,
+          "scheduledStop": 4.871065759637188,
+          "cancelled": false,
+          "ended": true,
+          "contextState": "running",
+          "endedAt": 4.881995464852608
+        },
+        {
+          "start": 5.7004988662131515,
+          "scheduledStop": 5.840498866213151,
+          "cancelled": false,
+          "ended": true,
+          "contextState": "running",
+          "endedAt": 5.839818594104308
+        },
+        {
+          "start": 6.701859410430839,
+          "scheduledStop": 7.281859410430839,
+          "cancelled": false,
+          "ended": true,
+          "contextState": "running",
+          "endedAt": 7.282358276643991
+        }
+      ]
+    },
+    {
+      "support": {
+        "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36",
+        "audioSession": false,
+        "visibility": "visible"
+      }
+    }
+  ],
+  "errors": [],
+  "scope": "Actual Chromium AudioContext scheduling and trusted touch, plus actual OfflineAudioContext PCM rendering. Oscillator lifecycle is observed through transparent method wrappers; output still uses native Web Audio. No physical speaker, iPhone/WebKit, background OS scheduling, vibration or external music ducking/resumption certification."
+}

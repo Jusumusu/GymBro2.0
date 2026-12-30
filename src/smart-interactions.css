@@ -1,0 +1,13 @@
+/* Approved Minimal Premium (A): quiet press feedback on the shared controls.
+   The individual scale composes with existing positioning/gesture transforms. */
+html[data-theme] :is(button,a):is(.primary,.secondary,.danger,.quiet,.text-link,.icon-button,.complete-button,.chip,.category-button,.favorite-button,.settings-category-button,.calendar-entry,.calendar-date){
+ transform-origin:center;
+ transition:scale 100ms ease,background-color 120ms ease,border-color 120ms ease,box-shadow 120ms ease;
+ touch-action:manipulation;
+}
+html[data-theme] :is(button,a):is(.primary,.secondary,.danger,.quiet,.text-link,.icon-button,.complete-button,.chip,.category-button,.favorite-button,.settings-category-button,.calendar-entry,.calendar-date):active:not(:disabled):not([aria-disabled=true]){scale:.985}
+html[data-theme] :is(button,a)[aria-busy=true]{cursor:progress}
+html[data-theme] button.primary[aria-busy=true]{opacity:.72}
+@media(prefers-reduced-motion:reduce){
+ html[data-theme] :is(button,a):is(.primary,.secondary,.danger,.quiet,.text-link,.icon-button,.complete-button,.chip,.category-button,.favorite-button,.settings-category-button,.calendar-entry,.calendar-date){scale:none!important;transition:none!important}
+}
